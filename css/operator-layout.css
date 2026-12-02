@@ -1,0 +1,62 @@
+
+.operator-dashboard-layout {
+    min-height: 100vh;
+    width: 100%;
+    background: var(--ivory);
+}
+
+.operator-dashboard-layout .sidebar {
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.operator-dashboard-layout .sidebar-navigation {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding-right: 3px;
+}
+
+.operator-dashboard-layout .sidebar-bottom {
+    flex-shrink: 0;
+}
+
+.operator-dashboard-layout .dashboard-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.operator-dashboard-layout .menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+    color: var(--graphite);
+    margin-right: 12px;
+}
+
+@media (max-width: 760px) {
+
+    .operator-dashboard-layout .sidebar {
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        height: 100vh;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .operator-dashboard-layout .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .operator-dashboard-layout .menu-toggle {
+        display: block;
+    }
+}

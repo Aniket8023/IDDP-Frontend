@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IDDP | Product Traceability</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/quality-engineer.css">
+    <link rel="stylesheet" href="../../css/qe-layout.css">
+</head>
+
+<body class="dashboard-body">
+
+<main class="dashboard-main">
+
+    <header class="dashboard-topbar">
+        <div>
+            <p class="topbar-label">QUALITY ENGINEERING WORKSPACE</p>
+            <h2>Product Traceability</h2>
+        </div>
+
+        <a href="dashboard.html" class="secondary-button">
+            QE Dashboard
+        </a>
+    </header>
+
+    <section class="dashboard-content qe-page">
+
+        <div class="qe-heading">
+            <div>
+                <p class="section-eyebrow">PRODUCT INTELLIGENCE</p>
+                <h1>Product Traceability</h1>
+                <p>Search product history using serial number or batch number.</p>
+            </div>
+        </div>
+
+        <section class="qe-panel">
+
+            <div class="qe-panel-heading">
+                <h3>Search Product</h3>
+            </div>
+
+            <form id="traceabilityForm" class="qe-form">
+
+                <div class="qe-form-grid">
+
+                    <div class="qe-form-group">
+                        <label>Search Type</label>
+
+                        <select id="searchType" required>
+                            <option value="serialNumber">Serial Number</option>
+                            <option value="batchNumber">Batch Number</option>
+                        </select>
+                    </div>
+
+                    <div class="qe-form-group">
+                        <label>Search Value</label>
+
+                        <input type="text" id="searchValue"
+                               placeholder="Enter serial or batch number"
+                               required>
+                    </div>
+
+                </div>
+
+                <div class="qe-actions">
+                    <button type="reset" class="secondary-button">
+                        Clear
+                    </button>
+
+                    <button type="submit" class="primary-button">
+                        Search Product
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+
+        <section class="qe-panel" id="productResult" hidden>
+
+            <div class="qe-panel-heading">
+                <div>
+                    <p class="section-eyebrow">PRODUCT PROFILE</p>
+                    <h3 id="resultProductName">Product Details</h3>
+                </div>
+
+                <span class="panel-tag">Product History</span>
+            </div>
+
+            <div class="qe-info-grid">
+
+                <div class="qe-info">
+                    <span>Product Code</span>
+                    <strong id="resultProductCode">-</strong>
+                </div>
+
+                <div class="qe-info">
+                    <span>Serial Number</span>
+                    <strong id="resultSerial">-</strong>
+                </div>
+
+                <div class="qe-info">
+                    <span>Batch Number</span>
+                    <strong id="resultBatch">-</strong>
+                </div>
+
+                <div class="qe-info">
+                    <span>Manufacturing Plant</span>
+                    <strong id="resultPlant">-</strong>
+                </div>
+
+                <div class="qe-info">
+                    <span>Total NCR Records</span>
+                    <strong id="resultTotalNCR">0</strong>
+                </div>
+
+                <div class="qe-info">
+                    <span>Latest NCR Status</span>
+                    <strong id="resultLatestStatus">-</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="qe-panel" id="historyPanel" hidden>
+
+            <div class="qe-panel-heading">
+                <h3>Product Failure History</h3>
+            </div>
+
+            <div class="qe-table-wrap">
+
+                <table class="qe-table">
+
+                    <thead>
+                        <tr>
+                            <th>NCR ID</th>
+                            <th>Defect</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            <th>Disposition</th>
+                            <th>Created Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="traceabilityTable"></tbody>
+
+                </table>
+
+                <div class="qe-empty" id="traceabilityEmpty" hidden>
+                    No failure records found for this product.
+                </div>
+
+            </div>
+
+        </section>
+
+        <div id="traceabilityMessage" class="qe-message"></div>
+
+    </section>
+
+</main>
+
+<script src="../../js/quality-engineer/qe-common.js"></script>
+<script src="../../js/quality-engineer/qe-traceability.js"></script>
+<script src="../../js/quality-engineer/qe-layout.js"></script>
+
+</body>
+</html>

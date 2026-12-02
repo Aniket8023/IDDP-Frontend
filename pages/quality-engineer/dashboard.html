@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDDP | Quality Engineer Dashboard</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/quality-engineer.css">
+    <link rel="stylesheet" href="../../css/qe-layout.css">
+</head>
+
+<body class="dashboard-body">
+
+<main class="dashboard-main">
+
+    <header class="dashboard-topbar">
+        <div>
+            <p class="topbar-label">QUALITY ENGINEERING WORKSPACE</p>
+            <h2>Quality Dashboard</h2>
+        </div>
+
+        <a href="../dashboard/dashboard.html"
+           class="secondary-button">
+            Main Dashboard
+        </a>
+    </header>
+
+    <section class="dashboard-content qe-page">
+
+        <div class="qe-heading">
+            <div>
+                <p class="section-eyebrow">QUALITY CONTROL / OVERVIEW</p>
+                <h1>Quality Engineering Overview</h1>
+                <p id="qeWelcome">
+                    Monitor product failures and NCR investigations.
+                </p>
+            </div>
+
+            <span class="welcome-status">
+                <span class="status-dot"></span>
+                Quality Workspace Active
+            </span>
+        </div>
+
+        <section class="qe-stats">
+
+            <article class="qe-stat">
+                <span>Total NCRs</span>
+                <h2 id="qeTotal">0</h2>
+                <small>All available NCR records</small>
+            </article>
+
+            <article class="qe-stat">
+                <span>New Submissions</span>
+                <h2 id="qeSubmitted">0</h2>
+                <small>Awaiting quality review</small>
+            </article>
+
+            <article class="qe-stat">
+                <span>Under Investigation</span>
+                <h2 id="qeInvestigating">0</h2>
+                <small>Investigation in progress</small>
+            </article>
+
+            <article class="qe-stat">
+                <span>Approved Decisions</span>
+                <h2 id="qeApproved">0</h2>
+                <small>Disposition approved</small>
+            </article>
+
+        </section>
+
+
+        <section class="qe-panel">
+
+            <div class="qe-panel-heading">
+                <div>
+                    <p class="section-eyebrow">YOUR WORKSPACE</p>
+                    <h3>Quality Engineering Actions</h3>
+                </div>
+            </div>
+
+            <div class="qe-quick-grid">
+
+                <a href="ncr-queue.html" class="qe-action-card">
+                    <strong>▤ NCR Review Queue</strong>
+                    <small>Review newly submitted NCR records</small>
+                </a>
+
+                <a href="traceability.html" class="qe-action-card">
+                    <strong>⌕ Product Traceability</strong>
+                    <small>Search product serial and batch history</small>
+                </a>
+
+                <a href="investigation.html" class="qe-action-card">
+                    <strong>◎ Investigation & RCA</strong>
+                    <small>Investigate defects and record root causes</small>
+                </a>
+
+                <a href="recommendations.html" class="qe-action-card">
+                    <strong>✧ Recommendations</strong>
+                    <small>Prepare disposition recommendations</small>
+                </a>
+
+                <a href="failure-analysis.html" class="qe-action-card">
+                    <strong>▥ Failure Analysis</strong>
+                    <small>Review recurring product defects</small>
+                </a>
+
+                <a href="knowledge-base.html" class="qe-action-card">
+                    <strong>▧ Knowledge Base</strong>
+                    <small>Access historical failure cases</small>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <section class="qe-panel">
+
+            <div class="qe-panel-heading">
+                <div>
+                    <p class="section-eyebrow">RECENT CASES</p>
+                    <h3>Recently Submitted NCRs</h3>
+                </div>
+
+                <a href="ncr-queue.html" class="view-all-link">
+                    View all →
+                </a>
+            </div>
+
+            <div class="qe-table-wrap">
+
+                <table class="qe-table">
+
+                    <thead>
+                        <tr>
+                            <th>NCR ID</th>
+                            <th>Product</th>
+                            <th>Defect</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="qeRecentTable"></tbody>
+
+                </table>
+
+                <div class="qe-empty" id="qeRecentEmpty" hidden>
+                    No NCR records available.
+                </div>
+
+            </div>
+
+        </section>
+
+    </section>
+
+</main>
+
+
+<script src="../../js/quality-engineer/qe-dashboard.js"></script>
+<script src="../../js/quality-engineer/qe-layout.js"></script>
+
+</body>
+</html>

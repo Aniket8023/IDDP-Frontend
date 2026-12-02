@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IDDP | View NCRs</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/operator.css">
+    <link rel="stylesheet" href="../../css/operator-layout.css">
+</head>
+
+<body class="dashboard-body">
+
+<main class="dashboard-main">
+
+    <header class="dashboard-topbar">
+        <div>
+            <p class="topbar-label">OPERATOR WORKSPACE</p>
+            <h2>Non-Conformance Records</h2>
+        </div>
+
+        <a href="../dashboard/dashboard.html"
+           class="secondary-button">
+            Dashboard
+        </a>
+    </header>
+
+    <section class="dashboard-content operator-container">
+
+        <div class="page-heading">
+            <div>
+                <p class="section-eyebrow">CASE MANAGEMENT</p>
+                <h1>My NCR Records</h1>
+                <p>View and track your submitted non-conformance reports.</p>
+            </div>
+
+            <a href="create-ncr.html" class="primary-button">
+                + Create New NCR
+            </a>
+        </div>
+
+        <section class="operator-card">
+
+            <div class="ncr-filters">
+
+                <input type="search" id="searchNCR"
+                       placeholder="Search NCR ID, product or serial number...">
+
+                <select id="statusFilter">
+                    <option value="">All Statuses</option>
+                    <option value="INITIALIZED">Initialized</option>
+                    <option value="SUBMITTED">Submitted</option>
+                    <option value="UNDER_REVIEW">Under Review</option>
+                    <option value="APPROVED">Approved</option>
+                    <option value="REJECTED">Rejected</option>
+                </select>
+
+                <select id="priorityFilter">
+                    <option value="">All Priorities</option>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                    <option value="Critical">Critical</option>
+                </select>
+
+                <button class="secondary-button" id="resetFilters">
+                    Reset
+                </button>
+
+            </div>
+
+            <div class="ncr-table-container">
+
+                <table class="ncr-list-table">
+
+                    <thead>
+                        <tr>
+                            <th>NCR ID</th>
+                            <th>Product</th>
+                            <th>Defect</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="ncrTableBody">
+                    </tbody>
+
+                </table>
+
+                <div class="empty-state" id="emptyState" hidden>
+                    No NCR records found.
+                </div>
+
+            </div>
+
+        </section>
+
+    </section>
+
+</main>
+
+<script src="../../js/operator/operator.js"></script>
+<script src="../../js/operator/ncr-list.js"></script>
+<script src="../../js/operator/operator-layout.js"></script>
+
+</body>
+</html>

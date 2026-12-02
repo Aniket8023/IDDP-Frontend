@@ -1,0 +1,147 @@
+
+.kb-search-section {
+    display: grid;
+    grid-template-columns: 1fr 220px;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.kb-search-section input,
+.kb-search-section select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--ivory);
+    color: var(--graphite);
+    font-size: 14px;
+}
+
+.kb-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.kb-stat-card {
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.kb-stat-card h3 {
+    font-size: 14px;
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.kb-stat-card h2 {
+    margin-top: 12px;
+    color: var(--graphite);
+    font-size: 28px;
+}
+
+.kb-cases-section > h2 {
+    font-size: 20px;
+    color: var(--graphite);
+    margin-bottom: 18px;
+}
+
+.kb-cases-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.kb-case-card {
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    transition: transform 0.2s ease;
+}
+
+.kb-case-card:hover {
+    transform: translateY(-3px);
+}
+
+.kb-case-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.kb-category {
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.kb-category.mechanical {
+    background: #f5e2dc;
+    color: #9b4937;
+}
+
+.kb-category.electrical {
+    background: #f4ecd6;
+    color: #896b24;
+}
+
+.kb-category.cosmetic {
+    background: #e2ede4;
+    color: #52765a;
+}
+
+.kb-category.packaging {
+    background: #e5eaf0;
+    color: #536a83;
+}
+
+.kb-case-id {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.kb-case-card h3 {
+    font-size: 17px;
+    color: var(--graphite);
+    margin-bottom: 15px;
+}
+
+.kb-case-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+.kb-case-card strong {
+    color: var(--graphite);
+}
+
+.kb-demo-note {
+    margin-top: 20px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.kb-no-results {
+    padding: 25px;
+    text-align: center;
+    color: var(--muted);
+}
+
+@media (max-width: 750px) {
+    .kb-search-section,
+    .kb-cases-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .kb-stats {
+        grid-template-columns: 1fr;
+    }
+}

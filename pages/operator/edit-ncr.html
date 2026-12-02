@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IDDP | Edit NCR</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/operator.css">
+    <link rel="stylesheet" href="../../css/operator-layout.css">
+</head>
+
+<body class="dashboard-body">
+
+<main class="dashboard-main">
+
+    <header class="dashboard-topbar">
+        <div>
+            <p class="topbar-label">OPERATOR WORKSPACE</p>
+            <h2>Edit Non-Conformance Report</h2>
+        </div>
+
+        <a href="view-ncr.html" class="secondary-button">
+            Back to NCRs
+        </a>
+    </header>
+
+    <section class="dashboard-content operator-container">
+
+        <div class="page-heading">
+            <div>
+                <p class="section-eyebrow">CASE MANAGEMENT / EDIT NCR</p>
+                <h1>Update NCR Information</h1>
+                <p>Only initialized NCR records can be edited.</p>
+            </div>
+        </div>
+
+        <div id="editMessage" class="form-message"></div>
+
+        <form id="editNCRForm">
+
+            <section class="operator-card">
+                <h3>Product Information</h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Product Name</label>
+                        <input type="text" id="productName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Product Code</label>
+                        <input type="text" id="productCode" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Serial Number</label>
+                        <input type="text" id="serialNumber" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Batch Number</label>
+                        <input type="text" id="batchNumber">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Plant</label>
+                        <select id="plant" required>
+                            <option value="">Select Plant</option>
+                            <option value="Pune Plant">Pune Plant</option>
+                            <option value="Mumbai Plant">Mumbai Plant</option>
+                            <option value="Nashik Plant">Nashik Plant</option>
+                            <option value="Aurangabad Plant">Aurangabad Plant</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Production Line</label>
+                        <input type="text" id="productionLine">
+                    </div>
+
+                </div>
+            </section>
+
+
+            <section class="operator-card">
+                <h3>Defect Information</h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Defect Category</label>
+                        <select id="defectCategory" required>
+                            <option value="">Select Category</option>
+                            <option value="Mechanical">Mechanical</option>
+                            <option value="Electrical">Electrical</option>
+                            <option value="Dimensional">Dimensional</option>
+                            <option value="Material">Material</option>
+                            <option value="Functional">Functional</option>
+                            <option value="Surface">Surface / Finishing</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Defect Type</label>
+                        <input type="text" id="defectType" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Priority</label>
+                        <select id="priority" required>
+                            <option value="">Select Priority</option>
+                            <option value="Low">Low</option>
+                            <option value="Medium">Medium</option>
+                            <option value="High">High</option>
+                            <option value="Critical">Critical</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Quantity Affected</label>
+                        <input type="number" id="quantityAffected"
+                               min="1" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Defect Description</label>
+                        <textarea id="defectDescription" required></textarea>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Immediate Action Taken</label>
+                        <textarea id="immediateAction"></textarea>
+                    </div>
+
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="secondary-button"
+                            onclick="window.location.href='view-ncr.html'">
+                        Cancel
+                    </button>
+
+                    <button type="submit" class="primary-button">
+                        Update NCR
+                    </button>
+                </div>
+
+            </section>
+
+        </form>
+
+    </section>
+
+</main>
+
+<script src="../../js/operator/operator.js"></script>
+<script src="../../js/operator/ncr-list.js"></script>
+<script src="../../js/operator/ncr-edit.js"></script>
+<script src="../../js/operator/operator-layout.js"></script>
+
+</body>
+</html>

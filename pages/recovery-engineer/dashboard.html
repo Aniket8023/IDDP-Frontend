@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recovery Engineer Dashboard | IDDP</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/recovery-engineer.css">
+</head>
+
+<body>
+
+    <main class="recovery-page">
+
+        <!-- Header -->
+        <header class="recovery-header">
+
+            <div>
+                <p class="eyebrow">RECOVERY MANAGEMENT</p>
+
+                <h1>Recovery Engineer Dashboard</h1>
+
+                <p>
+                    Monitor product inspections, component recovery
+                    and recovery activities.
+                </p>
+            </div>
+
+            <a href="../dashboard/dashboard.html" class="back-link">
+                Back to Dashboard
+            </a>
+
+        </header>
+
+
+        <!-- Summary Cards -->
+        <section class="recovery-stats">
+
+            <div class="recovery-card">
+                <span>Approved NCR Cases</span>
+                <h2 id="approvedCases">12</h2>
+                <p>Cases ready for recovery</p>
+            </div>
+
+            <div class="recovery-card">
+                <span>Pending Inspection</span>
+                <h2 id="pendingInspection">5</h2>
+                <p>Products awaiting inspection</p>
+            </div>
+
+            <div class="recovery-card">
+                <span>Reusable Components</span>
+                <h2 id="reusableComponents">18</h2>
+                <p>Components identified</p>
+            </div>
+
+            <div class="recovery-card">
+                <span>Completed Recovery</span>
+                <h2 id="completedRecovery">7</h2>
+                <p>Recovery activities completed</p>
+            </div>
+
+        </section>
+
+
+        <!-- Recovery Overview -->
+        <section class="recovery-overview">
+
+            <div class="overview-card">
+
+                <h2>Recovery Activities</h2>
+
+                <p>
+                    Review the major activities involved in
+                    recovering non-conforming products.
+                </p>
+
+                <div class="activity-list">
+
+                    <div class="activity-item">
+                        <span class="activity-number">01</span>
+                        <div>
+                            <h3>Product Inspection</h3>
+                            <p>Inspect approved products and identify damage.</p>
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <span class="activity-number">02</span>
+                        <div>
+                            <h3>Recovery Assessment</h3>
+                            <p>Evaluate the possibility of recovering components.</p>
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <span class="activity-number">03</span>
+                        <div>
+                            <h3>Component Validation</h3>
+                            <p>Identify reusable and non-reusable components.</p>
+                        </div>
+                    </div>
+
+                    <div class="activity-item">
+                        <span class="activity-number">04</span>
+                        <div>
+                            <h3>Recovery Completion</h3>
+                            <p>Record the final recovery activity.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Recovery Summary -->
+            <div class="overview-card recovery-highlight">
+
+                <h2>Recovery Performance</h2>
+
+                <p>Sample recovery overview for demonstration.</p>
+
+                <div class="recovery-score">
+                    <span id="recoveryPercentage">72%</span>
+                    <p>Recovery Success Rate</p>
+                </div>
+
+                <div class="score-track">
+                    <div class="score-fill" style="width: 72%;"></div>
+                </div>
+
+                <div class="score-details">
+                    <span>Recovered products</span>
+                    <strong>18</strong>
+                </div>
+
+                <div class="score-details">
+                    <span>Reusable components</span>
+                    <strong>18</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recent Recovery Cases -->
+        <section class="recovery-table-section" id="recoveryCases">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Recent Recovery Cases</h2>
+                    <p>Overview of products approved for recovery.</p>
+                </div>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>NCR ID</th>
+                            <th>Product</th>
+                            <th>Disposition</th>
+                            <th>Recovery Status</th>
+                            <th>Priority</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="recoveryCaseTable">
+
+                        <tr>
+                            <td>NCR-2026-0001</td>
+                            <td>Electric Motor</td>
+                            <td>Remanufacture</td>
+                            <td>
+                                <span class="recovery-status pending">
+                                    Pending Inspection
+                                </span>
+                            </td>
+                            <td>High</td>
+                        </tr>
+
+                        <tr>
+                            <td>NCR-2026-0002</td>
+                            <td>Control Panel</td>
+                            <td>Repair</td>
+                            <td>
+                                <span class="recovery-status completed">
+                                    Completed
+                                </span>
+                            </td>
+                            <td>Medium</td>
+                        </tr>
+
+                        <tr>
+                            <td>NCR-2026-0003</td>
+                            <td>Hydraulic Pump</td>
+                            <td>Remanufacture</td>
+                            <td>
+                                <span class="recovery-status progress">
+                                    In Progress
+                                </span>
+                            </td>
+                            <td>High</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../../js/recovery-engineer/recovery-dashboard.js"></script>
+
+</body>
+</html>

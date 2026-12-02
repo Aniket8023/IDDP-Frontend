@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Request Access | IDDP</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/forms.css">
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-layout">
+
+        <!-- BRANDING PANEL -->
+
+        <aside class="auth-brand-panel">
+
+            <a href="../../index.html" class="auth-logo">
+
+                <div class="logo-icon">I</div>
+
+                <div>
+                    <h2>IDDP<span>.</span></h2>
+                    <p>INTELLIGENT DISPOSITION</p>
+                </div>
+
+            </a>
+
+
+            <div class="brand-content">
+
+                <span class="eyebrow">JOIN THE ECOSYSTEM</span>
+
+                <h1>
+                    One platform.<br>
+                    <span>Shared intelligence.</span>
+                </h1>
+
+                <p>
+                    Join a connected manufacturing ecosystem
+                    where quality, recovery and sustainability
+                    work together.
+                </p>
+
+                <div class="brand-features">
+
+                    <div>
+                        <span>01</span>
+                        <p>Secure stakeholder registration</p>
+                    </div>
+
+                    <div>
+                        <span>02</span>
+                        <p>Role-specific access permissions</p>
+                    </div>
+
+                    <div>
+                        <span>03</span>
+                        <p>Admin-controlled account approval</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="brand-footer">
+                SMARTER DECISIONS. SUSTAINABLE MANUFACTURING.
+            </div>
+
+        </aside>
+
+
+        <!-- REGISTRATION PANEL -->
+
+        <main class="auth-form-panel">
+
+            <a href="../../index.html" class="back-link">
+                ← Back to Home
+            </a>
+
+            <div class="auth-form-container register-container">
+
+                <div class="form-heading">
+
+                    <span class="eyebrow">STAKEHOLDER REGISTRATION</span>
+
+                    <h2>Request platform access</h2>
+
+                    <p>
+                        Enter your organization details
+                        to request an IDDP account.
+                    </p>
+
+                </div>
+
+
+                <form id="registerForm">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="fullName">Full Name *</label>
+
+                            <input
+                                type="text"
+                                id="fullName"
+                                placeholder="Enter your full name"
+                                required
+                            >
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="employeeId">Employee ID *</label>
+
+                            <input
+                                type="text"
+                                id="employeeId"
+                                placeholder="e.g. EMP1025"
+                                required
+                            >
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="registerEmail">Work Email *</label>
+
+                            <input
+                                type="email"
+                                id="registerEmail"
+                                placeholder="name@company.com"
+                                autocomplete="email"
+                                required
+                            >
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="department">Department *</label>
+
+                            <select id="department" required>
+
+                                <option value="">Select department</option>
+                                <option value="Manufacturing">Manufacturing</option>
+                                <option value="Quality Assurance">Quality Assurance</option>
+                                <option value="Production">Production</option>
+                                <option value="Recovery">Recovery</option>
+                                <option value="Sustainability">Sustainability</option>
+                                <option value="Service">Service</option>
+                                <option value="Administration">Administration</option>
+
+                            </select>
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="plant">Plant Location *</label>
+
+                            <input
+                                type="text"
+                                id="plant"
+                                placeholder="Enter plant location"
+                                required
+                            >
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="registerRole">Stakeholder Role *</label>
+
+                            <select id="registerRole" required>
+
+                                <option value="">Select your role</option>
+
+                                <option value="Admin / Plant Head">
+                                    Admin / Plant Head
+                                </option>
+
+                                <option value="Operator">
+                                    Operator
+                                </option>
+
+                                <option value="Quality Engineer">
+                                    Quality Engineer
+                                </option>
+
+                                <option value="Recovery Engineer">
+                                    Recovery Engineer
+                                </option>
+
+                                <option value="Sustainability Engineer">
+                                    Sustainability Engineer
+                                </option>
+
+                                <option value="Service Engineer">
+                                    Service Engineer
+                                </option>
+
+                            </select>
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="accessCode">
+                            Organization Access Code *
+                        </label>
+
+                        <input
+                            type="text"
+                            id="accessCode"
+                            placeholder="Enter access code provided by Admin"
+                            required
+                        >
+
+                        <small class="field-hint">
+                            Contact your Plant Head or Admin
+                            if you don't have the access code.
+                        </small>
+
+                        <small class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="registerPassword">Password *</label>
+
+                            <input
+                                type="password"
+                                id="registerPassword"
+                                placeholder="Create a password"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="confirmPassword">
+                                Confirm Password *
+                            </label>
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                placeholder="Confirm your password"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <small class="error-message"></small>
+
+                        </div>
+
+                    </div>
+
+
+                    <label class="checkbox-label terms-row">
+
+                        <input type="checkbox" id="terms" required>
+
+                        I confirm that the information provided
+                        is accurate and belongs to my organization.
+
+                    </label>
+
+                    <div id="registerMessage"
+                         class="form-message"
+                         aria-live="polite"></div>
+
+
+                    <button type="submit"
+                            class="auth-submit-btn">
+
+                        Submit Registration Request →
+
+                    </button>
+
+                </form>
+
+
+                <p class="auth-switch">
+                    Already have an account?
+                    <a href="login.html">Sign In</a>
+                </p>
+
+
+                <div class="security-note">
+                    <span>▣</span>
+                    Your account requires Admin approval.
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/auth/validation.js"></script>
+    <script src="../../js/auth/register.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDDP | Failure Analysis</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/quality-engineer.css">
+    <link rel="stylesheet" href="../../css/qe-layout.css">
+    <link rel="stylesheet" href="../../css/qe-failure-analysis.css">
+</head>
+<body>
+
+    <main class="dashboard-main">
+
+
+<header class="qe-page-topbar">
+    <div class="qe-topbar-brand">
+        <span class="qe-topbar-label">IDDP</span>
+        <span>Quality Engineer Workspace</span>
+    </div>
+
+    <div class="qe-topbar-user">
+        <a href="dashboard.html">Dashboard</a>
+        <span class="qe-user-avatar">P</span>
+        <div>
+            <strong>Priya Sharma</strong>
+            <small>Quality Engineer</small>
+        </div>
+    </div>
+</header>
+
+
+        <header class="page-header">
+            <div>
+                <h1>Failure Analysis</h1>
+                <p>Analyze product failures, defect categories and disposition trends.</p>
+            </div>
+            <a href="ncr-queue.html" class="btn btn-primary">Back to NCR Queue</a>
+        </header>
+
+        <section class="failure-stats">
+            <div class="failure-stat-card">
+                <h3>Total Failures</h3>
+                <h2 id="totalFailures">48</h2>
+                <p>Recorded NCR cases</p>
+            </div>
+
+            <div class="failure-stat-card">
+                <h3>Mechanical</h3>
+                <h2>18</h2>
+                <p>Defect cases</p>
+            </div>
+
+            <div class="failure-stat-card">
+                <h3>Electrical</h3>
+                <h2>12</h2>
+                <p>Defect cases</p>
+            </div>
+
+            <div class="failure-stat-card">
+                <h3>Cosmetic</h3>
+                <h2>10</h2>
+                <p>Defect cases</p>
+            </div>
+        </section>
+
+        <section class="failure-analysis-grid">
+
+            <div class="qe-card">
+                <h2>Failure Category Distribution</h2>
+
+                <div class="failure-bar">
+                    <div class="failure-bar-info">
+                        <span>Mechanical</span>
+                        <span>38%</span>
+                    </div>
+                    <div class="failure-track">
+                        <div class="failure-fill mechanical"></div>
+                    </div>
+                </div>
+
+                <div class="failure-bar">
+                    <div class="failure-bar-info">
+                        <span>Electrical</span>
+                        <span>25%</span>
+                    </div>
+                    <div class="failure-track">
+                        <div class="failure-fill electrical"></div>
+                    </div>
+                </div>
+
+                <div class="failure-bar">
+                    <div class="failure-bar-info">
+                        <span>Cosmetic</span>
+                        <span>21%</span>
+                    </div>
+                    <div class="failure-track">
+                        <div class="failure-fill cosmetic"></div>
+                    </div>
+                </div>
+
+                <div class="failure-bar">
+                    <div class="failure-bar-info">
+                        <span>Packaging</span>
+                        <span>16%</span>
+                    </div>
+                    <div class="failure-track">
+                        <div class="failure-fill packaging"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="qe-card">
+                <h2>Common Root Causes</h2>
+
+                <ul class="root-cause-list">
+                    <li>
+                        <strong>Improper Assembly</strong>
+                        <span>15 Cases</span>
+                    </li>
+                    <li>
+                        <strong>Material Defect</strong>
+                        <span>12 Cases</span>
+                    </li>
+                    <li>
+                        <strong>Electrical Connection Failure</strong>
+                        <span>9 Cases</span>
+                    </li>
+                    <li>
+                        <strong>Handling Damage</strong>
+                        <span>7 Cases</span>
+                    </li>
+                    <li>
+                        <strong>Other Causes</strong>
+                        <span>5 Cases</span>
+                    </li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section class="qe-card failure-summary">
+            <h2>Failure Analysis Summary</h2>
+            <p>
+                Mechanical failures are the most frequently recorded category.
+                Improper assembly and material defects are the major root causes.
+                Quality Engineers should prioritize investigation and corrective
+                actions for these categories.
+            </p>
+            <span class="sample-note">Demo data for prototype presentation</span>
+        </section>
+
+    </main>
+
+    <script src="../../js/quality-engineer/qe-common.js"></script>
+    <script src="../../js/quality-engineer/qe-failure-analysis.js"></script>
+    <script src="../../js/quality-engineer/qe-layout.js"></script>
+
+</body>
+</html>

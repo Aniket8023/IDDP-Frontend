@@ -1,0 +1,187 @@
+
+.admin-page {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 24px;
+    color: #292d2f;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.admin-header h1 {
+    margin: 8px 0;
+    font-size: 30px;
+}
+
+.admin-header a {
+    color: #a45b43;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.eyebrow {
+    color: #a45b43;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.admin-stat-card,
+.admin-panel {
+    background: white;
+    border: 1px solid #e7e2dc;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.admin-stat-card span {
+    color: #777;
+    font-size: 14px;
+}
+
+.admin-stat-card h2 {
+    font-size: 28px;
+    margin: 10px 0 0;
+}
+
+.admin-panel {
+    margin-bottom: 24px;
+}
+
+.admin-panel h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin-panel table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.admin-panel th,
+.admin-panel td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+}
+
+.admin-panel th {
+    background: #f7f4ef;
+    color: #555;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.review-grid label,
+.review-description label,
+.admin-panel > label {
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.review-grid p,
+.review-description p {
+    color: #666;
+    margin-top: 7px;
+    line-height: 1.5;
+}
+
+.review-description {
+    margin: 20px 0;
+}
+
+.admin-panel textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 8px;
+    font: inherit;
+}
+
+.approval-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.approval-buttons button,
+.view-btn {
+    border: none;
+    padding: 11px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.approve-btn,
+.view-btn {
+    background: #53715b;
+    color: white;
+}
+
+.reject-btn {
+    background: #a45b43;
+    color: white;
+}
+
+.empty-message {
+    color: #888;
+    text-align: center;
+    padding: 15px;
+}
+
+.approval-message {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #53715b;
+}
+
+@media (max-width: 700px) {
+    .admin-page {
+        padding: 15px;
+    }
+
+    .admin-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .admin-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .review-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .approval-buttons {
+        flex-direction: column;
+    }
+}

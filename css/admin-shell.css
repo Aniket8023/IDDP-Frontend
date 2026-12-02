@@ -1,0 +1,65 @@
+/* Common Admin Sidebar Layout */
+
+.admin-dashboard-layout {
+    min-height: 100vh;
+    background: #f4f1eb;
+}
+
+.admin-dashboard-layout .sidebar {
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.admin-dashboard-layout .sidebar-navigation {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding-right: 3px;
+}
+
+.admin-dashboard-layout .sidebar-bottom {
+    flex-shrink: 0;
+}
+
+.admin-content-main {
+    min-width: 0;
+    flex: 1;
+}
+
+.admin-content-main > .dashboard-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.admin-content-main > .admin-page,
+.admin-content-main > .tracking-page,
+.admin-content-main > .import-page,
+.admin-content-main > .user-page {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+@media (max-width: 760px) {
+    .admin-dashboard-layout .sidebar {
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        height: 100vh;
+        transform: translateX(-100%);
+    }
+
+    .admin-dashboard-layout .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .admin-topbar .menu-toggle {
+        display: block;
+    }
+}

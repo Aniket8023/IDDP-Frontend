@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Data Import | IDDP</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
+    <link rel="stylesheet" href="../../css/data-import.css">
+    <link rel="stylesheet" href="../../css/admin-shell.css">
+</head>
+
+<body>
+
+    <main class="import-page">
+
+        <!-- Page Header -->
+        <header class="import-header">
+            <div>
+                <p class="eyebrow">ADMINISTRATION</p>
+                <h1>Manufacturing Data Import</h1>
+                <p>Upload and preview manufacturing quality records.</p>
+            </div>
+
+            <a href="admin-dashboard.html" class="back-link">
+                Back to Overview
+            </a>
+        </header>
+
+        <!-- Import Information -->
+        <section class="import-info">
+            <div class="info-card">
+                <span>Total Records Imported</span>
+                <h2 id="totalImported">125</h2>
+            </div>
+
+            <div class="info-card">
+                <span>Last Import</span>
+                <h2 id="lastImport">02 Dec 2026</h2>
+            </div>
+
+            <div class="info-card">
+                <span>Supported Format</span>
+                <h2>CSV</h2>
+            </div>
+        </section>
+
+        <!-- Upload Section -->
+        <section class="upload-section">
+
+            <div class="section-title">
+                <h2>Upload Manufacturing Data</h2>
+                <p>Select a CSV file containing manufacturing records.</p>
+            </div>
+
+            <div class="upload-box">
+
+                <div class="upload-icon">↑</div>
+
+                <h3>Choose CSV File</h3>
+
+                <p>
+                    Select your manufacturing data file from your computer.
+                </p>
+
+                <input
+                    type="file"
+                    id="csvFile"
+                    accept=".csv,text/csv"
+                >
+
+                <label for="csvFile" class="upload-button">
+                    Browse File
+                </label>
+
+                <p id="fileName" class="file-name">
+                    No file selected
+                </p>
+
+            </div>
+
+            <div class="import-actions">
+                <button id="previewButton" class="secondary-button">
+                    Preview Data
+                </button>
+
+                <button id="importButton" class="primary-button" disabled>
+                    Import Data
+                </button>
+            </div>
+
+            <p id="importMessage" class="import-message"></p>
+
+        </section>
+
+        <!-- Preview Section -->
+        <section class="preview-section">
+
+            <div class="section-title">
+                <h2>Data Preview</h2>
+                <p>Review the selected file before importing.</p>
+            </div>
+
+            <div class="preview-summary" id="previewSummary">
+                No file preview available.
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead id="previewHead">
+                    </thead>
+
+                    <tbody id="previewBody">
+                        <tr>
+                            <td class="empty-message">
+                                Upload a CSV file to preview records.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="../../js/admin/admin-layout.js"></script>
+    <script src="../../js/admin/data-import.js"></script>
+
+</body>
+</html>

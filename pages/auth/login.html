@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign In | IDDP</title>
+
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/forms.css">
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-layout">
+
+        <!-- LEFT BRANDING PANEL -->
+
+        <aside class="auth-brand-panel">
+
+            <a href="../../index.html" class="auth-logo">
+                <div class="logo-icon">I</div>
+
+                <div>
+                    <h2>IDDP<span>.</span></h2>
+                    <p>INTELLIGENT DISPOSITION</p>
+                </div>
+            </a>
+
+            <div class="brand-content">
+
+                <span class="eyebrow">INTELLIGENT MANUFACTURING</span>
+
+                <h1>
+                    Make every<br>
+                    disposition<br>
+                    <span>decision count.</span>
+                </h1>
+
+                <p>
+                    Connect quality intelligence, product history,
+                    and recovery insights to make better
+                    manufacturing decisions.
+                </p>
+
+                <div class="brand-features">
+
+                    <div>
+                        <span>01</span>
+                        <p>Centralized quality intelligence</p>
+                    </div>
+
+                    <div>
+                        <span>02</span>
+                        <p>Intelligent disposition recommendations</p>
+                    </div>
+
+                    <div>
+                        <span>03</span>
+                        <p>Complete product traceability</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="brand-footer">
+                SMARTER DECISIONS. SUSTAINABLE MANUFACTURING.
+            </div>
+
+        </aside>
+
+
+        <!-- LOGIN FORM PANEL -->
+
+        <main class="auth-form-panel">
+
+            <a href="../../index.html" class="back-link">
+                ← Back to Home
+            </a>
+
+            <div class="auth-form-container">
+
+                <div class="form-heading">
+
+                    <span class="eyebrow">WELCOME BACK</span>
+
+                    <h2>Sign in to IDDP</h2>
+
+                    <p>
+                        Enter your credentials to access
+                        your stakeholder workspace.
+                    </p>
+
+                </div>
+
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+
+                        <label for="role">Select your role</label>
+
+                        <select id="role" name="role" required>
+
+                            <option value="">
+                                Choose stakeholder role
+                            </option>
+
+                            <option value="Admin / Plant Head">
+                                Admin / Plant Head
+                            </option>
+
+                            <option value="Operator">
+                                Operator
+                            </option>
+
+                            <option value="Quality Engineer">
+                                Quality Engineer
+                            </option>
+
+                            <option value="Recovery Engineer">
+                                Recovery Engineer
+                            </option>
+
+                            <option value="Sustainability Engineer">
+                                Sustainability Engineer
+                            </option>
+
+                            <option value="Service Engineer">
+                                Service Engineer
+                            </option>
+
+                        </select>
+
+                        <small class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Work Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="name@company.com"
+                            autocomplete="username"
+                            required
+                        >
+
+                        <small class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <div class="label-row">
+
+                            <label for="password">Password</label>
+
+                            <a href="#" id="forgotPassword">
+                                Forgot password?
+                            </a>
+
+                        </div>
+
+                        <div class="password-wrapper">
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="togglePassword">
+                                Show
+                            </button>
+
+                        </div>
+
+                        <small class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="remember-row">
+
+                        <label class="checkbox-label">
+
+                            <input type="checkbox" id="rememberMe">
+
+                            Remember me
+
+                        </label>
+
+                    </div>
+
+
+                    <div id="loginMessage" class="form-message"
+                         aria-live="polite"></div>
+
+
+                    <button type="submit"
+                            class="auth-submit-btn"
+                            id="loginButton">
+
+                        Sign In to Workspace →
+
+                    </button>
+
+                </form>
+
+
+                <div class="auth-divider">
+                    <span>NEW TO IDDP?</span>
+                </div>
+
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <a href="register.html">Request Access</a>
+                </p>
+
+
+                <div class="security-note">
+                    <span>▣</span>
+                    Authorized stakeholder access only.
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="../../js/auth/validation.js"></script>
+    <script src="../../js/auth/login.js"></script>
+
+</body>
+</html>
