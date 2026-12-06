@@ -1,154 +1,30 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Disposition Approval | IDDP</title>
-
-    <link rel="stylesheet" href="../../css/style.css">
-    <link rel="stylesheet" href="../../css/dashboard.css">
-    <link rel="stylesheet" href="../../css/admin.css">
-    <link rel="stylesheet" href="../../css/admin-shell.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disposition Approval · IDDP</title>
+<meta name="description" content="IDDP - Intelligent Disposition Decision Platform">
+<link rel="icon" href="../../assets/images/logo.svg">
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../assets/css/base.css">
+<link rel="stylesheet" href="../../assets/css/components.css">
+<link rel="stylesheet" href="../../assets/css/animations.css">
+<link rel="stylesheet" href="../../assets/css/layout.css">
 </head>
 <body>
-
-    <main class="admin-page">
-
-        <header class="admin-header">
-            <div>
-                <p class="eyebrow">ADMIN / PLANT HEAD</p>
-                <h1>Disposition Approval</h1>
-                <p>Review and approve Quality Engineer recommendations.</p>
-            </div>
-
-            <a href="../dashboard/dashboard.html">← Dashboard</a>
-        </header>
-
-        <!-- Summary Cards -->
-        <section class="admin-stats">
-
-            <article class="admin-stat-card">
-                <span>Pending Approval</span>
-                <h2 id="pendingCount">0</h2>
-            </article>
-
-            <article class="admin-stat-card">
-                <span>Approved</span>
-                <h2 id="approvedCount">0</h2>
-            </article>
-
-            <article class="admin-stat-card">
-                <span>Rejected</span>
-                <h2 id="rejectedCount">0</h2>
-            </article>
-
-        </section>
-
-        <!-- Pending NCR Table -->
-        <section class="admin-panel">
-            <h2>Pending Recommendations</h2>
-
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th>NCR ID</th>
-                            <th>Product</th>
-                            <th>Defect</th>
-                            <th>Recommended Action</th>
-                            <th>Priority</th>
-                            <th>Action</th>
-                        </tr>
-                    </thead>
-
-                    <tbody id="approvalTableBody">
-                        <!-- JavaScript will load records here -->
-                    </tbody>
-                </table>
-            </div>
-
-            <p id="emptyApprovalMessage" class="empty-message">
-                No pending recommendations available.
-            </p>
-        </section>
-
-        <!-- NCR Review Section -->
-        <section class="admin-panel" id="reviewSection" hidden>
-
-            <h2>Review NCR Recommendation</h2>
-
-            <div class="review-grid">
-
-                <div>
-                    <label>NCR ID</label>
-                    <p id="reviewNcrId">-</p>
-                </div>
-
-                <div>
-                    <label>Product Name</label>
-                    <p id="reviewProduct">-</p>
-                </div>
-
-                <div>
-                    <label>Defect Category</label>
-                    <p id="reviewDefect">-</p>
-                </div>
-
-                <div>
-                    <label>Priority</label>
-                    <p id="reviewPriority">-</p>
-                </div>
-
-                <div>
-                    <label>Recommended Disposition</label>
-                    <p id="reviewDisposition">-</p>
-                </div>
-
-                <div>
-                    <label>System Recommendation</label>
-                    <p id="reviewSystemRecommendation">-</p>
-                </div>
-
-            </div>
-
-            <div class="review-description">
-                <label>Quality Engineer's Reasoning</label>
-                <p id="reviewReason">-</p>
-            </div>
-
-            <div class="review-description">
-                <label>Quality Engineer's Override Reason</label>
-                <p id="reviewOverrideReason">No override applied.</p>
-            </div>
-
-            <label for="plantHeadFeedback">Feedback / Rejection Reason</label>
-            <textarea
-                id="plantHeadFeedback"
-                rows="4"
-                placeholder="Enter feedback or reason for rejection..."
-            ></textarea>
-
-            <div class="approval-buttons">
-
-                <button type="button" id="approveButton" class="approve-btn">
-                    Approve Recommendation
-                </button>
-
-                <button type="button" id="rejectButton" class="reject-btn">
-                    Reject & Send Feedback
-                </button>
-
-            </div>
-
-            <p id="approvalMessage" class="approval-message"></p>
-
-        </section>
-
-    </main>
-
-    <script src="../../js/admin/admin-layout.js"></script>
-    <script src="../../js/admin/disposition-approval.js"></script>
-
+<div class="boot" role="status" aria-label="Loading"><span class="spinner"></span></div>
+<noscript><p style="padding:24px">IDDP needs JavaScript enabled.</p></noscript>
+<script src="../../assets/js/core/util.js"></script>
+<script src="../../assets/js/core/icons.js"></script>
+<script src="../../assets/js/core/store.js"></script>
+<script src="../../assets/js/core/validators.js"></script>
+<script src="../../assets/js/core/auth.js"></script>
+<script src="../../assets/js/core/ui.js"></script>
+<script src="../../assets/js/core/charts.js"></script>
+<script src="../../assets/js/core/workflow.js"></script>
+<script src="../../assets/js/core/ncr-ui.js"></script>
+<script src="../../assets/js/core/shell.js"></script>
+<script src="../../assets/js/pages/admin/disposition-approval.js"></script>
 </body>
 </html>

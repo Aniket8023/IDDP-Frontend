@@ -1,0 +1,62 @@
+[
+ {
+  "id": "AC-001",
+  "code": "IDDP-PUNE-2026",
+  "plant": "Pune Plant",
+  "roleScope": "Any",
+  "status": "Active",
+  "created": "2026-08-08",
+  "expires": "2027-08-03",
+  "maxUses": 50,
+  "used": 14,
+  "createdBy": "Rajesh Menon"
+ },
+ {
+  "id": "AC-002",
+  "code": "IDDP-CHENNAI-2026",
+  "plant": "Chennai Plant",
+  "roleScope": "Any",
+  "status": "Active",
+  "created": "2026-09-07",
+  "expires": "2027-06-24",
+  "maxUses": 30,
+  "used": 6,
+  "createdBy": "Rajesh Menon"
+ },
+ {
+  "id": "AC-003",
+  "code": "IDDP-HOSUR-2026",
+  "plant": "Hosur Plant",
+  "roleScope": "Any",
+  "status": "Active",
+  "created": "2026-10-07",
+  "expires": "2027-10-02",
+  "maxUses": 25,
+  "used": 3,
+  "createdBy": "Rajesh Menon"
+ },
+ {
+  "id": "AC-004",
+  "code": "IDDP-OLD-2025",
+  "plant": "Pune Plant",
+  "roleScope": "Any",
+  "status": "Expired",
+  "created": "2025-07-24",
+  "expires": "2026-08-08",
+  "maxUses": 20,
+  "used": 20,
+  "createdBy": "Rajesh Menon"
+ },
+ {
+  "id": "AC-005",
+  "code": "IDDP-TEMP-001",
+  "plant": "Gurugram Plant",
+  "roleScope": "Operator",
+  "status": "Revoked",
+  "created": "2026-10-27",
+  "expires": "2026-12-16",
+  "maxUses": 5,
+  "used": 1,
+  "createdBy": "Rajesh Menon"
+ }
+]

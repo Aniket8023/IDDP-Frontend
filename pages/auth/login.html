@@ -1,252 +1,54 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Sign In | IDDP</title>
-
-    <link rel="stylesheet" href="../../css/style.css">
-    <link rel="stylesheet" href="../../css/forms.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign in · IDDP</title>
+<link rel="icon" href="../../assets/images/logo.svg">
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../assets/css/base.css">
+<link rel="stylesheet" href="../../assets/css/components.css">
+<link rel="stylesheet" href="../../assets/css/animations.css">
+<link rel="stylesheet" href="../../assets/css/layout.css">
 </head>
-
-<body class="auth-body">
-
-    <div class="auth-layout">
-
-        <!-- LEFT BRANDING PANEL -->
-
-        <aside class="auth-brand-panel">
-
-            <a href="../../index.html" class="auth-logo">
-                <div class="logo-icon">I</div>
-
-                <div>
-                    <h2>IDDP<span>.</span></h2>
-                    <p>INTELLIGENT DISPOSITION</p>
-                </div>
-            </a>
-
-            <div class="brand-content">
-
-                <span class="eyebrow">INTELLIGENT MANUFACTURING</span>
-
-                <h1>
-                    Make every<br>
-                    disposition<br>
-                    <span>decision count.</span>
-                </h1>
-
-                <p>
-                    Connect quality intelligence, product history,
-                    and recovery insights to make better
-                    manufacturing decisions.
-                </p>
-
-                <div class="brand-features">
-
-                    <div>
-                        <span>01</span>
-                        <p>Centralized quality intelligence</p>
-                    </div>
-
-                    <div>
-                        <span>02</span>
-                        <p>Intelligent disposition recommendations</p>
-                    </div>
-
-                    <div>
-                        <span>03</span>
-                        <p>Complete product traceability</p>
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="brand-footer">
-                SMARTER DECISIONS. SUSTAINABLE MANUFACTURING.
-            </div>
-
-        </aside>
-
-
-        <!-- LOGIN FORM PANEL -->
-
-        <main class="auth-form-panel">
-
-            <a href="../../index.html" class="back-link">
-                ← Back to Home
-            </a>
-
-            <div class="auth-form-container">
-
-                <div class="form-heading">
-
-                    <span class="eyebrow">WELCOME BACK</span>
-
-                    <h2>Sign in to IDDP</h2>
-
-                    <p>
-                        Enter your credentials to access
-                        your stakeholder workspace.
-                    </p>
-
-                </div>
-
-
-                <form id="loginForm">
-
-                    <div class="form-group">
-
-                        <label for="role">Select your role</label>
-
-                        <select id="role" name="role" required>
-
-                            <option value="">
-                                Choose stakeholder role
-                            </option>
-
-                            <option value="Admin / Plant Head">
-                                Admin / Plant Head
-                            </option>
-
-                            <option value="Operator">
-                                Operator
-                            </option>
-
-                            <option value="Quality Engineer">
-                                Quality Engineer
-                            </option>
-
-                            <option value="Recovery Engineer">
-                                Recovery Engineer
-                            </option>
-
-                            <option value="Sustainability Engineer">
-                                Sustainability Engineer
-                            </option>
-
-                            <option value="Service Engineer">
-                                Service Engineer
-                            </option>
-
-                        </select>
-
-                        <small class="error-message"></small>
-
-                    </div>
-
-
-                    <div class="form-group">
-
-                        <label for="email">Work Email Address</label>
-
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            placeholder="name@company.com"
-                            autocomplete="username"
-                            required
-                        >
-
-                        <small class="error-message"></small>
-
-                    </div>
-
-
-                    <div class="form-group">
-
-                        <div class="label-row">
-
-                            <label for="password">Password</label>
-
-                            <a href="#" id="forgotPassword">
-                                Forgot password?
-                            </a>
-
-                        </div>
-
-                        <div class="password-wrapper">
-
-                            <input
-                                type="password"
-                                id="password"
-                                name="password"
-                                placeholder="Enter your password"
-                                autocomplete="current-password"
-                                required
-                            >
-
-                            <button
-                                type="button"
-                                class="password-toggle"
-                                id="togglePassword">
-                                Show
-                            </button>
-
-                        </div>
-
-                        <small class="error-message"></small>
-
-                    </div>
-
-
-                    <div class="remember-row">
-
-                        <label class="checkbox-label">
-
-                            <input type="checkbox" id="rememberMe">
-
-                            Remember me
-
-                        </label>
-
-                    </div>
-
-
-                    <div id="loginMessage" class="form-message"
-                         aria-live="polite"></div>
-
-
-                    <button type="submit"
-                            class="auth-submit-btn"
-                            id="loginButton">
-
-                        Sign In to Workspace →
-
-                    </button>
-
-                </form>
-
-
-                <div class="auth-divider">
-                    <span>NEW TO IDDP?</span>
-                </div>
-
-
-                <p class="auth-switch">
-                    Don't have an account?
-                    <a href="register.html">Request Access</a>
-                </p>
-
-
-                <div class="security-note">
-                    <span>▣</span>
-                    Authorized stakeholder access only.
-                </div>
-
-            </div>
-
-        </main>
-
+<body>
+<div class="auth">
+  <aside class="auth-side">
+    <span class="orb" style="width:260px;height:260px;background:#14b8a6;top:-60px;right:-60px"></span>
+    <span class="orb" style="width:200px;height:200px;background:#0ea5e9;bottom:80px;left:-60px;animation-delay:-3s"></span>
+    <a class="brand" href="../../index.html" style="padding:0"><span class="brand-mark">ID</span><span class="brand-text"><strong>IDDP</strong><small style="color:#b8c7da">Intelligent Disposition Decision Platform</small></span></a>
+    <div>
+      <h2>Make faster, smarter disposition decisions.</h2>
+      <ul id="sideList"></ul>
     </div>
-
-    <script src="../../js/auth/validation.js"></script>
-    <script src="../../js/auth/login.js"></script>
-
+    <small style="opacity:.6">Demo environment · data is stored in this browser only</small>
+  </aside>
+  <main class="auth-main">
+    <div class="auth-box">
+      <h1>Welcome back</h1>
+      <p class="muted">Sign in to your role-based workspace.</p>
+      <div id="loginAlert" role="alert"></div>
+      <form id="loginForm" novalidate class="form-grid" style="grid-template-columns:1fr">
+        <div class="field"><label for="role">Sign in as</label><select class="select" id="role" name="role"><option value="">Any role (detect automatically)</option></select></div>
+        <div class="field"><label for="email">Email address <span class="req">*</span></label><div class="input-icon" id="emailWrap"></div><span class="err"></span></div>
+        <div class="field"><label for="password">Password <span class="req">*</span></label>
+          <div class="input-group"><input class="input" id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password"><button type="button" class="btn btn-ghost btn-icon suffix" id="togglePw" aria-label="Show password"></button></div><span class="err"></span></div>
+        <div class="flex between items-center wrap"><label class="check"><input type="checkbox" id="remember"> Remember my email</label><a href="forgot-password.html">Forgot password?</a></div>
+        <button class="btn btn-lg btn-block" type="submit" id="loginBtn">Sign in</button>
+      </form>
+      <p class="center mt-4">New to IDDP? <a href="register.html"><strong>Create an account</strong></a></p>
+      <div class="demo-box"><h4>Demo accounts · click to fill</h4><div class="demo-grid" id="demoGrid"></div></div>
+    </div>
+  </main>
+</div>
+<button class="icon-btn theme-float" id="themeBtn" aria-label="Toggle theme"></button>
+<script src="../../assets/js/core/util.js"></script>
+<script src="../../assets/js/core/icons.js"></script>
+<script src="../../assets/js/core/store.js"></script>
+<script src="../../assets/js/core/validators.js"></script>
+<script src="../../assets/js/core/auth.js"></script>
+<script src="../../assets/js/core/ui.js"></script>
+<script src="../../assets/js/core/shell.js"></script>
+<script src="../../assets/js/pages/auth/login.js"></script>
 </body>
 </html>

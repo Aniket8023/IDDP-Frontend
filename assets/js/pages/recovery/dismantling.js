@@ -1,0 +1,17 @@
+IDDP.page({ ws: "recovery", nav: "dismantling", title: "Dismantling Plans" }, async ({ user, el }) => {
+  const I = IDDP, U = I.ui, V = I.validate, { esc, icon } = I;
+  const draw = () => {
+    const R = I.store.doc("recovery");
+    el.innerHTML = `${U.pageHead({ eyebrow: "Recovery", title: "Dismantling plans", subtitle: "Plan safe, traceable teardown of scrapped units.", actions: `<button class="btn" id="add">${icon("plus-circle")} New plan</button>` })}
+    <div class="grid g-3 stagger">${["Planned", "In Progress", "Completed"].map((s, i) => U.kpi({ label: s, value: R.plans.filter((p) => p.status === s).length, icon: ["calendar", "wrench", "check-circle"][i], color: ["info", "warn", "ok"][i] })).join("")}</div>
+    <div class="grid g-auto mt-4">${R.plans.map((p) => `<div class="card hover"><div class="flex between items-center"><strong class="mono">${esc(p.id)}</strong><span class="badge ${p.status === "Completed" ? "b-ok" : p.status === "In Progress" ? "b-warn" : "b-info"}">${esc(p.status)}</span></div><h4 class="mt-2">${esc(p.product)}</h4><small class="muted">${esc(p.ncrId)} · ${p.estHours} h · planned ${I.fmtDate(p.planned)}</small><ol style="padding-left:18px;font-size:.86rem;color:var(--text-2);line-height:1.8">${p.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol><div class="flex gap-2 wrap">${p.status === "Planned" ? `<button class="btn btn-sm" data-s="${p.id}|In Progress">${icon("wrench")} Start</button>` : ""}${p.status === "In Progress" ? `<button class="btn btn-ok btn-sm" data-s="${p.id}|Completed">${icon("check")} Complete</button>` : ""}</div></div>`).join("") || U.empty("No plans", "", "wrench")}</div>`;
+    I.$$("[data-s]", el).forEach((b) => (b.onclick = () => { const [id, st] = b.dataset.s.split("|"); R.plans.find((p) => p.id === id).status = st; I.store.saveDoc("recovery", R); I.audit("Dismantling plan", "Plan", id, st, user); U.toast(`${id}: ${st}.`); draw(); }));
+    I.$("#add", el).onclick = async () => {
+      const ncrs = I.store.all("ncrs").filter((n) => n.disposition && (n.disposition.finalDecision || n.disposition.decision) === "Scrap" && !R.plans.some((p) => p.ncrId === n.id));
+      const v = await U.ask({ title: "New dismantling plan", size: "lg", ok: "Create plan", fields: [{ name: "ncr", label: "Scrapped NCR", type: "select", required: true, options: ncrs.map((n) => ({ value: n.id, label: `${n.id} · ${n.productName}` })) }, { name: "planned", label: "Planned date", type: "date", required: true, value: I.today() }, { name: "hours", label: "Estimated hours", type: "number", required: true, validate: (x) => (!x || +x < 1 || +x > 200 ? "Enter 1-200 hours." : null), value: "6" }, { name: "steps", label: "Steps (one per line)", type: "textarea", required: true, validate: V.required("Steps"), value: "Isolate power and drain fluids\nRemove housing and fasteners\nExtract boards and wiring\nSort by material type\nTag reusable components" }] });
+      if (!v) return; const n = I.wf.get(v.ncr);
+      R.plans.unshift({ id: "DIS-" + String(R.plans.length + 1).padStart(3, "0"), ncrId: n.id, product: n.productName, owner: user.fullName, status: "Planned", planned: v.planned, steps: v.steps.split("\n").map((s) => s.trim()).filter(Boolean), estHours: +v.hours }); I.store.saveDoc("recovery", R); I.audit("Create dismantling plan", "Plan", n.id, n.productName, user); U.toast("Dismantling plan created."); draw();
+    };
+  };
+  draw();
+});

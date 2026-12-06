@@ -1,0 +1,180 @@
+[
+ {
+  "id": "RUL-01",
+  "name": "Critical severity with high repair ratio",
+  "active": true,
+  "disposition": "Scrap",
+  "weight": 30,
+  "when": {
+   "severity": [
+    "Critical"
+   ],
+   "minRepairCostRatio": 0.5
+  },
+  "rationale": "Critical severity and repair cost above 50% of unit cost makes scrap the economical choice."
+ },
+ {
+  "id": "RUL-02",
+  "name": "Low repair ratio favours repair",
+  "active": true,
+  "disposition": "Repair",
+  "weight": 25,
+  "when": {
+   "maxRepairCostRatio": 0.35
+  },
+  "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+ },
+ {
+  "id": "RUL-03",
+  "name": "Cosmetic or dimensional minor defects",
+  "active": true,
+  "disposition": "Rework",
+  "weight": 28,
+  "when": {
+   "defectCategory": [
+    "Surface / Cosmetic",
+    "Dimensional"
+   ],
+   "severity": [
+    "Low",
+    "Medium"
+   ]
+  },
+  "rationale": "Minor cosmetic/dimensional defects can be corrected by reprocessing."
+ },
+ {
+  "id": "RUL-04",
+  "name": "Recurring defect on same model",
+  "active": true,
+  "disposition": "Scrap",
+  "weight": 18,
+  "when": {
+   "minRecurrence": 4,
+   "severity": [
+    "High",
+    "Critical"
+   ]
+  },
+  "rationale": "The defect has recurred 4+ times on this model; stop investing in individual units."
+ },
+ {
+  "id": "RUL-05",
+  "name": "Electrical faults in warranty",
+  "active": true,
+  "disposition": "Repair",
+  "weight": 20,
+  "when": {
+   "defectCategory": [
+    "Electrical",
+    "Software / Firmware"
+   ],
+   "warranty": true
+  },
+  "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+ },
+ {
+  "id": "RUL-06",
+  "name": "Material contamination",
+  "active": true,
+  "disposition": "Scrap",
+  "weight": 26,
+  "when": {
+   "defectCategory": [
+    "Contamination",
+    "Material"
+   ],
+   "severity": [
+    "High",
+    "Critical"
+   ]
+  },
+  "rationale": "Material or contamination defects of high severity compromise safety and cannot be reliably reworked."
+ },
+ {
+  "id": "RUL-07",
+  "name": "Assembly errors",
+  "active": true,
+  "disposition": "Rework",
+  "weight": 24,
+  "when": {
+   "defectCategory": [
+    "Assembly"
+   ]
+  },
+  "rationale": "Assembly errors are corrected by re-assembly with verification."
+ },
+ {
+  "id": "RUL-08",
+  "name": "Machine-caused defects with medium severity",
+  "active": true,
+  "disposition": "Rework",
+  "weight": 15,
+  "when": {
+   "rootCauseCategory": [
+    "Machine",
+    "Method"
+   ],
+   "severity": [
+    "Medium",
+    "High"
+   ]
+  },
+  "rationale": "Process-originated defects are typically reworkable once the process is corrected."
+ },
+ {
+  "id": "RUL-09",
+  "name": "Supplier material defect",
+  "active": true,
+  "disposition": "Scrap",
+  "weight": 14,
+  "when": {
+   "rootCauseCategory": [
+    "Supplier",
+    "Material"
+   ],
+   "minRepairCostRatio": 0.35
+  },
+  "rationale": "Supplier material defects with moderate repair cost are scrapped and claimed back from the vendor."
+ },
+ {
+  "id": "RUL-10",
+  "name": "Performance drift in warranty",
+  "active": true,
+  "disposition": "Repair",
+  "weight": 16,
+  "when": {
+   "defectCategory": [
+    "Performance"
+   ],
+   "warranty": true,
+   "maxRepairCostRatio": 0.5
+  },
+  "rationale": "Performance drift can be recalibrated or repaired under warranty."
+ },
+ {
+  "id": "RUL-11",
+  "name": "Design related failures",
+  "active": false,
+  "disposition": "Scrap",
+  "weight": 12,
+  "when": {
+   "rootCauseCategory": [
+    "Design"
+   ]
+  },
+  "rationale": "Design flaws require engineering change; units are scrapped."
+ },
+ {
+  "id": "RUL-12",
+  "name": "Low severity default",
+  "active": true,
+  "disposition": "Rework",
+  "weight": 10,
+  "when": {
+   "severity": [
+    "Low"
+   ]
+  },
+  "rationale": "Low severity issues default to rework."
+ }
+]

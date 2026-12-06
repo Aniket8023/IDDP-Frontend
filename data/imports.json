@@ -1,0 +1,35 @@
+[
+ {
+  "id": "IMP-001",
+  "file": "products_master_q3.csv",
+  "type": "Product Master",
+  "rows": 1240,
+  "valid": 1232,
+  "rejected": 8,
+  "status": "Completed",
+  "at": "2026-11-06T09:00:00.000Z",
+  "by": "Rajesh Menon"
+ },
+ {
+  "id": "IMP-002",
+  "file": "warranty_claims_2026.csv",
+  "type": "Warranty History",
+  "rows": 860,
+  "valid": 860,
+  "rejected": 0,
+  "status": "Completed",
+  "at": "2026-11-18T09:00:00.000Z",
+  "by": "Rajesh Menon"
+ },
+ {
+  "id": "IMP-003",
+  "file": "repair_history_sap.json",
+  "type": "Repair History",
+  "rows": 2310,
+  "valid": 2285,
+  "rejected": 25,
+  "status": "Completed",
+  "at": "2026-11-27T09:00:00.000Z",
+  "by": "Rajesh Menon"
+ }
+]

@@ -1,0 +1,5989 @@
+[
+ {
+  "id": "NCR-2026-0001",
+  "title": "Communication fault on bus",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-030",
+  "productName": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-24-0437",
+  "batch": "B25-CP-12",
+  "defectCategory": "Assembly",
+  "failureType": "Communication failure",
+  "severity": "Medium",
+  "quantity": 4,
+  "line": "Line E - Assembly",
+  "machine": "PRS-33",
+  "vendor": "Bharat Electricals",
+  "description": "Found during in-process inspection on shift C; batch partially quarantined.",
+  "customer": "",
+  "complaint": "",
+  "status": "Closed",
+  "stage": "Closed",
+  "priority": "Normal",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [
+   {
+    "name": "defect_photo_1.jpg",
+    "size": 144164
+   }
+  ],
+  "createdAt": "2026-04-20T10:00:00.000Z",
+  "updatedAt": "2026-05-20T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Communication failure caused by process deviation",
+   "rootCause": "Insufficient heat sink margin",
+   "rootCauseCategory": "Design",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited communication failure",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Insufficient heat sink margin"
+   ],
+   "correctiveAction": "Updated work instruction and retrained operators",
+   "preventiveAction": "Supplier corrective action request raised",
+   "estRepairCost": 13665,
+   "updatedAt": "2026-04-20T10:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-04-23T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 93,
+   "scores": {
+    "Rework": 11,
+    "Repair": 57,
+    "Scrap": 25
+   },
+   "matched": [
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    },
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    }
+   ],
+   "similar": [
+    "KB-H031",
+    "KB-H021",
+    "KB-H017"
+   ],
+   "recurrence": 0,
+   "warranty": true,
+   "repairCostRatio": 0.19,
+   "reasons": [
+    "Estimated repair cost is 18% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 10800,
+    "Repair": 13665,
+    "Scrap": 59040
+   },
+   "generatedAt": "2026-04-24T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Scrap",
+   "systemRecommended": "Repair",
+   "qeOverride": true,
+   "qeOverrideReason": "Field data suggests a different action is viable.",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-04-25T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-04-28T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-04-28T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Scrap"
+  },
+  "execution": {
+   "status": "Closed",
+   "owner": "Neha Kulkarni",
+   "target": "2026-05-10",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-05-02T09:00:00.000Z",
+     "by": "Neha Kulkarni",
+     "status": "In Progress",
+     "note": "Work started"
+    },
+    {
+     "at": "2026-05-20T16:00:00.000Z",
+     "by": "Neha Kulkarni",
+     "status": "Closed",
+     "note": "Outcome recorded"
+    }
+   ],
+   "startedAt": "2026-05-02T09:00:00.000Z",
+   "actualDate": "2026-05-20",
+   "closedAt": "2026-05-20T16:00:00.000Z",
+   "outcome": {
+    "result": "Scrapped - components recovered",
+    "notes": "Updated work instruction and retrained operators",
+    "actualCost": 61200,
+    "recoveryValue": 14720
+   }
+  },
+  "timeline": [
+   {
+    "at": "2026-04-20T10:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   },
+   {
+    "at": "2026-04-21T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-04-23T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Insufficient heat sink margin"
+   },
+   {
+    "at": "2026-04-24T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (93% confidence)"
+   },
+   {
+    "at": "2026-04-25T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-04-28T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-05-02T09:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "Execution update",
+    "note": "In Progress"
+   },
+   {
+    "at": "2026-05-20T16:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "Outcome recorded & case closed",
+    "note": "Scrapped - components recovered"
+   }
+  ],
+  "closedAt": "2026-05-20T16:00:00.000Z"
+ },
+ {
+  "id": "NCR-2026-0002",
+  "title": "Abnormal vibration and noise",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-027",
+  "productName": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-25-0983",
+  "batch": "B26-BA-02",
+  "defectCategory": "Contamination",
+  "failureType": "Vibration / Noise",
+  "severity": "Medium",
+  "quantity": 4,
+  "line": "Line E - Assembly",
+  "machine": "SLD-12",
+  "vendor": "Kaveri Castings",
+  "description": "Intermittent behaviour reproduced at the service center with test load.",
+  "customer": "",
+  "complaint": "",
+  "status": "Repair",
+  "stage": "Executing",
+  "priority": "Normal",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [],
+  "createdAt": "2026-10-11T11:00:00.000Z",
+  "updatedAt": "2026-10-23T09:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Vibration / Noise caused by process deviation",
+   "rootCause": "Test jig tolerance too wide",
+   "rootCauseCategory": "Measurement",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited vibration / noise",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Test jig tolerance too wide"
+   ],
+   "correctiveAction": "Updated work instruction and retrained operators",
+   "preventiveAction": "Replaced tooling and re-qualified process",
+   "estRepairCost": 2930,
+   "updatedAt": "2026-10-11T11:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-10-14T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 74,
+   "scores": {
+    "Rework": 14,
+    "Repair": 64,
+    "Scrap": 16
+   },
+   "matched": [
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    },
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    }
+   ],
+   "similar": [
+    "KB-H015",
+    "KB-H016",
+    "KB-H034"
+   ],
+   "recurrence": 0,
+   "warranty": true,
+   "repairCostRatio": 0.3,
+   "reasons": [
+    "Estimated repair cost is 29% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 1470,
+    "Repair": 2930,
+    "Scrap": 8035
+   },
+   "generatedAt": "2026-10-15T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Repair",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-10-16T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-10-19T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-10-19T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Repair"
+  },
+  "execution": {
+   "status": "In Progress",
+   "owner": "Vikram Singh",
+   "target": "2026-12-16",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-10-23T09:00:00.000Z",
+     "by": "Vikram Singh",
+     "status": "In Progress",
+     "note": "Work started"
+    }
+   ],
+   "startedAt": "2026-10-23T09:00:00.000Z"
+  },
+  "timeline": [
+   {
+    "at": "2026-10-11T11:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   },
+   {
+    "at": "2026-10-12T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-10-14T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Test jig tolerance too wide"
+   },
+   {
+    "at": "2026-10-15T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (74% confidence)"
+   },
+   {
+    "at": "2026-10-16T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-10-19T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-10-23T09:00:00.000Z",
+    "by": "Vikram Singh",
+    "action": "Execution update",
+    "note": "In Progress"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0003",
+  "title": "Corrosion on terminals",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-028",
+  "productName": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-26-0859",
+  "batch": "B26-CP-03",
+  "defectCategory": "Electrical",
+  "failureType": "Corrosion",
+  "severity": "High",
+  "quantity": 2,
+  "line": "Line E - Assembly",
+  "machine": "TST-19",
+  "vendor": "Bharat Electricals",
+  "description": "Reported by customer after 101 days in field service.",
+  "customer": "",
+  "complaint": "",
+  "status": "Closed",
+  "stage": "Closed",
+  "priority": "High",
+  "reportedBy": "USR-005",
+  "reporter": "Sunita Rao",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [],
+  "createdAt": "2026-08-08T12:00:00.000Z",
+  "updatedAt": "2026-09-07T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Corrosion caused by process deviation",
+   "rootCause": "Bearing lot with hardness out of spec",
+   "rootCauseCategory": "Supplier",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited corrosion",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Bearing lot with hardness out of spec"
+   ],
+   "correctiveAction": "Supplier corrective action request raised",
+   "preventiveAction": "Updated work instruction and retrained operators",
+   "estRepairCost": 42256,
+   "updatedAt": "2026-08-08T12:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-08-11T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 83,
+   "scores": {
+    "Rework": 21,
+    "Repair": 68,
+    "Scrap": 31
+   },
+   "matched": [
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    },
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    }
+   ],
+   "similar": [
+    "KB-H016",
+    "KB-H024",
+    "KB-H021"
+   ],
+   "recurrence": 5,
+   "warranty": true,
+   "repairCostRatio": 0.59,
+   "reasons": [
+    "Estimated repair cost is 58% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 10800,
+    "Repair": 42256,
+    "Scrap": 59040
+   },
+   "generatedAt": "2026-08-12T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Rework",
+   "systemRecommended": "Repair",
+   "qeOverride": true,
+   "qeOverrideReason": "Field data suggests a different action is viable.",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-08-13T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-08-16T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-08-16T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Rework"
+  },
+  "execution": {
+   "status": "Closed",
+   "owner": "Vikram Singh",
+   "target": "2026-08-28",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-08-20T09:00:00.000Z",
+     "by": "Vikram Singh",
+     "status": "In Progress",
+     "note": "Work started"
+    },
+    {
+     "at": "2026-09-07T16:00:00.000Z",
+     "by": "Vikram Singh",
+     "status": "Closed",
+     "note": "Outcome recorded"
+    }
+   ],
+   "startedAt": "2026-08-20T09:00:00.000Z",
+   "actualDate": "2026-09-07",
+   "closedAt": "2026-09-07T16:00:00.000Z",
+   "outcome": {
+    "result": "Resolved - defect eliminated",
+    "notes": "Supplier corrective action request raised",
+    "actualCost": 10080,
+    "recoveryValue": 0
+   }
+  },
+  "timeline": [
+   {
+    "at": "2026-08-08T12:00:00.000Z",
+    "by": "Sunita Rao",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with High severity"
+   },
+   {
+    "at": "2026-08-09T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-08-11T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Bearing lot with hardness out of spec"
+   },
+   {
+    "at": "2026-08-12T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (83% confidence)"
+   },
+   {
+    "at": "2026-08-13T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Rework"
+   },
+   {
+    "at": "2026-08-16T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Rework"
+   },
+   {
+    "at": "2026-08-20T09:00:00.000Z",
+    "by": "Vikram Singh",
+    "action": "Execution update",
+    "note": "In Progress"
+   },
+   {
+    "at": "2026-09-07T16:00:00.000Z",
+    "by": "Vikram Singh",
+    "action": "Outcome recorded & case closed",
+    "note": "Resolved - defect eliminated"
+   }
+  ],
+  "closedAt": "2026-09-07T16:00:00.000Z"
+ },
+ {
+  "id": "NCR-2026-0004",
+  "title": "Short circuit detected during test",
+  "type": "Customer Return",
+  "productId": "PRD-029",
+  "productName": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-25-0176",
+  "batch": "B26-CP-02",
+  "defectCategory": "Contamination",
+  "failureType": "Short circuit",
+  "severity": "Medium",
+  "quantity": 3,
+  "line": "Line E - Assembly",
+  "machine": "ASM-05",
+  "vendor": "Bharat Electricals",
+  "description": "Found during in-process inspection on shift C; batch partially quarantined.",
+  "customer": "Bosch India",
+  "complaint": "Customer reports the unit stopped performing within specification.",
+  "status": "Initialized",
+  "stage": "Under Investigation",
+  "priority": "Normal",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-11-26T13:00:00.000Z",
+  "updatedAt": "2026-11-27T11:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "",
+   "rootCause": "",
+   "rootCauseCategory": "",
+   "method": "5-Why",
+   "whys": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "correctiveAction": "",
+   "preventiveAction": "",
+   "estRepairCost": 22581,
+   "updatedAt": "2026-11-26T13:00:00.000Z",
+   "by": "Arjun Nair"
+  },
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-26T13:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Customer Return reported with Medium severity"
+   },
+   {
+    "at": "2026-11-27T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0005",
+  "title": "Shaft misalignment detected",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-025",
+  "productName": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-24-0829",
+  "batch": "B26-BA-07",
+  "defectCategory": "Surface / Cosmetic",
+  "failureType": "Misalignment",
+  "severity": "High",
+  "quantity": 1,
+  "line": "Line E - Assembly",
+  "machine": "SLD-12",
+  "vendor": "Kaveri Castings",
+  "description": "Reported by customer after 157 days in field service.",
+  "customer": "",
+  "complaint": "",
+  "status": "Closed",
+  "stage": "Closed",
+  "priority": "High",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [
+   {
+    "name": "defect_photo_5.jpg",
+    "size": 384218
+   }
+  ],
+  "createdAt": "2026-07-23T14:00:00.000Z",
+  "updatedAt": "2026-08-22T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Misalignment caused by process deviation",
+   "rootCause": "Insufficient heat sink margin",
+   "rootCauseCategory": "Design",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited misalignment",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Insufficient heat sink margin"
+   ],
+   "correctiveAction": "Replaced tooling and re-qualified process",
+   "preventiveAction": "Added torque verification step",
+   "estRepairCost": 3373,
+   "updatedAt": "2026-07-23T14:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-07-26T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 67,
+   "scores": {
+    "Rework": 32,
+    "Repair": 48,
+    "Scrap": 37
+   },
+   "matched": [
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    },
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    }
+   ],
+   "similar": [
+    "KB-H023",
+    "KB-H035",
+    "KB-H008"
+   ],
+   "recurrence": 3,
+   "warranty": true,
+   "repairCostRatio": 0.34,
+   "reasons": [
+    "Estimated repair cost is 34% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 1470,
+    "Repair": 3373,
+    "Scrap": 8035
+   },
+   "generatedAt": "2026-07-27T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Repair",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-07-28T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-07-31T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Overridden by Plant Head"
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-07-31T12:00:00.000Z",
+   "remarks": "Overridden by Plant Head",
+   "overridden": true,
+   "originalDecision": "Repair",
+   "overrideReason": "Plant policy favours this action based on recent warranty exposure.",
+   "overrideBy": "Rajesh Menon",
+   "overrideDate": "2026-07-31T12:00:00.000Z",
+   "finalDecision": "Scrap"
+  },
+  "execution": {
+   "status": "Closed",
+   "owner": "Amit Verma",
+   "target": "2026-08-12",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-08-04T09:00:00.000Z",
+     "by": "Amit Verma",
+     "status": "In Progress",
+     "note": "Work started"
+    },
+    {
+     "at": "2026-08-22T16:00:00.000Z",
+     "by": "Amit Verma",
+     "status": "Closed",
+     "note": "Outcome recorded"
+    }
+   ],
+   "startedAt": "2026-08-04T09:00:00.000Z",
+   "actualDate": "2026-08-22",
+   "closedAt": "2026-08-22T16:00:00.000Z",
+   "outcome": {
+    "result": "Scrapped - components recovered",
+    "notes": "Replaced tooling and re-qualified process",
+    "actualCost": 8330,
+    "recoveryValue": 1589
+   }
+  },
+  "timeline": [
+   {
+    "at": "2026-07-23T14:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with High severity"
+   },
+   {
+    "at": "2026-07-24T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-07-26T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Insufficient heat sink margin"
+   },
+   {
+    "at": "2026-07-27T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (67% confidence)"
+   },
+   {
+    "at": "2026-07-28T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-07-31T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition overridden",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-08-04T09:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "Execution update",
+    "note": "In Progress"
+   },
+   {
+    "at": "2026-08-22T16:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "Outcome recorded & case closed",
+    "note": "Scrapped - components recovered"
+   }
+  ],
+  "closedAt": "2026-08-22T16:00:00.000Z"
+ },
+ {
+  "id": "NCR-2026-0006",
+  "title": "Crack found on housing",
+  "type": "Customer Return",
+  "productId": "PRD-015",
+  "productName": "Planetary Gearbox GB-12",
+  "model": "GB-12",
+  "serial": "GB12-26-0801",
+  "batch": "B24-GB-07",
+  "defectCategory": "Material",
+  "failureType": "Crack / Fracture",
+  "severity": "Medium",
+  "quantity": 1,
+  "line": "Line E - Assembly",
+  "machine": "PRS-33",
+  "vendor": "Sunrise Alloys",
+  "description": "Found during in-process inspection on shift B; batch partially quarantined.",
+  "customer": "Siemens Energy",
+  "complaint": "Customer reports the unit stopped performing within specification.",
+  "status": "Initialized",
+  "stage": "Recommendation Ready",
+  "priority": "Normal",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [
+   {
+    "name": "defect_photo_6.jpg",
+    "size": 459377
+   }
+  ],
+  "createdAt": "2026-11-22T15:00:00.000Z",
+  "updatedAt": "2026-11-26T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Crack / Fracture caused by process deviation",
+   "rootCause": "Wrong grade of copper winding",
+   "rootCauseCategory": "Material",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited crack / fracture",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Wrong grade of copper winding"
+   ],
+   "correctiveAction": "Added torque verification step",
+   "preventiveAction": "Supplier corrective action request raised",
+   "estRepairCost": 13005,
+   "updatedAt": "2026-11-22T15:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-11-25T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 76,
+   "scores": {
+    "Rework": 30,
+    "Repair": 57,
+    "Scrap": 18
+   },
+   "matched": [
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    },
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    }
+   ],
+   "similar": [
+    "KB-H031",
+    "KB-H013",
+    "KB-H024"
+   ],
+   "recurrence": 4,
+   "warranty": true,
+   "repairCostRatio": 0.28,
+   "reasons": [
+    "Estimated repair cost is 27% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 7050,
+    "Repair": 13005,
+    "Scrap": 38540
+   },
+   "generatedAt": "2026-11-26T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": false
+  },
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-22T15:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Customer Return reported with Medium severity"
+   },
+   {
+    "at": "2026-11-23T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-11-25T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Wrong grade of copper winding"
+   },
+   {
+    "at": "2026-11-26T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (76% confidence)"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0007",
+  "title": "Abnormal vibration and noise",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-009",
+  "productName": "PLC Controller PX-9",
+  "model": "PX-9",
+  "serial": "PX9-26-0462",
+  "batch": "B26-PX-05",
+  "defectCategory": "Electrical",
+  "failureType": "Vibration / Noise",
+  "severity": "Low",
+  "quantity": 4,
+  "line": "Line D - Electronics",
+  "machine": "CNC-101",
+  "vendor": "Orion Semiconductors",
+  "description": "Intermittent behaviour reproduced at the service center with test load.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Pending Approval",
+  "priority": "Low",
+  "reportedBy": "USR-005",
+  "reporter": "Sunita Rao",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [
+   {
+    "name": "defect_photo_7.jpg",
+    "size": 180444
+   }
+  ],
+  "createdAt": "2026-11-24T16:00:00.000Z",
+  "updatedAt": "2026-11-29T10:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Vibration / Noise caused by process deviation",
+   "rootCause": "Inspection step skipped on shift change",
+   "rootCauseCategory": "Manpower",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited vibration / noise",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Inspection step skipped on shift change"
+   ],
+   "correctiveAction": "Supplier corrective action request raised",
+   "preventiveAction": "Added torque verification step",
+   "estRepairCost": 15815,
+   "updatedAt": "2026-11-24T16:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-27T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 80,
+   "scores": {
+    "Rework": 37,
+    "Repair": 52,
+    "Scrap": 35
+   },
+   "matched": [
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    },
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    }
+   ],
+   "similar": [
+    "KB-H012",
+    "KB-H002",
+    "KB-H011"
+   ],
+   "recurrence": 4,
+   "warranty": true,
+   "repairCostRatio": 0.44,
+   "reasons": [
+    "Estimated repair cost is 43% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 5400,
+    "Repair": 15815,
+    "Scrap": 29520
+   },
+   "generatedAt": "2026-11-28T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Rework",
+   "systemRecommended": "Repair",
+   "qeOverride": true,
+   "qeOverrideReason": "Field data suggests a different action is viable.",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Pending Approval",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-11-29T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": []
+  },
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-24T16:00:00.000Z",
+    "by": "Sunita Rao",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Low severity"
+   },
+   {
+    "at": "2026-11-25T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-27T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Inspection step skipped on shift change"
+   },
+   {
+    "at": "2026-11-28T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Repair (80% confidence)"
+   },
+   {
+    "at": "2026-11-29T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Rework"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0008",
+  "title": "Corrosion on terminals",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-009",
+  "productName": "PLC Controller PX-9",
+  "model": "PX-9",
+  "serial": "PX9-26-0462",
+  "batch": "B26-PX-05",
+  "defectCategory": "Assembly",
+  "failureType": "Corrosion",
+  "severity": "Low",
+  "quantity": 4,
+  "line": "Line D - Electronics",
+  "machine": "WND-07",
+  "vendor": "Orion Semiconductors",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "",
+  "complaint": "",
+  "status": "Repair",
+  "stage": "Executing",
+  "priority": "Low",
+  "reportedBy": "USR-005",
+  "reporter": "Sunita Rao",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-10-12T09:00:00.000Z",
+  "updatedAt": "2026-10-24T09:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Corrosion caused by process deviation",
+   "rootCause": "Insufficient heat sink margin",
+   "rootCauseCategory": "Design",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited corrosion",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Insufficient heat sink margin"
+   ],
+   "correctiveAction": "Replaced tooling and re-qualified process",
+   "preventiveAction": "Calibrated equipment and added weekly check",
+   "estRepairCost": 9550,
+   "updatedAt": "2026-10-12T09:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-10-15T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 78,
+   "scores": {
+    "Rework": 14,
+    "Repair": 52,
+    "Scrap": 20
+   },
+   "matched": [
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    },
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    }
+   ],
+   "similar": [
+    "KB-H033",
+    "KB-2026-0005",
+    "KB-H018"
+   ],
+   "recurrence": 6,
+   "warranty": true,
+   "repairCostRatio": 0.27,
+   "reasons": [
+    "Estimated repair cost is 26% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 5400,
+    "Repair": 9550,
+    "Scrap": 29520
+   },
+   "generatedAt": "2026-10-16T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Repair",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-10-17T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-10-20T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-10-20T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Repair"
+  },
+  "execution": {
+   "status": "In Progress",
+   "owner": "Arjun Nair",
+   "target": "2026-12-20",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-10-24T09:00:00.000Z",
+     "by": "Arjun Nair",
+     "status": "In Progress",
+     "note": "Work started"
+    }
+   ],
+   "startedAt": "2026-10-24T09:00:00.000Z"
+  },
+  "timeline": [
+   {
+    "at": "2026-10-12T09:00:00.000Z",
+    "by": "Sunita Rao",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Low severity"
+   },
+   {
+    "at": "2026-10-13T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-10-15T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Insufficient heat sink margin"
+   },
+   {
+    "at": "2026-10-16T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Repair (78% confidence)"
+   },
+   {
+    "at": "2026-10-17T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-10-20T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-10-24T09:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Execution update",
+    "note": "In Progress"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0009",
+  "title": "Premature wear on moving part",
+  "type": "Customer Return",
+  "productId": "PRD-003",
+  "productName": "Induction Motor 5kW",
+  "model": "IM-5K",
+  "serial": "IM5K-24-0352",
+  "batch": "B25-IM-02",
+  "defectCategory": "Electrical",
+  "failureType": "Excessive wear",
+  "severity": "Medium",
+  "quantity": 3,
+  "line": "Line A - Motors",
+  "machine": "CNC-101",
+  "vendor": "Bharat Electricals",
+  "description": "Reported by customer after 93 days in field service.",
+  "customer": "Mahindra Agri",
+  "complaint": "Customer reports the unit stopped performing within specification.",
+  "status": "Repair",
+  "stage": "Approved",
+  "priority": "Normal",
+  "reportedBy": "USR-007",
+  "reporter": "Neha Kulkarni",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [
+   {
+    "name": "defect_photo_9.jpg",
+    "size": 571674
+   }
+  ],
+  "createdAt": "2026-11-01T10:00:00.000Z",
+  "updatedAt": "2026-11-09T12:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Excessive wear caused by process deviation",
+   "rootCause": "Wrong grade of copper winding",
+   "rootCauseCategory": "Material",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited excessive wear",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Wrong grade of copper winding"
+   ],
+   "correctiveAction": "Replaced tooling and re-qualified process",
+   "preventiveAction": "Updated work instruction and retrained operators",
+   "estRepairCost": 5269,
+   "updatedAt": "2026-11-01T10:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-11-04T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 83,
+   "scores": {
+    "Rework": 13,
+    "Repair": 55,
+    "Scrap": 40
+   },
+   "matched": [
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    },
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    }
+   ],
+   "similar": [
+    "KB-H012",
+    "KB-H021",
+    "KB-H005"
+   ],
+   "recurrence": 6,
+   "warranty": true,
+   "repairCostRatio": 0.13,
+   "reasons": [
+    "Estimated repair cost is 12% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 6300,
+    "Repair": 5269,
+    "Scrap": 34440
+   },
+   "generatedAt": "2026-11-05T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Repair",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-11-06T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-11-09T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-11-09T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Repair"
+  },
+  "execution": {
+   "status": "Pending",
+   "owner": "",
+   "target": "",
+   "notes": "",
+   "updates": []
+  },
+  "timeline": [
+   {
+    "at": "2026-11-01T10:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "NCR created",
+    "note": "Customer Return reported with Medium severity"
+   },
+   {
+    "at": "2026-11-02T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-11-04T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Wrong grade of copper winding"
+   },
+   {
+    "at": "2026-11-05T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (83% confidence)"
+   },
+   {
+    "at": "2026-11-06T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-11-09T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Repair"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0010",
+  "title": "Oil leakage at seal interface",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-011",
+  "productName": "Hydraulic Pump HP-45",
+  "model": "HP-45",
+  "serial": "HP45-25-0616",
+  "batch": "B26-HP-01",
+  "defectCategory": "Contamination",
+  "failureType": "Leakage",
+  "severity": "Medium",
+  "quantity": 6,
+  "line": "Line C - Hydraulics",
+  "machine": "CNC-101",
+  "vendor": "Precision Components Ltd",
+  "description": "Reported by customer after 335 days in field service.",
+  "customer": "",
+  "complaint": "",
+  "status": "Closed",
+  "stage": "Closed",
+  "priority": "Normal",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [
+   {
+    "name": "defect_photo_10.jpg",
+    "size": 580811
+   }
+  ],
+  "createdAt": "2026-06-15T11:00:00.000Z",
+  "updatedAt": "2026-07-15T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Leakage caused by process deviation",
+   "rootCause": "Insufficient heat sink margin",
+   "rootCauseCategory": "Design",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited leakage",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Insufficient heat sink margin"
+   ],
+   "correctiveAction": "Replaced tooling and re-qualified process",
+   "preventiveAction": "Design change request raised with R&D",
+   "estRepairCost": 26420,
+   "updatedAt": "2026-06-15T11:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-06-18T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Scrap",
+   "confidence": 79,
+   "scores": {
+    "Rework": 32,
+    "Repair": 33,
+    "Scrap": 59
+   },
+   "matched": [
+    {
+     "id": "RUL-09",
+     "name": "Supplier material defect",
+     "disposition": "Scrap",
+     "weight": 14,
+     "rationale": "Supplier material defects with moderate repair cost are scrapped and claimed back from the vendor."
+    },
+    {
+     "id": "RUL-11",
+     "name": "Design related failures",
+     "disposition": "Scrap",
+     "weight": 12,
+     "rationale": "Design flaws require engineering change; units are scrapped."
+    }
+   ],
+   "similar": [
+    "KB-H025",
+    "KB-H033",
+    "KB-H015"
+   ],
+   "recurrence": 3,
+   "warranty": true,
+   "repairCostRatio": 0.41,
+   "reasons": [
+    "Estimated repair cost is 41% of unit cost.",
+    "Closest historical cases were mostly resolved by Scrap."
+   ],
+   "costs": {
+    "Rework": 9600,
+    "Repair": 26420,
+    "Scrap": 52480
+   },
+   "generatedAt": "2026-06-19T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Scrap",
+   "systemRecommended": "Scrap",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-06-20T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-06-23T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-06-23T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Scrap"
+  },
+  "execution": {
+   "status": "Closed",
+   "owner": "Vikram Singh",
+   "target": "2026-07-05",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-06-27T09:00:00.000Z",
+     "by": "Vikram Singh",
+     "status": "In Progress",
+     "note": "Work started"
+    },
+    {
+     "at": "2026-07-15T16:00:00.000Z",
+     "by": "Vikram Singh",
+     "status": "Closed",
+     "note": "Outcome recorded"
+    }
+   ],
+   "startedAt": "2026-06-27T09:00:00.000Z",
+   "actualDate": "2026-07-15",
+   "closedAt": "2026-07-15T16:00:00.000Z",
+   "outcome": {
+    "result": "Returned to customer",
+    "notes": "Replaced tooling and re-qualified process",
+    "actualCost": 54400,
+    "recoveryValue": 12557
+   }
+  },
+  "timeline": [
+   {
+    "at": "2026-06-15T11:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   },
+   {
+    "at": "2026-06-16T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-06-18T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Insufficient heat sink margin"
+   },
+   {
+    "at": "2026-06-19T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Scrap (79% confidence)"
+   },
+   {
+    "at": "2026-06-20T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-06-23T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-06-27T09:00:00.000Z",
+    "by": "Vikram Singh",
+    "action": "Execution update",
+    "note": "In Progress"
+   },
+   {
+    "at": "2026-07-15T16:00:00.000Z",
+    "by": "Vikram Singh",
+    "action": "Outcome recorded & case closed",
+    "note": "Returned to customer"
+   }
+  ],
+  "closedAt": "2026-07-15T16:00:00.000Z"
+ },
+ {
+  "id": "NCR-2026-0011",
+  "title": "Unit overheating under load",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-015",
+  "productName": "Planetary Gearbox GB-12",
+  "model": "GB-12",
+  "serial": "GB12-26-0801",
+  "batch": "B24-GB-07",
+  "defectCategory": "Dimensional",
+  "failureType": "Overheating",
+  "severity": "Critical",
+  "quantity": 1,
+  "line": "Line E - Assembly",
+  "machine": "TST-19",
+  "vendor": "Sunrise Alloys",
+  "description": "Reported by customer after 271 days in field service.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Under Investigation",
+  "priority": "Urgent",
+  "reportedBy": "USR-007",
+  "reporter": "Neha Kulkarni",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [
+   {
+    "name": "defect_photo_11.jpg",
+    "size": 800764
+   }
+  ],
+  "createdAt": "2026-11-25T12:00:00.000Z",
+  "updatedAt": "2026-11-26T11:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "",
+   "rootCause": "",
+   "rootCauseCategory": "",
+   "method": "5-Why",
+   "whys": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "correctiveAction": "",
+   "preventiveAction": "",
+   "estRepairCost": 28246,
+   "updatedAt": "2026-11-25T12:00:00.000Z",
+   "by": "Arjun Nair"
+  },
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-25T12:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Critical severity"
+   },
+   {
+    "at": "2026-11-26T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0012",
+  "title": "Crack found on housing",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-026",
+  "productName": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-26-0399",
+  "batch": "B25-BA-07",
+  "defectCategory": "Assembly",
+  "failureType": "Crack / Fracture",
+  "severity": "Low",
+  "quantity": 2,
+  "line": "Line E - Assembly",
+  "machine": "SLD-12",
+  "vendor": "Kaveri Castings",
+  "description": "Found during in-process inspection on shift A; batch partially quarantined.",
+  "customer": "",
+  "complaint": "",
+  "status": "Closed",
+  "stage": "Closed",
+  "priority": "Low",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [
+   {
+    "name": "defect_photo_12.jpg",
+    "size": 701956
+   }
+  ],
+  "createdAt": "2026-07-03T13:00:00.000Z",
+  "updatedAt": "2026-08-02T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Crack / Fracture caused by process deviation",
+   "rootCause": "Bearing lot with hardness out of spec",
+   "rootCauseCategory": "Supplier",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited crack / fracture",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Bearing lot with hardness out of spec"
+   ],
+   "correctiveAction": "Added torque verification step",
+   "preventiveAction": "Replaced tooling and re-qualified process",
+   "estRepairCost": 5650,
+   "updatedAt": "2026-07-03T13:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-07-06T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 93,
+   "scores": {
+    "Rework": 37,
+    "Repair": 46,
+    "Scrap": 34
+   },
+   "matched": [
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    },
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    }
+   ],
+   "similar": [
+    "KB-H010",
+    "KB-H024",
+    "KB-H012"
+   ],
+   "recurrence": 0,
+   "warranty": true,
+   "repairCostRatio": 0.58,
+   "reasons": [
+    "Estimated repair cost is 57% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 1470,
+    "Repair": 5650,
+    "Scrap": 8035
+   },
+   "generatedAt": "2026-07-07T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Repair",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-07-08T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-07-11T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-07-11T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Repair"
+  },
+  "execution": {
+   "status": "Closed",
+   "owner": "Amit Verma",
+   "target": "2026-07-23",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-07-15T09:00:00.000Z",
+     "by": "Amit Verma",
+     "status": "In Progress",
+     "note": "Work started"
+    },
+    {
+     "at": "2026-08-02T16:00:00.000Z",
+     "by": "Amit Verma",
+     "status": "Closed",
+     "note": "Outcome recorded"
+    }
+   ],
+   "startedAt": "2026-07-15T09:00:00.000Z",
+   "actualDate": "2026-08-02",
+   "closedAt": "2026-08-02T16:00:00.000Z",
+   "outcome": {
+    "result": "Resolved - defect eliminated",
+    "notes": "Added torque verification step",
+    "actualCost": 4330,
+    "recoveryValue": 0
+   }
+  },
+  "timeline": [
+   {
+    "at": "2026-07-03T13:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Low severity"
+   },
+   {
+    "at": "2026-07-04T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-07-06T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Bearing lot with hardness out of spec"
+   },
+   {
+    "at": "2026-07-07T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Repair (93% confidence)"
+   },
+   {
+    "at": "2026-07-08T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-07-11T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-07-15T09:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "Execution update",
+    "note": "In Progress"
+   },
+   {
+    "at": "2026-08-02T16:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "Outcome recorded & case closed",
+    "note": "Resolved - defect eliminated"
+   }
+  ],
+  "closedAt": "2026-08-02T16:00:00.000Z"
+ },
+ {
+  "id": "NCR-2026-0013",
+  "title": "Calibration drift beyond tolerance",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-014",
+  "productName": "Planetary Gearbox GB-12",
+  "model": "GB-12",
+  "serial": "GB12-25-0834",
+  "batch": "B26-GB-10",
+  "defectCategory": "Dimensional",
+  "failureType": "Calibration drift",
+  "severity": "Critical",
+  "quantity": 5,
+  "line": "Line E - Assembly",
+  "machine": "ASM-05",
+  "vendor": "Sunrise Alloys",
+  "description": "Intermittent behaviour reproduced at the service center with test load.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Reported",
+  "priority": "Urgent",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": null,
+  "assignee": null,
+  "attachments": [],
+  "createdAt": "2026-12-02T14:00:00.000Z",
+  "updatedAt": "2026-12-02T14:00:00.000Z",
+  "investigation": null,
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-12-02T14:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Critical severity"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0014",
+  "title": "Crack found on housing",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-028",
+  "productName": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-26-0859",
+  "batch": "B26-CP-03",
+  "defectCategory": "Material",
+  "failureType": "Crack / Fracture",
+  "severity": "High",
+  "quantity": 3,
+  "line": "Line E - Assembly",
+  "machine": "CNC-204",
+  "vendor": "Bharat Electricals",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "RCA Complete",
+  "priority": "High",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [
+   {
+    "name": "defect_photo_14.jpg",
+    "size": 872584
+   }
+  ],
+  "createdAt": "2026-11-26T15:00:00.000Z",
+  "updatedAt": "2026-11-29T15:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Crack / Fracture caused by process deviation",
+   "rootCause": "Dust ingress at assembly cell",
+   "rootCauseCategory": "Environment",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited crack / fracture",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Dust ingress at assembly cell"
+   ],
+   "correctiveAction": "Added torque verification step",
+   "preventiveAction": "Added torque verification step",
+   "estRepairCost": 44989,
+   "updatedAt": "2026-11-26T15:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-29T15:00:00.000Z"
+  },
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-26T15:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with High severity"
+   },
+   {
+    "at": "2026-11-27T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-29T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Dust ingress at assembly cell"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0015",
+  "title": "Calibration drift beyond tolerance",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-003",
+  "productName": "Induction Motor 5kW",
+  "model": "IM-5K",
+  "serial": "IM5K-24-0352",
+  "batch": "B25-IM-02",
+  "defectCategory": "Software / Firmware",
+  "failureType": "Calibration drift",
+  "severity": "Critical",
+  "quantity": 3,
+  "line": "Line A - Motors",
+  "machine": "CNC-101",
+  "vendor": "Bharat Electricals",
+  "description": "Found during in-process inspection on shift C; batch partially quarantined.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "RCA Complete",
+  "priority": "Urgent",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [],
+  "createdAt": "2026-11-21T16:00:00.000Z",
+  "updatedAt": "2026-11-24T15:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Calibration drift caused by process deviation",
+   "rootCause": "Inspection step skipped on shift change",
+   "rootCauseCategory": "Manpower",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited calibration drift",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Inspection step skipped on shift change"
+   ],
+   "correctiveAction": "Added torque verification step",
+   "preventiveAction": "Introduced humidity control in storage",
+   "estRepairCost": 27784,
+   "updatedAt": "2026-11-21T16:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-11-24T15:00:00.000Z"
+  },
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-21T16:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Critical severity"
+   },
+   {
+    "at": "2026-11-22T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-11-24T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Inspection step skipped on shift change"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0016",
+  "title": "Communication fault on bus",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-014",
+  "productName": "Planetary Gearbox GB-12",
+  "model": "GB-12",
+  "serial": "GB12-25-0834",
+  "batch": "B26-GB-10",
+  "defectCategory": "Electrical",
+  "failureType": "Communication failure",
+  "severity": "Medium",
+  "quantity": 2,
+  "line": "Line E - Assembly",
+  "machine": "PRS-33",
+  "vendor": "Sunrise Alloys",
+  "description": "Found during in-process inspection on shift B; batch partially quarantined.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Reported",
+  "priority": "Normal",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": null,
+  "assignee": null,
+  "attachments": [
+   {
+    "name": "defect_photo_16.jpg",
+    "size": 227026
+   }
+  ],
+  "createdAt": "2026-12-04T09:00:00.000Z",
+  "updatedAt": "2026-12-04T09:00:00.000Z",
+  "investigation": null,
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-12-04T09:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0017",
+  "title": "Communication fault on bus",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-018",
+  "productName": "Power Supply PSU-48",
+  "model": "PSU-48",
+  "serial": "PSU48-24-0645",
+  "batch": "B25-PS-10",
+  "defectCategory": "Material",
+  "failureType": "Communication failure",
+  "severity": "Low",
+  "quantity": 5,
+  "line": "Line D - Electronics",
+  "machine": "WND-07",
+  "vendor": "Bharat Electricals",
+  "description": "Intermittent behaviour reproduced at the service center with test load.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "RCA Complete",
+  "priority": "Low",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-11-23T10:00:00.000Z",
+  "updatedAt": "2026-11-26T15:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Communication failure caused by process deviation",
+   "rootCause": "Inspection step skipped on shift change",
+   "rootCauseCategory": "Manpower",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited communication failure",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Inspection step skipped on shift change"
+   ],
+   "correctiveAction": "Updated work instruction and retrained operators",
+   "preventiveAction": "Design change request raised with R&D",
+   "estRepairCost": 8579,
+   "updatedAt": "2026-11-23T10:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-26T15:00:00.000Z"
+  },
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-23T10:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Low severity"
+   },
+   {
+    "at": "2026-11-24T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-26T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Inspection step skipped on shift change"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0018",
+  "title": "Short circuit detected during test",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-008",
+  "productName": "PLC Controller PX-9",
+  "model": "PX-9",
+  "serial": "PX9-24-0871",
+  "batch": "B24-PX-09",
+  "defectCategory": "Dimensional",
+  "failureType": "Short circuit",
+  "severity": "Low",
+  "quantity": 6,
+  "line": "Line D - Electronics",
+  "machine": "TST-19",
+  "vendor": "Orion Semiconductors",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "",
+  "complaint": "",
+  "status": "Closed",
+  "stage": "Closed",
+  "priority": "Low",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [],
+  "createdAt": "2026-07-25T11:00:00.000Z",
+  "updatedAt": "2026-08-24T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Short circuit caused by process deviation",
+   "rootCause": "Test jig tolerance too wide",
+   "rootCauseCategory": "Measurement",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited short circuit",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Test jig tolerance too wide"
+   ],
+   "correctiveAction": "Design change request raised with R&D",
+   "preventiveAction": "Replaced tooling and re-qualified process",
+   "estRepairCost": 18170,
+   "updatedAt": "2026-07-25T11:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-07-28T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 77,
+   "scores": {
+    "Rework": 24,
+    "Repair": 49,
+    "Scrap": 10
+   },
+   "matched": [
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    },
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    }
+   ],
+   "similar": [
+    "KB-H007",
+    "KB-H023",
+    "KB-H027"
+   ],
+   "recurrence": 4,
+   "warranty": true,
+   "repairCostRatio": 0.5,
+   "reasons": [
+    "Estimated repair cost is 50% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 5400,
+    "Repair": 18170,
+    "Scrap": 29520
+   },
+   "generatedAt": "2026-07-29T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Repair",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-07-30T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-08-02T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-08-02T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Repair"
+  },
+  "execution": {
+   "status": "Closed",
+   "owner": "Vikram Singh",
+   "target": "2026-08-14",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-08-06T09:00:00.000Z",
+     "by": "Vikram Singh",
+     "status": "In Progress",
+     "note": "Work started"
+    },
+    {
+     "at": "2026-08-24T16:00:00.000Z",
+     "by": "Vikram Singh",
+     "status": "Closed",
+     "note": "Outcome recorded"
+    }
+   ],
+   "startedAt": "2026-08-06T09:00:00.000Z",
+   "actualDate": "2026-08-24",
+   "closedAt": "2026-08-24T16:00:00.000Z",
+   "outcome": {
+    "result": "Resolved - cost saved",
+    "notes": "Design change request raised with R&D",
+    "actualCost": 9199,
+    "recoveryValue": 0
+   }
+  },
+  "timeline": [
+   {
+    "at": "2026-07-25T11:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Low severity"
+   },
+   {
+    "at": "2026-07-26T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-07-28T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Test jig tolerance too wide"
+   },
+   {
+    "at": "2026-07-29T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (77% confidence)"
+   },
+   {
+    "at": "2026-07-30T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-08-02T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-08-06T09:00:00.000Z",
+    "by": "Vikram Singh",
+    "action": "Execution update",
+    "note": "In Progress"
+   },
+   {
+    "at": "2026-08-24T16:00:00.000Z",
+    "by": "Vikram Singh",
+    "action": "Outcome recorded & case closed",
+    "note": "Resolved - cost saved"
+   }
+  ],
+  "closedAt": "2026-08-24T16:00:00.000Z"
+ },
+ {
+  "id": "NCR-2026-0019",
+  "title": "Shaft misalignment detected",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-019",
+  "productName": "Proximity Sensor PS-18",
+  "model": "PS-18",
+  "serial": "PS18-25-0633",
+  "batch": "B26-PS-09",
+  "defectCategory": "Material",
+  "failureType": "Misalignment",
+  "severity": "Low",
+  "quantity": 5,
+  "line": "Line D - Electronics",
+  "machine": "SLD-12",
+  "vendor": "TechnoSeal Pvt Ltd",
+  "description": "Reported by customer after 305 days in field service.",
+  "customer": "",
+  "complaint": "",
+  "status": "Scrap",
+  "stage": "Approved",
+  "priority": "Low",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [
+   {
+    "name": "defect_photo_19.jpg",
+    "size": 229413
+   }
+  ],
+  "createdAt": "2026-10-25T12:00:00.000Z",
+  "updatedAt": "2026-11-02T12:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Misalignment caused by process deviation",
+   "rootCause": "Solder oven temperature profile off",
+   "rootCauseCategory": "Machine",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited misalignment",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Solder oven temperature profile off"
+   ],
+   "correctiveAction": "Calibrated equipment and added weekly check",
+   "preventiveAction": "Added torque verification step",
+   "estRepairCost": 651,
+   "updatedAt": "2026-10-25T12:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-10-28T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 93,
+   "scores": {
+    "Rework": 23,
+    "Repair": 64,
+    "Scrap": 29
+   },
+   "matched": [
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    },
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    }
+   ],
+   "similar": [
+    "KB-H027",
+    "KB-H001",
+    "KB-H015"
+   ],
+   "recurrence": 1,
+   "warranty": true,
+   "repairCostRatio": 0.2,
+   "reasons": [
+    "Estimated repair cost is 20% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 480,
+    "Repair": 651,
+    "Scrap": 2624
+   },
+   "generatedAt": "2026-10-29T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Repair",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-10-30T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-11-02T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Overridden by Plant Head"
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-11-02T12:00:00.000Z",
+   "remarks": "Overridden by Plant Head",
+   "overridden": true,
+   "originalDecision": "Repair",
+   "overrideReason": "Plant policy favours this action based on recent warranty exposure.",
+   "overrideBy": "Rajesh Menon",
+   "overrideDate": "2026-11-02T12:00:00.000Z",
+   "finalDecision": "Scrap"
+  },
+  "execution": {
+   "status": "Pending",
+   "owner": "",
+   "target": "",
+   "notes": "",
+   "updates": []
+  },
+  "timeline": [
+   {
+    "at": "2026-10-25T12:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Low severity"
+   },
+   {
+    "at": "2026-10-26T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-10-28T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Solder oven temperature profile off"
+   },
+   {
+    "at": "2026-10-29T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (93% confidence)"
+   },
+   {
+    "at": "2026-10-30T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-11-02T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition overridden",
+    "note": "Scrap"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0020",
+  "title": "Shaft misalignment detected",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-006",
+  "productName": "Servo Drive SD-200",
+  "model": "SD-200",
+  "serial": "SD200-26-0135",
+  "batch": "B26-SD-03",
+  "defectCategory": "Dimensional",
+  "failureType": "Misalignment",
+  "severity": "Medium",
+  "quantity": 3,
+  "line": "Line B - Drives",
+  "machine": "SLD-12",
+  "vendor": "Orion Semiconductors",
+  "description": "Reported by customer after 354 days in field service.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Reported",
+  "priority": "Normal",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": null,
+  "assignee": null,
+  "attachments": [],
+  "createdAt": "2026-12-03T13:00:00.000Z",
+  "updatedAt": "2026-12-03T13:00:00.000Z",
+  "investigation": null,
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-12-03T13:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0021",
+  "title": "Crack found on housing",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-013",
+  "productName": "Planetary Gearbox GB-12",
+  "model": "GB-12",
+  "serial": "GB12-25-0919",
+  "batch": "B26-GB-08",
+  "defectCategory": "Assembly",
+  "failureType": "Crack / Fracture",
+  "severity": "Medium",
+  "quantity": 5,
+  "line": "Line E - Assembly",
+  "machine": "CNC-101",
+  "vendor": "Sunrise Alloys",
+  "description": "Reported by customer after 290 days in field service.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Under Investigation",
+  "priority": "Normal",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-11-27T14:00:00.000Z",
+  "updatedAt": "2026-11-28T11:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "",
+   "rootCause": "",
+   "rootCauseCategory": "",
+   "method": "5-Why",
+   "whys": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "correctiveAction": "",
+   "preventiveAction": "",
+   "estRepairCost": 27956,
+   "updatedAt": "2026-11-27T14:00:00.000Z",
+   "by": "Arjun Nair"
+  },
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-27T14:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   },
+   {
+    "at": "2026-11-28T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0022",
+  "title": "Premature wear on moving part",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-022",
+  "productName": "Solar Inverter SI-10K",
+  "model": "SI-10K",
+  "serial": "SI10K-26-0340",
+  "batch": "B26-SI-03",
+  "defectCategory": "Dimensional",
+  "failureType": "Excessive wear",
+  "severity": "Medium",
+  "quantity": 2,
+  "line": "Line B - Drives",
+  "machine": "WND-07",
+  "vendor": "Orion Semiconductors",
+  "description": "Found during in-process inspection on shift A; batch partially quarantined.",
+  "customer": "",
+  "complaint": "",
+  "status": "Repair",
+  "stage": "Approved",
+  "priority": "Normal",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-11-05T15:00:00.000Z",
+  "updatedAt": "2026-11-13T12:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Excessive wear caused by process deviation",
+   "rootCause": "Moisture absorbed in housing resin",
+   "rootCauseCategory": "Material",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited excessive wear",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Moisture absorbed in housing resin"
+   ],
+   "correctiveAction": "Replaced tooling and re-qualified process",
+   "preventiveAction": "Calibrated equipment and added weekly check",
+   "estRepairCost": 26644,
+   "updatedAt": "2026-11-05T15:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-08T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 67,
+   "scores": {
+    "Rework": 34,
+    "Repair": 69,
+    "Scrap": 21
+   },
+   "matched": [
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    },
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    }
+   ],
+   "similar": [
+    "KB-H017",
+    "KB-H038",
+    "KB-H018"
+   ],
+   "recurrence": 6,
+   "warranty": true,
+   "repairCostRatio": 0.3,
+   "reasons": [
+    "Estimated repair cost is 30% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 13200,
+    "Repair": 26644,
+    "Scrap": 72160
+   },
+   "generatedAt": "2026-11-09T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Repair",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-11-10T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-11-13T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-11-13T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Repair"
+  },
+  "execution": {
+   "status": "Pending",
+   "owner": "",
+   "target": "",
+   "notes": "",
+   "updates": []
+  },
+  "timeline": [
+   {
+    "at": "2026-11-05T15:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   },
+   {
+    "at": "2026-11-06T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-08T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Moisture absorbed in housing resin"
+   },
+   {
+    "at": "2026-11-09T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Repair (67% confidence)"
+   },
+   {
+    "at": "2026-11-10T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-11-13T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Repair"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0023",
+  "title": "Short circuit detected during test",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-028",
+  "productName": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-26-0859",
+  "batch": "B26-CP-03",
+  "defectCategory": "Assembly",
+  "failureType": "Short circuit",
+  "severity": "High",
+  "quantity": 1,
+  "line": "Line E - Assembly",
+  "machine": "TST-19",
+  "vendor": "Bharat Electricals",
+  "description": "Intermittent behaviour reproduced at the service center with test load.",
+  "customer": "",
+  "complaint": "",
+  "status": "Closed",
+  "stage": "Closed",
+  "priority": "High",
+  "reportedBy": "USR-005",
+  "reporter": "Sunita Rao",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-09-19T16:00:00.000Z",
+  "updatedAt": "2026-10-19T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Short circuit caused by process deviation",
+   "rootCause": "Solder oven temperature profile off",
+   "rootCauseCategory": "Machine",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited short circuit",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Solder oven temperature profile off"
+   ],
+   "correctiveAction": "Introduced humidity control in storage",
+   "preventiveAction": "Replaced tooling and re-qualified process",
+   "estRepairCost": 47364,
+   "updatedAt": "2026-09-19T16:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-09-22T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Scrap",
+   "confidence": 72,
+   "scores": {
+    "Rework": 39,
+    "Repair": 31,
+    "Scrap": 69
+   },
+   "matched": [
+    {
+     "id": "RUL-11",
+     "name": "Design related failures",
+     "disposition": "Scrap",
+     "weight": 12,
+     "rationale": "Design flaws require engineering change; units are scrapped."
+    },
+    {
+     "id": "RUL-01",
+     "name": "Critical severity with high repair ratio",
+     "disposition": "Scrap",
+     "weight": 30,
+     "rationale": "Critical severity and repair cost above 50% of unit cost makes scrap the economical choice."
+    }
+   ],
+   "similar": [
+    "KB-H031",
+    "KB-H027",
+    "KB-H022"
+   ],
+   "recurrence": 5,
+   "warranty": true,
+   "repairCostRatio": 0.66,
+   "reasons": [
+    "Estimated repair cost is 65% of unit cost.",
+    "Closest historical cases were mostly resolved by Scrap."
+   ],
+   "costs": {
+    "Rework": 10800,
+    "Repair": 47364,
+    "Scrap": 59040
+   },
+   "generatedAt": "2026-09-23T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Scrap",
+   "systemRecommended": "Scrap",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-09-24T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-09-27T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-09-27T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Scrap"
+  },
+  "execution": {
+   "status": "Closed",
+   "owner": "Vikram Singh",
+   "target": "2026-10-09",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-10-01T09:00:00.000Z",
+     "by": "Vikram Singh",
+     "status": "In Progress",
+     "note": "Work started"
+    },
+    {
+     "at": "2026-10-19T16:00:00.000Z",
+     "by": "Vikram Singh",
+     "status": "Closed",
+     "note": "Outcome recorded"
+    }
+   ],
+   "startedAt": "2026-10-01T09:00:00.000Z",
+   "actualDate": "2026-10-19",
+   "closedAt": "2026-10-19T16:00:00.000Z",
+   "outcome": {
+    "result": "Resolved - defect eliminated",
+    "notes": "Introduced humidity control in storage",
+    "actualCost": 61200,
+    "recoveryValue": 8492
+   }
+  },
+  "timeline": [
+   {
+    "at": "2026-09-19T16:00:00.000Z",
+    "by": "Sunita Rao",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with High severity"
+   },
+   {
+    "at": "2026-09-20T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-09-22T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Solder oven temperature profile off"
+   },
+   {
+    "at": "2026-09-23T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Scrap (72% confidence)"
+   },
+   {
+    "at": "2026-09-24T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-09-27T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-10-01T09:00:00.000Z",
+    "by": "Vikram Singh",
+    "action": "Execution update",
+    "note": "In Progress"
+   },
+   {
+    "at": "2026-10-19T16:00:00.000Z",
+    "by": "Vikram Singh",
+    "action": "Outcome recorded & case closed",
+    "note": "Resolved - defect eliminated"
+   }
+  ],
+  "closedAt": "2026-10-19T16:00:00.000Z"
+ },
+ {
+  "id": "NCR-2026-0024",
+  "title": "Abnormal vibration and noise",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-015",
+  "productName": "Planetary Gearbox GB-12",
+  "model": "GB-12",
+  "serial": "GB12-26-0801",
+  "batch": "B24-GB-07",
+  "defectCategory": "Performance",
+  "failureType": "Vibration / Noise",
+  "severity": "High",
+  "quantity": 6,
+  "line": "Line E - Assembly",
+  "machine": "CNC-101",
+  "vendor": "Sunrise Alloys",
+  "description": "Intermittent behaviour reproduced at the service center with test load.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Recommendation Ready",
+  "priority": "High",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [],
+  "createdAt": "2026-11-23T09:00:00.000Z",
+  "updatedAt": "2026-11-27T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Vibration / Noise caused by process deviation",
+   "rootCause": "Torque sequence not followed",
+   "rootCauseCategory": "Method",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited vibration / noise",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Torque sequence not followed"
+   ],
+   "correctiveAction": "Replaced tooling and re-qualified process",
+   "preventiveAction": "Updated work instruction and retrained operators",
+   "estRepairCost": 30780,
+   "updatedAt": "2026-11-23T09:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-11-26T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 69,
+   "scores": {
+    "Rework": 27,
+    "Repair": 49,
+    "Scrap": 36
+   },
+   "matched": [
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    },
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    }
+   ],
+   "similar": [
+    "KB-H031",
+    "KB-H027",
+    "KB-H003"
+   ],
+   "recurrence": 3,
+   "warranty": true,
+   "repairCostRatio": 0.65,
+   "reasons": [
+    "Estimated repair cost is 65% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 7050,
+    "Repair": 30780,
+    "Scrap": 38540
+   },
+   "generatedAt": "2026-11-27T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": false
+  },
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-23T09:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with High severity"
+   },
+   {
+    "at": "2026-11-24T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-11-26T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Torque sequence not followed"
+   },
+   {
+    "at": "2026-11-27T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (69% confidence)"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0025",
+  "title": "Communication fault on bus",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-030",
+  "productName": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-24-0437",
+  "batch": "B25-CP-12",
+  "defectCategory": "Contamination",
+  "failureType": "Communication failure",
+  "severity": "Medium",
+  "quantity": 2,
+  "line": "Line E - Assembly",
+  "machine": "ASM-05",
+  "vendor": "Bharat Electricals",
+  "description": "Found during in-process inspection on shift C; batch partially quarantined.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Pending Approval",
+  "priority": "Normal",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-11-21T10:00:00.000Z",
+  "updatedAt": "2026-11-26T10:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Communication failure caused by process deviation",
+   "rootCause": "Connector retention clip under-designed",
+   "rootCauseCategory": "Design",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited communication failure",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Connector retention clip under-designed"
+   ],
+   "correctiveAction": "Supplier corrective action request raised",
+   "preventiveAction": "Design change request raised with R&D",
+   "estRepairCost": 27548,
+   "updatedAt": "2026-11-21T10:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-24T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 88,
+   "scores": {
+    "Rework": 28,
+    "Repair": 49,
+    "Scrap": 25
+   },
+   "matched": [
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    },
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    }
+   ],
+   "similar": [
+    "KB-H006",
+    "KB-2026-0012",
+    "KB-H032"
+   ],
+   "recurrence": 1,
+   "warranty": true,
+   "repairCostRatio": 0.38,
+   "reasons": [
+    "Estimated repair cost is 38% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 10800,
+    "Repair": 27548,
+    "Scrap": 59040
+   },
+   "generatedAt": "2026-11-25T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Repair",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Pending Approval",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-11-26T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": []
+  },
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-21T10:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   },
+   {
+    "at": "2026-11-22T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-24T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Connector retention clip under-designed"
+   },
+   {
+    "at": "2026-11-25T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Repair (88% confidence)"
+   },
+   {
+    "at": "2026-11-26T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0026",
+  "title": "Shaft misalignment detected",
+  "type": "Customer Return",
+  "productId": "PRD-012",
+  "productName": "Hydraulic Pump HP-45",
+  "model": "HP-45",
+  "serial": "HP45-26-0675",
+  "batch": "B26-HP-05",
+  "defectCategory": "Dimensional",
+  "failureType": "Misalignment",
+  "severity": "Medium",
+  "quantity": 5,
+  "line": "Line C - Hydraulics",
+  "machine": "SLD-12",
+  "vendor": "Precision Components Ltd",
+  "description": "Intermittent behaviour reproduced at the service center with test load.",
+  "customer": "Tata Auto Components",
+  "complaint": "Customer reports the unit stopped performing within specification.",
+  "status": "Rework",
+  "stage": "Executing",
+  "priority": "Normal",
+  "reportedBy": "USR-007",
+  "reporter": "Neha Kulkarni",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [
+   {
+    "name": "defect_photo_26.jpg",
+    "size": 770056
+   }
+  ],
+  "createdAt": "2026-11-10T11:00:00.000Z",
+  "updatedAt": "2026-11-22T09:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Misalignment caused by process deviation",
+   "rootCause": "Incorrect curing time",
+   "rootCauseCategory": "Method",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited misalignment",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Incorrect curing time"
+   ],
+   "correctiveAction": "Design change request raised with R&D",
+   "preventiveAction": "Added torque verification step",
+   "estRepairCost": 32900,
+   "updatedAt": "2026-11-10T11:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-13T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Rework",
+   "confidence": 71,
+   "scores": {
+    "Rework": 67,
+    "Repair": 21,
+    "Scrap": 28
+   },
+   "matched": [
+    {
+     "id": "RUL-12",
+     "name": "Low severity default",
+     "disposition": "Rework",
+     "weight": 10,
+     "rationale": "Low severity issues default to rework."
+    },
+    {
+     "id": "RUL-07",
+     "name": "Assembly errors",
+     "disposition": "Rework",
+     "weight": 24,
+     "rationale": "Assembly errors are corrected by re-assembly with verification."
+    }
+   ],
+   "similar": [
+    "KB-H032",
+    "KB-H010",
+    "KB-H029"
+   ],
+   "recurrence": 6,
+   "warranty": true,
+   "repairCostRatio": 0.51,
+   "reasons": [
+    "Estimated repair cost is 51% of unit cost.",
+    "Closest historical cases were mostly resolved by Rework."
+   ],
+   "costs": {
+    "Rework": 9600,
+    "Repair": 32900,
+    "Scrap": 52480
+   },
+   "generatedAt": "2026-11-14T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Rework",
+   "systemRecommended": "Rework",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-11-15T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-11-18T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-11-18T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Rework"
+  },
+  "execution": {
+   "status": "Delayed",
+   "owner": "Amit Verma",
+   "target": "2026-12-13",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-11-22T09:00:00.000Z",
+     "by": "Amit Verma",
+     "status": "In Progress",
+     "note": "Work started"
+    }
+   ],
+   "startedAt": "2026-11-22T09:00:00.000Z"
+  },
+  "timeline": [
+   {
+    "at": "2026-11-10T11:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "NCR created",
+    "note": "Customer Return reported with Medium severity"
+   },
+   {
+    "at": "2026-11-11T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-13T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Incorrect curing time"
+   },
+   {
+    "at": "2026-11-14T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Rework (71% confidence)"
+   },
+   {
+    "at": "2026-11-15T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Rework"
+   },
+   {
+    "at": "2026-11-18T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Rework"
+   },
+   {
+    "at": "2026-11-22T09:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "Execution update",
+    "note": "In Progress"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0027",
+  "title": "Shaft misalignment detected",
+  "type": "Customer Return",
+  "productId": "PRD-007",
+  "productName": "PLC Controller PX-9",
+  "model": "PX-9",
+  "serial": "PX9-25-0696",
+  "batch": "B26-PX-07",
+  "defectCategory": "Software / Firmware",
+  "failureType": "Misalignment",
+  "severity": "Low",
+  "quantity": 1,
+  "line": "Line D - Electronics",
+  "machine": "CNC-204",
+  "vendor": "Orion Semiconductors",
+  "description": "Found during in-process inspection on shift A; batch partially quarantined.",
+  "customer": "Tata Auto Components",
+  "complaint": "Customer reports the unit stopped performing within specification.",
+  "status": "Initialized",
+  "stage": "Reported",
+  "priority": "Low",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": null,
+  "assignee": null,
+  "attachments": [],
+  "createdAt": "2026-11-30T12:00:00.000Z",
+  "updatedAt": "2026-11-30T12:00:00.000Z",
+  "investigation": null,
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-30T12:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Customer Return reported with Low severity"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0028",
+  "title": "Crack found on housing",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-022",
+  "productName": "Solar Inverter SI-10K",
+  "model": "SI-10K",
+  "serial": "SI10K-26-0340",
+  "batch": "B26-SI-03",
+  "defectCategory": "Surface / Cosmetic",
+  "failureType": "Crack / Fracture",
+  "severity": "Medium",
+  "quantity": 5,
+  "line": "Line B - Drives",
+  "machine": "TST-19",
+  "vendor": "Orion Semiconductors",
+  "description": "Found during in-process inspection on shift A; batch partially quarantined.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Reported",
+  "priority": "Normal",
+  "reportedBy": "USR-005",
+  "reporter": "Sunita Rao",
+  "assignedTo": null,
+  "assignee": null,
+  "attachments": [
+   {
+    "name": "defect_photo_28.jpg",
+    "size": 500298
+   }
+  ],
+  "createdAt": "2026-12-06T13:00:00.000Z",
+  "updatedAt": "2026-12-06T13:00:00.000Z",
+  "investigation": null,
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-12-06T13:00:00.000Z",
+    "by": "Sunita Rao",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0029",
+  "title": "Premature wear on moving part",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-016",
+  "productName": "Power Supply PSU-48",
+  "model": "PSU-48",
+  "serial": "PSU48-26-0197",
+  "batch": "B24-PS-05",
+  "defectCategory": "Software / Firmware",
+  "failureType": "Excessive wear",
+  "severity": "High",
+  "quantity": 1,
+  "line": "Line D - Electronics",
+  "machine": "PRS-33",
+  "vendor": "Bharat Electricals",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Reported",
+  "priority": "High",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": null,
+  "assignee": null,
+  "attachments": [
+   {
+    "name": "defect_photo_29.jpg",
+    "size": 267687
+   }
+  ],
+  "createdAt": "2026-12-01T14:00:00.000Z",
+  "updatedAt": "2026-12-01T14:00:00.000Z",
+  "investigation": null,
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-12-01T14:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with High severity"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0030",
+  "title": "Abnormal vibration and noise",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-022",
+  "productName": "Solar Inverter SI-10K",
+  "model": "SI-10K",
+  "serial": "SI10K-26-0340",
+  "batch": "B26-SI-03",
+  "defectCategory": "Dimensional",
+  "failureType": "Vibration / Noise",
+  "severity": "Medium",
+  "quantity": 6,
+  "line": "Line B - Drives",
+  "machine": "CNC-101",
+  "vendor": "Orion Semiconductors",
+  "description": "Intermittent behaviour reproduced at the service center with test load.",
+  "customer": "",
+  "complaint": "",
+  "status": "Closed",
+  "stage": "Closed",
+  "priority": "Normal",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [
+   {
+    "name": "defect_photo_30.jpg",
+    "size": 847174
+   }
+  ],
+  "createdAt": "2026-10-05T15:00:00.000Z",
+  "updatedAt": "2026-11-04T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Vibration / Noise caused by process deviation",
+   "rootCause": "Capacitor lot with low ESR spec",
+   "rootCauseCategory": "Supplier",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited vibration / noise",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Capacitor lot with low ESR spec"
+   ],
+   "correctiveAction": "Added torque verification step",
+   "preventiveAction": "Supplier corrective action request raised",
+   "estRepairCost": 12067,
+   "updatedAt": "2026-10-05T15:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-10-08T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 88,
+   "scores": {
+    "Rework": 18,
+    "Repair": 55,
+    "Scrap": 17
+   },
+   "matched": [
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    },
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    }
+   ],
+   "similar": [
+    "KB-H035",
+    "KB-H010",
+    "KB-H028"
+   ],
+   "recurrence": 6,
+   "warranty": true,
+   "repairCostRatio": 0.14,
+   "reasons": [
+    "Estimated repair cost is 13% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 13200,
+    "Repair": 12067,
+    "Scrap": 72160
+   },
+   "generatedAt": "2026-10-09T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Scrap",
+   "systemRecommended": "Repair",
+   "qeOverride": true,
+   "qeOverrideReason": "Field data suggests a different action is viable.",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-10-10T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-10-13T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-10-13T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Scrap"
+  },
+  "execution": {
+   "status": "Closed",
+   "owner": "Neha Kulkarni",
+   "target": "2026-10-25",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-10-17T09:00:00.000Z",
+     "by": "Neha Kulkarni",
+     "status": "In Progress",
+     "note": "Work started"
+    },
+    {
+     "at": "2026-11-04T16:00:00.000Z",
+     "by": "Neha Kulkarni",
+     "status": "Closed",
+     "note": "Outcome recorded"
+    }
+   ],
+   "startedAt": "2026-10-17T09:00:00.000Z",
+   "actualDate": "2026-11-04",
+   "closedAt": "2026-11-04T16:00:00.000Z",
+   "outcome": {
+    "result": "Resolved - defect eliminated",
+    "notes": "Added torque verification step",
+    "actualCost": 74800,
+    "recoveryValue": 25107
+   }
+  },
+  "timeline": [
+   {
+    "at": "2026-10-05T15:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   },
+   {
+    "at": "2026-10-06T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-10-08T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Capacitor lot with low ESR spec"
+   },
+   {
+    "at": "2026-10-09T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (88% confidence)"
+   },
+   {
+    "at": "2026-10-10T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-10-13T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-10-17T09:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "Execution update",
+    "note": "In Progress"
+   },
+   {
+    "at": "2026-11-04T16:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "Outcome recorded & case closed",
+    "note": "Resolved - defect eliminated"
+   }
+  ],
+  "closedAt": "2026-11-04T16:00:00.000Z"
+ },
+ {
+  "id": "NCR-2026-0031",
+  "title": "Unit overheating under load",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-025",
+  "productName": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-24-0829",
+  "batch": "B26-BA-07",
+  "defectCategory": "Electrical",
+  "failureType": "Overheating",
+  "severity": "Low",
+  "quantity": 2,
+  "line": "Line E - Assembly",
+  "machine": "SLD-12",
+  "vendor": "Kaveri Castings",
+  "description": "Reported by customer after 228 days in field service.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Pending Approval",
+  "priority": "Low",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [
+   {
+    "name": "defect_photo_31.jpg",
+    "size": 483581
+   }
+  ],
+  "createdAt": "2026-11-23T16:00:00.000Z",
+  "updatedAt": "2026-11-28T10:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Overheating caused by process deviation",
+   "rootCause": "Insufficient heat sink margin",
+   "rootCauseCategory": "Design",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited overheating",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Insufficient heat sink margin"
+   ],
+   "correctiveAction": "Supplier corrective action request raised",
+   "preventiveAction": "Replaced tooling and re-qualified process",
+   "estRepairCost": 1260,
+   "updatedAt": "2026-11-23T16:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-11-26T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 89,
+   "scores": {
+    "Rework": 28,
+    "Repair": 56,
+    "Scrap": 26
+   },
+   "matched": [
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    },
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    }
+   ],
+   "similar": [
+    "KB-H030",
+    "KB-2026-0003",
+    "KB-H016"
+   ],
+   "recurrence": 3,
+   "warranty": true,
+   "repairCostRatio": 0.13,
+   "reasons": [
+    "Estimated repair cost is 12% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 1470,
+    "Repair": 1260,
+    "Scrap": 8035
+   },
+   "generatedAt": "2026-11-27T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Rework",
+   "systemRecommended": "Repair",
+   "qeOverride": true,
+   "qeOverrideReason": "Field data suggests a different action is viable.",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Pending Approval",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-11-28T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": []
+  },
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-23T16:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Low severity"
+   },
+   {
+    "at": "2026-11-24T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-11-26T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Insufficient heat sink margin"
+   },
+   {
+    "at": "2026-11-27T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Repair (89% confidence)"
+   },
+   {
+    "at": "2026-11-28T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Rework"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0032",
+  "title": "Communication fault on bus",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-007",
+  "productName": "PLC Controller PX-9",
+  "model": "PX-9",
+  "serial": "PX9-25-0696",
+  "batch": "B26-PX-07",
+  "defectCategory": "Material",
+  "failureType": "Communication failure",
+  "severity": "High",
+  "quantity": 3,
+  "line": "Line D - Electronics",
+  "machine": "PRS-33",
+  "vendor": "Orion Semiconductors",
+  "description": "Found during in-process inspection on shift C; batch partially quarantined.",
+  "customer": "",
+  "complaint": "",
+  "status": "Closed",
+  "stage": "Closed",
+  "priority": "High",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [
+   {
+    "name": "defect_photo_32.jpg",
+    "size": 156127
+   }
+  ],
+  "createdAt": "2026-10-22T09:00:00.000Z",
+  "updatedAt": "2026-11-21T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Communication failure caused by process deviation",
+   "rootCause": "Operator training gap on new fixture",
+   "rootCauseCategory": "Manpower",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited communication failure",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Operator training gap on new fixture"
+   ],
+   "correctiveAction": "Introduced humidity control in storage",
+   "preventiveAction": "Design change request raised with R&D",
+   "estRepairCost": 15596,
+   "updatedAt": "2026-10-22T09:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-10-25T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Scrap",
+   "confidence": 67,
+   "scores": {
+    "Rework": 17,
+    "Repair": 24,
+    "Scrap": 51
+   },
+   "matched": [
+    {
+     "id": "RUL-09",
+     "name": "Supplier material defect",
+     "disposition": "Scrap",
+     "weight": 14,
+     "rationale": "Supplier material defects with moderate repair cost are scrapped and claimed back from the vendor."
+    },
+    {
+     "id": "RUL-04",
+     "name": "Recurring defect on same model",
+     "disposition": "Scrap",
+     "weight": 18,
+     "rationale": "The defect has recurred 4+ times on this model; stop investing in individual units."
+    }
+   ],
+   "similar": [
+    "KB-H024",
+    "KB-2026-0005",
+    "KB-H023"
+   ],
+   "recurrence": 0,
+   "warranty": true,
+   "repairCostRatio": 0.43,
+   "reasons": [
+    "Estimated repair cost is 43% of unit cost.",
+    "Closest historical cases were mostly resolved by Scrap."
+   ],
+   "costs": {
+    "Rework": 5400,
+    "Repair": 15596,
+    "Scrap": 29520
+   },
+   "generatedAt": "2026-10-26T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Scrap",
+   "systemRecommended": "Scrap",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-10-27T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-10-30T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-10-30T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Scrap"
+  },
+  "execution": {
+   "status": "Closed",
+   "owner": "Priya Sharma",
+   "target": "2026-11-11",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-11-03T09:00:00.000Z",
+     "by": "Priya Sharma",
+     "status": "In Progress",
+     "note": "Work started"
+    },
+    {
+     "at": "2026-11-21T16:00:00.000Z",
+     "by": "Priya Sharma",
+     "status": "Closed",
+     "note": "Outcome recorded"
+    }
+   ],
+   "startedAt": "2026-11-03T09:00:00.000Z",
+   "actualDate": "2026-11-21",
+   "closedAt": "2026-11-21T16:00:00.000Z",
+   "outcome": {
+    "result": "Returned to customer",
+    "notes": "Introduced humidity control in storage",
+    "actualCost": 30600,
+    "recoveryValue": 10799
+   }
+  },
+  "timeline": [
+   {
+    "at": "2026-10-22T09:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with High severity"
+   },
+   {
+    "at": "2026-10-23T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-10-25T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Operator training gap on new fixture"
+   },
+   {
+    "at": "2026-10-26T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Scrap (67% confidence)"
+   },
+   {
+    "at": "2026-10-27T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-10-30T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-11-03T09:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Execution update",
+    "note": "In Progress"
+   },
+   {
+    "at": "2026-11-21T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Outcome recorded & case closed",
+    "note": "Returned to customer"
+   }
+  ],
+  "closedAt": "2026-11-21T16:00:00.000Z"
+ },
+ {
+  "id": "NCR-2026-0033",
+  "title": "Oil leakage at seal interface",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-026",
+  "productName": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-26-0399",
+  "batch": "B25-BA-07",
+  "defectCategory": "Software / Firmware",
+  "failureType": "Leakage",
+  "severity": "Critical",
+  "quantity": 2,
+  "line": "Line E - Assembly",
+  "machine": "CNC-204",
+  "vendor": "Kaveri Castings",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Rejected",
+  "priority": "Urgent",
+  "reportedBy": "USR-007",
+  "reporter": "Neha Kulkarni",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-11-21T10:00:00.000Z",
+  "updatedAt": "2026-11-28T12:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Leakage caused by process deviation",
+   "rootCause": "Inspection step skipped on shift change",
+   "rootCauseCategory": "Manpower",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited leakage",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Inspection step skipped on shift change"
+   ],
+   "correctiveAction": "Added torque verification step",
+   "preventiveAction": "Added torque verification step",
+   "estRepairCost": 6470,
+   "updatedAt": "2026-11-21T10:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-24T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Scrap",
+   "confidence": 76,
+   "scores": {
+    "Rework": 14,
+    "Repair": 35,
+    "Scrap": 67
+   },
+   "matched": [
+    {
+     "id": "RUL-01",
+     "name": "Critical severity with high repair ratio",
+     "disposition": "Scrap",
+     "weight": 30,
+     "rationale": "Critical severity and repair cost above 50% of unit cost makes scrap the economical choice."
+    },
+    {
+     "id": "RUL-04",
+     "name": "Recurring defect on same model",
+     "disposition": "Scrap",
+     "weight": 18,
+     "rationale": "The defect has recurred 4+ times on this model; stop investing in individual units."
+    }
+   ],
+   "similar": [
+    "KB-H016",
+    "KB-H009",
+    "KB-2026-0012"
+   ],
+   "recurrence": 5,
+   "warranty": true,
+   "repairCostRatio": 0.66,
+   "reasons": [
+    "Estimated repair cost is 66% of unit cost.",
+    "Closest historical cases were mostly resolved by Scrap."
+   ],
+   "costs": {
+    "Rework": 1470,
+    "Repair": 6470,
+    "Scrap": 8035
+   },
+   "generatedAt": "2026-11-25T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Scrap",
+   "systemRecommended": "Scrap",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Rejected",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-11-26T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-11-28T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Rejected",
+     "remarks": "Consider rework first given low recurrence."
+    }
+   ],
+   "remarks": "Consider rework first given low recurrence.",
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-11-28T12:00:00.000Z"
+  },
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-21T10:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Critical severity"
+   },
+   {
+    "at": "2026-11-22T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-24T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Inspection step skipped on shift change"
+   },
+   {
+    "at": "2026-11-25T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Scrap (76% confidence)"
+   },
+   {
+    "at": "2026-11-26T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-11-28T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition rejected",
+    "note": "Consider rework first given low recurrence."
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0034",
+  "title": "Communication fault on bus",
+  "type": "Customer Return",
+  "productId": "PRD-029",
+  "productName": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-25-0176",
+  "batch": "B26-CP-02",
+  "defectCategory": "Software / Firmware",
+  "failureType": "Communication failure",
+  "severity": "Medium",
+  "quantity": 2,
+  "line": "Line E - Assembly",
+  "machine": "PRS-33",
+  "vendor": "Bharat Electricals",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "Bosch India",
+  "complaint": "Customer reports the unit stopped performing within specification.",
+  "status": "Initialized",
+  "stage": "Pending Approval",
+  "priority": "Normal",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-11-19T11:00:00.000Z",
+  "updatedAt": "2026-11-24T10:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Communication failure caused by process deviation",
+   "rootCause": "Bearing lot with hardness out of spec",
+   "rootCauseCategory": "Supplier",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited communication failure",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Bearing lot with hardness out of spec"
+   ],
+   "correctiveAction": "Replaced tooling and re-qualified process",
+   "preventiveAction": "Replaced tooling and re-qualified process",
+   "estRepairCost": 40472,
+   "updatedAt": "2026-11-19T11:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-22T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Scrap",
+   "confidence": 75,
+   "scores": {
+    "Rework": 17,
+    "Repair": 10,
+    "Scrap": 47
+   },
+   "matched": [
+    {
+     "id": "RUL-11",
+     "name": "Design related failures",
+     "disposition": "Scrap",
+     "weight": 12,
+     "rationale": "Design flaws require engineering change; units are scrapped."
+    },
+    {
+     "id": "RUL-04",
+     "name": "Recurring defect on same model",
+     "disposition": "Scrap",
+     "weight": 18,
+     "rationale": "The defect has recurred 4+ times on this model; stop investing in individual units."
+    }
+   ],
+   "similar": [
+    "KB-H011",
+    "KB-H022",
+    "KB-2026-0001"
+   ],
+   "recurrence": 4,
+   "warranty": true,
+   "repairCostRatio": 0.56,
+   "reasons": [
+    "Estimated repair cost is 56% of unit cost.",
+    "Closest historical cases were mostly resolved by Scrap."
+   ],
+   "costs": {
+    "Rework": 10800,
+    "Repair": 40472,
+    "Scrap": 59040
+   },
+   "generatedAt": "2026-11-23T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Scrap",
+   "qeOverride": true,
+   "qeOverrideReason": "Field data suggests a different action is viable.",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Pending Approval",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-11-24T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": []
+  },
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-19T11:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Customer Return reported with Medium severity"
+   },
+   {
+    "at": "2026-11-20T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-22T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Bearing lot with hardness out of spec"
+   },
+   {
+    "at": "2026-11-23T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Scrap (75% confidence)"
+   },
+   {
+    "at": "2026-11-24T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0035",
+  "title": "Shaft misalignment detected",
+  "type": "Customer Return",
+  "productId": "PRD-026",
+  "productName": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-26-0399",
+  "batch": "B25-BA-07",
+  "defectCategory": "Contamination",
+  "failureType": "Misalignment",
+  "severity": "Medium",
+  "quantity": 3,
+  "line": "Line E - Assembly",
+  "machine": "CNC-204",
+  "vendor": "Kaveri Castings",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "Ashok Leyland",
+  "complaint": "Customer reports the unit stopped performing within specification.",
+  "status": "Initialized",
+  "stage": "Under Investigation",
+  "priority": "Normal",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [],
+  "createdAt": "2026-11-26T12:00:00.000Z",
+  "updatedAt": "2026-11-27T11:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "",
+   "rootCause": "",
+   "rootCauseCategory": "",
+   "method": "5-Why",
+   "whys": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "correctiveAction": "",
+   "preventiveAction": "",
+   "estRepairCost": 6639,
+   "updatedAt": "2026-11-26T12:00:00.000Z",
+   "by": "Priya Sharma"
+  },
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-26T12:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Customer Return reported with Medium severity"
+   },
+   {
+    "at": "2026-11-27T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0036",
+  "title": "Communication fault on bus",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-001",
+  "productName": "Induction Motor 5kW",
+  "model": "IM-5K",
+  "serial": "IM5K-25-0620",
+  "batch": "B26-IM-08",
+  "defectCategory": "Electrical",
+  "failureType": "Communication failure",
+  "severity": "Medium",
+  "quantity": 5,
+  "line": "Line A - Motors",
+  "machine": "ASM-05",
+  "vendor": "Bharat Electricals",
+  "description": "Found during in-process inspection on shift B; batch partially quarantined.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Recommendation Ready",
+  "priority": "Normal",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [
+   {
+    "name": "defect_photo_36.jpg",
+    "size": 727466
+   }
+  ],
+  "createdAt": "2026-11-21T13:00:00.000Z",
+  "updatedAt": "2026-11-25T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Communication failure caused by process deviation",
+   "rootCause": "Connector retention clip under-designed",
+   "rootCauseCategory": "Design",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited communication failure",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Connector retention clip under-designed"
+   ],
+   "correctiveAction": "Supplier corrective action request raised",
+   "preventiveAction": "Supplier corrective action request raised",
+   "estRepairCost": 15505,
+   "updatedAt": "2026-11-21T13:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-24T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 73,
+   "scores": {
+    "Rework": 40,
+    "Repair": 74,
+    "Scrap": 25
+   },
+   "matched": [
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    },
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    }
+   ],
+   "similar": [
+    "KB-H030",
+    "KB-H033",
+    "KB-H036"
+   ],
+   "recurrence": 2,
+   "warranty": true,
+   "repairCostRatio": 0.37,
+   "reasons": [
+    "Estimated repair cost is 36% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 6300,
+    "Repair": 15505,
+    "Scrap": 34440
+   },
+   "generatedAt": "2026-11-25T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": false
+  },
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-21T13:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   },
+   {
+    "at": "2026-11-22T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-24T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Connector retention clip under-designed"
+   },
+   {
+    "at": "2026-11-25T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Repair (73% confidence)"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0037",
+  "title": "Premature wear on moving part",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-025",
+  "productName": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-24-0829",
+  "batch": "B26-BA-07",
+  "defectCategory": "Material",
+  "failureType": "Excessive wear",
+  "severity": "High",
+  "quantity": 6,
+  "line": "Line E - Assembly",
+  "machine": "TST-19",
+  "vendor": "Kaveri Castings",
+  "description": "Intermittent behaviour reproduced at the service center with test load.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Pending Approval",
+  "priority": "High",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-11-15T14:00:00.000Z",
+  "updatedAt": "2026-11-20T10:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Excessive wear caused by process deviation",
+   "rootCause": "Connector retention clip under-designed",
+   "rootCauseCategory": "Design",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited excessive wear",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Connector retention clip under-designed"
+   ],
+   "correctiveAction": "Replaced tooling and re-qualified process",
+   "preventiveAction": "Replaced tooling and re-qualified process",
+   "estRepairCost": 2705,
+   "updatedAt": "2026-11-15T14:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-18T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 81,
+   "scores": {
+    "Rework": 20,
+    "Repair": 60,
+    "Scrap": 30
+   },
+   "matched": [
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    },
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    }
+   ],
+   "similar": [
+    "KB-H002",
+    "KB-H018",
+    "KB-H035"
+   ],
+   "recurrence": 3,
+   "warranty": true,
+   "repairCostRatio": 0.28,
+   "reasons": [
+    "Estimated repair cost is 27% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 1470,
+    "Repair": 2705,
+    "Scrap": 8035
+   },
+   "generatedAt": "2026-11-19T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Scrap",
+   "systemRecommended": "Repair",
+   "qeOverride": true,
+   "qeOverrideReason": "Field data suggests a different action is viable.",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Pending Approval",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-11-20T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": []
+  },
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-15T14:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with High severity"
+   },
+   {
+    "at": "2026-11-16T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-18T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Connector retention clip under-designed"
+   },
+   {
+    "at": "2026-11-19T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Repair (81% confidence)"
+   },
+   {
+    "at": "2026-11-20T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Scrap"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0038",
+  "title": "Shaft misalignment detected",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-026",
+  "productName": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-26-0399",
+  "batch": "B25-BA-07",
+  "defectCategory": "Performance",
+  "failureType": "Misalignment",
+  "severity": "High",
+  "quantity": 3,
+  "line": "Line E - Assembly",
+  "machine": "WND-07",
+  "vendor": "Kaveri Castings",
+  "description": "Found during in-process inspection on shift C; batch partially quarantined.",
+  "customer": "",
+  "complaint": "",
+  "status": "Rework",
+  "stage": "Executing",
+  "priority": "High",
+  "reportedBy": "USR-007",
+  "reporter": "Neha Kulkarni",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [
+   {
+    "name": "defect_photo_38.jpg",
+    "size": 587764
+   }
+  ],
+  "createdAt": "2026-11-11T15:00:00.000Z",
+  "updatedAt": "2026-11-23T09:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Misalignment caused by process deviation",
+   "rootCause": "Out-of-calibration gauge",
+   "rootCauseCategory": "Measurement",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited misalignment",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Out-of-calibration gauge"
+   ],
+   "correctiveAction": "Introduced humidity control in storage",
+   "preventiveAction": "Added torque verification step",
+   "estRepairCost": 6738,
+   "updatedAt": "2026-11-11T15:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-11-14T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Scrap",
+   "confidence": 75,
+   "scores": {
+    "Rework": 32,
+    "Repair": 18,
+    "Scrap": 70
+   },
+   "matched": [
+    {
+     "id": "RUL-04",
+     "name": "Recurring defect on same model",
+     "disposition": "Scrap",
+     "weight": 18,
+     "rationale": "The defect has recurred 4+ times on this model; stop investing in individual units."
+    },
+    {
+     "id": "RUL-01",
+     "name": "Critical severity with high repair ratio",
+     "disposition": "Scrap",
+     "weight": 30,
+     "rationale": "Critical severity and repair cost above 50% of unit cost makes scrap the economical choice."
+    }
+   ],
+   "similar": [
+    "KB-H031",
+    "KB-H020",
+    "KB-2026-0018"
+   ],
+   "recurrence": 1,
+   "warranty": true,
+   "repairCostRatio": 0.69,
+   "reasons": [
+    "Estimated repair cost is 68% of unit cost.",
+    "Closest historical cases were mostly resolved by Scrap."
+   ],
+   "costs": {
+    "Rework": 1470,
+    "Repair": 6738,
+    "Scrap": 8035
+   },
+   "generatedAt": "2026-11-15T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Rework",
+   "systemRecommended": "Scrap",
+   "qeOverride": true,
+   "qeOverrideReason": "Field data suggests a different action is viable.",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-11-16T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-11-19T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-11-19T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Rework"
+  },
+  "execution": {
+   "status": "In Progress",
+   "owner": "Neha Kulkarni",
+   "target": "2026-12-24",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-11-23T09:00:00.000Z",
+     "by": "Neha Kulkarni",
+     "status": "In Progress",
+     "note": "Work started"
+    }
+   ],
+   "startedAt": "2026-11-23T09:00:00.000Z"
+  },
+  "timeline": [
+   {
+    "at": "2026-11-11T15:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with High severity"
+   },
+   {
+    "at": "2026-11-12T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-11-14T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Out-of-calibration gauge"
+   },
+   {
+    "at": "2026-11-15T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Scrap (75% confidence)"
+   },
+   {
+    "at": "2026-11-16T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Rework"
+   },
+   {
+    "at": "2026-11-19T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Rework"
+   },
+   {
+    "at": "2026-11-23T09:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "Execution update",
+    "note": "In Progress"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0039",
+  "title": "Calibration drift beyond tolerance",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-020",
+  "productName": "Proximity Sensor PS-18",
+  "model": "PS-18",
+  "serial": "PS18-25-0873",
+  "batch": "B26-PS-08",
+  "defectCategory": "Electrical",
+  "failureType": "Calibration drift",
+  "severity": "Critical",
+  "quantity": 6,
+  "line": "Line D - Electronics",
+  "machine": "ASM-05",
+  "vendor": "TechnoSeal Pvt Ltd",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Rejected",
+  "priority": "Urgent",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-002",
+  "assignee": "Priya Sharma",
+  "attachments": [],
+  "createdAt": "2026-11-12T16:00:00.000Z",
+  "updatedAt": "2026-11-19T12:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Calibration drift caused by process deviation",
+   "rootCause": "Moisture absorbed in housing resin",
+   "rootCauseCategory": "Material",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited calibration drift",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Moisture absorbed in housing resin"
+   ],
+   "correctiveAction": "Introduced humidity control in storage",
+   "preventiveAction": "Updated work instruction and retrained operators",
+   "estRepairCost": 1440,
+   "updatedAt": "2026-11-12T16:00:00.000Z",
+   "by": "Priya Sharma",
+   "completedAt": "2026-11-15T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Rework",
+   "confidence": 67,
+   "scores": {
+    "Rework": 57,
+    "Repair": 32,
+    "Scrap": 21
+   },
+   "matched": [
+    {
+     "id": "RUL-03",
+     "name": "Cosmetic or dimensional minor defects",
+     "disposition": "Rework",
+     "weight": 28,
+     "rationale": "Minor cosmetic/dimensional defects can be corrected by reprocessing."
+    },
+    {
+     "id": "RUL-12",
+     "name": "Low severity default",
+     "disposition": "Rework",
+     "weight": 10,
+     "rationale": "Low severity issues default to rework."
+    }
+   ],
+   "similar": [
+    "KB-H032",
+    "KB-H015",
+    "KB-2026-0003"
+   ],
+   "recurrence": 4,
+   "warranty": true,
+   "repairCostRatio": 0.45,
+   "reasons": [
+    "Estimated repair cost is 45% of unit cost.",
+    "Closest historical cases were mostly resolved by Rework."
+   ],
+   "costs": {
+    "Rework": 480,
+    "Repair": 1440,
+    "Scrap": 2624
+   },
+   "generatedAt": "2026-11-16T16:00:00.000Z",
+   "generatedBy": "Priya Sharma",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Rework",
+   "systemRecommended": "Rework",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Rejected",
+   "submittedBy": "Priya Sharma",
+   "submittedById": "USR-002",
+   "submittedAt": "2026-11-17T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-11-19T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Rejected",
+     "remarks": "Consider rework first given low recurrence."
+    }
+   ],
+   "remarks": "Consider rework first given low recurrence.",
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-11-19T12:00:00.000Z"
+  },
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-12T16:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Critical severity"
+   },
+   {
+    "at": "2026-11-13T11:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Investigation started",
+    "note": "Assigned to Priya Sharma"
+   },
+   {
+    "at": "2026-11-15T15:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "RCA completed",
+    "note": "Root cause: Moisture absorbed in housing resin"
+   },
+   {
+    "at": "2026-11-16T16:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Recommendation generated",
+    "note": "Rework (67% confidence)"
+   },
+   {
+    "at": "2026-11-17T10:00:00.000Z",
+    "by": "Priya Sharma",
+    "action": "Submitted for approval",
+    "note": "Rework"
+   },
+   {
+    "at": "2026-11-19T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition rejected",
+    "note": "Consider rework first given low recurrence."
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0040",
+  "title": "Premature wear on moving part",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-005",
+  "productName": "Servo Drive SD-200",
+  "model": "SD-200",
+  "serial": "SD200-24-0333",
+  "batch": "B26-SD-02",
+  "defectCategory": "Contamination",
+  "failureType": "Excessive wear",
+  "severity": "Medium",
+  "quantity": 4,
+  "line": "Line B - Drives",
+  "machine": "TST-19",
+  "vendor": "Orion Semiconductors",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Under Investigation",
+  "priority": "Normal",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [
+   {
+    "name": "defect_photo_40.jpg",
+    "size": 667934
+   }
+  ],
+  "createdAt": "2026-12-03T09:00:00.000Z",
+  "updatedAt": "2026-12-04T11:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "",
+   "rootCause": "",
+   "rootCauseCategory": "",
+   "method": "5-Why",
+   "whys": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "correctiveAction": "",
+   "preventiveAction": "",
+   "estRepairCost": 9175,
+   "updatedAt": "2026-12-03T09:00:00.000Z",
+   "by": "Arjun Nair"
+  },
+  "recommendation": null,
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-12-03T09:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   },
+   {
+    "at": "2026-12-04T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0041",
+  "title": "Corrosion on terminals",
+  "type": "Customer Return",
+  "productId": "PRD-004",
+  "productName": "Servo Drive SD-200",
+  "model": "SD-200",
+  "serial": "SD200-24-0715",
+  "batch": "B26-SD-04",
+  "defectCategory": "Dimensional",
+  "failureType": "Corrosion",
+  "severity": "Medium",
+  "quantity": 1,
+  "line": "Line B - Drives",
+  "machine": "WND-07",
+  "vendor": "Orion Semiconductors",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "L&T Infra",
+  "complaint": "Customer reports the unit stopped performing within specification.",
+  "status": "Repair",
+  "stage": "Approved",
+  "priority": "Normal",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-11-07T10:00:00.000Z",
+  "updatedAt": "2026-11-15T12:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Corrosion caused by process deviation",
+   "rootCause": "Insufficient heat sink margin",
+   "rootCauseCategory": "Design",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited corrosion",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Insufficient heat sink margin"
+   ],
+   "correctiveAction": "Design change request raised with R&D",
+   "preventiveAction": "Updated work instruction and retrained operators",
+   "estRepairCost": 14208,
+   "updatedAt": "2026-11-07T10:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-10T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 69,
+   "scores": {
+    "Rework": 39,
+    "Repair": 75,
+    "Scrap": 12
+   },
+   "matched": [
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    },
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    }
+   ],
+   "similar": [
+    "KB-H031",
+    "KB-2026-0010",
+    "KB-H027"
+   ],
+   "recurrence": 6,
+   "warranty": true,
+   "repairCostRatio": 0.24,
+   "reasons": [
+    "Estimated repair cost is 24% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 8700,
+    "Repair": 14208,
+    "Scrap": 47560
+   },
+   "generatedAt": "2026-11-11T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Repair",
+   "systemRecommended": "Repair",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-11-12T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-11-15T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-11-15T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Repair"
+  },
+  "execution": {
+   "status": "Pending",
+   "owner": "",
+   "target": "",
+   "notes": "",
+   "updates": []
+  },
+  "timeline": [
+   {
+    "at": "2026-11-07T10:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Customer Return reported with Medium severity"
+   },
+   {
+    "at": "2026-11-08T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-10T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Insufficient heat sink margin"
+   },
+   {
+    "at": "2026-11-11T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Repair (69% confidence)"
+   },
+   {
+    "at": "2026-11-12T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Repair"
+   },
+   {
+    "at": "2026-11-15T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Repair"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0042",
+  "title": "Crack found on housing",
+  "type": "Customer Return",
+  "productId": "PRD-030",
+  "productName": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-24-0437",
+  "batch": "B25-CP-12",
+  "defectCategory": "Performance",
+  "failureType": "Crack / Fracture",
+  "severity": "Critical",
+  "quantity": 3,
+  "line": "Line E - Assembly",
+  "machine": "TST-19",
+  "vendor": "Bharat Electricals",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "Tata Auto Components",
+  "complaint": "Customer reports the unit stopped performing within specification.",
+  "status": "Scrap",
+  "stage": "Approved",
+  "priority": "Urgent",
+  "reportedBy": "USR-006",
+  "reporter": "Karan Malhotra",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [
+   {
+    "name": "defect_photo_42.jpg",
+    "size": 573475
+   }
+  ],
+  "createdAt": "2026-11-14T11:00:00.000Z",
+  "updatedAt": "2026-11-22T12:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Crack / Fracture caused by process deviation",
+   "rootCause": "Torque sequence not followed",
+   "rootCauseCategory": "Method",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited crack / fracture",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Torque sequence not followed"
+   ],
+   "correctiveAction": "Supplier corrective action request raised",
+   "preventiveAction": "Replaced tooling and re-qualified process",
+   "estRepairCost": 48390,
+   "updatedAt": "2026-11-14T11:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-17T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Scrap",
+   "confidence": 74,
+   "scores": {
+    "Rework": 27,
+    "Repair": 12,
+    "Scrap": 45
+   },
+   "matched": [
+    {
+     "id": "RUL-09",
+     "name": "Supplier material defect",
+     "disposition": "Scrap",
+     "weight": 14,
+     "rationale": "Supplier material defects with moderate repair cost are scrapped and claimed back from the vendor."
+    },
+    {
+     "id": "RUL-11",
+     "name": "Design related failures",
+     "disposition": "Scrap",
+     "weight": 12,
+     "rationale": "Design flaws require engineering change; units are scrapped."
+    }
+   ],
+   "similar": [
+    "KB-H009",
+    "KB-H028",
+    "KB-H032"
+   ],
+   "recurrence": 4,
+   "warranty": true,
+   "repairCostRatio": 0.67,
+   "reasons": [
+    "Estimated repair cost is 67% of unit cost.",
+    "Closest historical cases were mostly resolved by Scrap."
+   ],
+   "costs": {
+    "Rework": 10800,
+    "Repair": 48390,
+    "Scrap": 59040
+   },
+   "generatedAt": "2026-11-18T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Scrap",
+   "systemRecommended": "Scrap",
+   "qeOverride": false,
+   "qeOverrideReason": "",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-11-19T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-11-22T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-11-22T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Scrap"
+  },
+  "execution": {
+   "status": "Pending",
+   "owner": "",
+   "target": "",
+   "notes": "",
+   "updates": []
+  },
+  "timeline": [
+   {
+    "at": "2026-11-14T11:00:00.000Z",
+    "by": "Karan Malhotra",
+    "action": "NCR created",
+    "note": "Customer Return reported with Critical severity"
+   },
+   {
+    "at": "2026-11-15T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-17T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Torque sequence not followed"
+   },
+   {
+    "at": "2026-11-18T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Scrap (74% confidence)"
+   },
+   {
+    "at": "2026-11-19T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Scrap"
+   },
+   {
+    "at": "2026-11-22T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Scrap"
+   }
+  ]
+ },
+ {
+  "id": "NCR-2026-0043",
+  "title": "Shaft misalignment detected",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-027",
+  "productName": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-25-0983",
+  "batch": "B26-BA-02",
+  "defectCategory": "Performance",
+  "failureType": "Misalignment",
+  "severity": "Low",
+  "quantity": 6,
+  "line": "Line E - Assembly",
+  "machine": "SLD-12",
+  "vendor": "Kaveri Castings",
+  "description": "Observed during end-of-line testing; unit failed acceptance criteria.",
+  "customer": "",
+  "complaint": "",
+  "status": "Closed",
+  "stage": "Closed",
+  "priority": "Low",
+  "reportedBy": "USR-004",
+  "reporter": "Amit Verma",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-10-23T12:00:00.000Z",
+  "updatedAt": "2026-11-22T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Misalignment caused by process deviation",
+   "rootCause": "Bearing lot with hardness out of spec",
+   "rootCauseCategory": "Supplier",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited misalignment",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Bearing lot with hardness out of spec"
+   ],
+   "correctiveAction": "Introduced humidity control in storage",
+   "preventiveAction": "Replaced tooling and re-qualified process",
+   "estRepairCost": 6784,
+   "updatedAt": "2026-10-23T12:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-10-26T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 92,
+   "scores": {
+    "Rework": 19,
+    "Repair": 45,
+    "Scrap": 17
+   },
+   "matched": [
+    {
+     "id": "RUL-10",
+     "name": "Performance drift in warranty",
+     "disposition": "Repair",
+     "weight": 16,
+     "rationale": "Performance drift can be recalibrated or repaired under warranty."
+    },
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    }
+   ],
+   "similar": [
+    "KB-2026-0030",
+    "KB-H026",
+    "KB-H013"
+   ],
+   "recurrence": 2,
+   "warranty": true,
+   "repairCostRatio": 0.69,
+   "reasons": [
+    "Estimated repair cost is 69% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 1470,
+    "Repair": 6784,
+    "Scrap": 8035
+   },
+   "generatedAt": "2026-10-27T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": true
+  },
+  "disposition": {
+   "decision": "Rework",
+   "systemRecommended": "Repair",
+   "qeOverride": true,
+   "qeOverrideReason": "Field data suggests a different action is viable.",
+   "justification": "Aligned with RCA findings and cost analysis; validated against historical cases.",
+   "status": "Approved",
+   "submittedBy": "Arjun Nair",
+   "submittedById": "USR-003",
+   "submittedAt": "2026-10-28T10:00:00.000Z",
+   "resubmissions": 0,
+   "history": [
+    {
+     "at": "2026-10-31T12:00:00.000Z",
+     "by": "Rajesh Menon",
+     "status": "Approved",
+     "remarks": "Approved as proposed."
+    }
+   ],
+   "decidedBy": "Rajesh Menon",
+   "decidedAt": "2026-10-31T12:00:00.000Z",
+   "remarks": "Approved as proposed.",
+   "finalDecision": "Rework"
+  },
+  "execution": {
+   "status": "Closed",
+   "owner": "Arjun Nair",
+   "target": "2026-11-12",
+   "notes": "Action plan agreed with production.",
+   "updates": [
+    {
+     "at": "2026-11-04T09:00:00.000Z",
+     "by": "Arjun Nair",
+     "status": "In Progress",
+     "note": "Work started"
+    },
+    {
+     "at": "2026-11-22T16:00:00.000Z",
+     "by": "Arjun Nair",
+     "status": "Closed",
+     "note": "Outcome recorded"
+    }
+   ],
+   "startedAt": "2026-11-04T09:00:00.000Z",
+   "actualDate": "2026-11-22",
+   "closedAt": "2026-11-22T16:00:00.000Z",
+   "outcome": {
+    "result": "Resolved - partial recovery",
+    "notes": "Introduced humidity control in storage",
+    "actualCost": 1372,
+    "recoveryValue": 0
+   }
+  },
+  "timeline": [
+   {
+    "at": "2026-10-23T12:00:00.000Z",
+    "by": "Amit Verma",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Low severity"
+   },
+   {
+    "at": "2026-10-24T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-10-26T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Bearing lot with hardness out of spec"
+   },
+   {
+    "at": "2026-10-27T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Repair (92% confidence)"
+   },
+   {
+    "at": "2026-10-28T10:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Submitted for approval",
+    "note": "Rework"
+   },
+   {
+    "at": "2026-10-31T12:00:00.000Z",
+    "by": "Rajesh Menon",
+    "action": "Disposition approved",
+    "note": "Rework"
+   },
+   {
+    "at": "2026-11-04T09:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Execution update",
+    "note": "In Progress"
+   },
+   {
+    "at": "2026-11-22T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Outcome recorded & case closed",
+    "note": "Resolved - partial recovery"
+   }
+  ],
+  "closedAt": "2026-11-22T16:00:00.000Z"
+ },
+ {
+  "id": "NCR-2026-0044",
+  "title": "Oil leakage at seal interface",
+  "type": "Manufacturing Defect",
+  "productId": "PRD-012",
+  "productName": "Hydraulic Pump HP-45",
+  "model": "HP-45",
+  "serial": "HP45-26-0675",
+  "batch": "B26-HP-05",
+  "defectCategory": "Contamination",
+  "failureType": "Leakage",
+  "severity": "Medium",
+  "quantity": 6,
+  "line": "Line C - Hydraulics",
+  "machine": "SLD-12",
+  "vendor": "Precision Components Ltd",
+  "description": "Intermittent behaviour reproduced at the service center with test load.",
+  "customer": "",
+  "complaint": "",
+  "status": "Initialized",
+  "stage": "Recommendation Ready",
+  "priority": "Normal",
+  "reportedBy": "USR-007",
+  "reporter": "Neha Kulkarni",
+  "assignedTo": "USR-003",
+  "assignee": "Arjun Nair",
+  "attachments": [],
+  "createdAt": "2026-11-13T13:00:00.000Z",
+  "updatedAt": "2026-11-17T16:00:00.000Z",
+  "investigation": {
+   "findings": "Visual and functional inspection performed; failure reproduced on the test bench.",
+   "observations": "Abnormal readings recorded; adjacent units from the same batch under watch.",
+   "failureCause": "Leakage caused by process deviation",
+   "rootCause": "Test jig tolerance too wide",
+   "rootCauseCategory": "Measurement",
+   "method": "5-Why",
+   "whys": [
+    "Unit exhibited leakage",
+    "Component stressed beyond rating",
+    "Process variation not detected",
+    "Control step missing or ineffective",
+    "Test jig tolerance too wide"
+   ],
+   "correctiveAction": "Updated work instruction and retrained operators",
+   "preventiveAction": "Added torque verification step",
+   "estRepairCost": 16171,
+   "updatedAt": "2026-11-13T13:00:00.000Z",
+   "by": "Arjun Nair",
+   "completedAt": "2026-11-16T15:00:00.000Z"
+  },
+  "recommendation": {
+   "decision": "Repair",
+   "confidence": 85,
+   "scores": {
+    "Rework": 30,
+    "Repair": 54,
+    "Scrap": 17
+   },
+   "matched": [
+    {
+     "id": "RUL-02",
+     "name": "Low repair ratio favours repair",
+     "disposition": "Repair",
+     "weight": 25,
+     "rationale": "Repair cost is below 35% of unit cost, so repairing preserves value."
+    },
+    {
+     "id": "RUL-05",
+     "name": "Electrical faults in warranty",
+     "disposition": "Repair",
+     "weight": 20,
+     "rationale": "Electrical/firmware faults inside warranty are repaired to protect the customer relationship."
+    }
+   ],
+   "similar": [
+    "KB-H037",
+    "KB-2026-0018",
+    "KB-H026"
+   ],
+   "recurrence": 0,
+   "warranty": true,
+   "repairCostRatio": 0.25,
+   "reasons": [
+    "Estimated repair cost is 25% of unit cost.",
+    "Closest historical cases were mostly resolved by Repair."
+   ],
+   "costs": {
+    "Rework": 9600,
+    "Repair": 16171,
+    "Scrap": 52480
+   },
+   "generatedAt": "2026-11-17T16:00:00.000Z",
+   "generatedBy": "Arjun Nair",
+   "qeValidated": false
+  },
+  "disposition": null,
+  "execution": null,
+  "timeline": [
+   {
+    "at": "2026-11-13T13:00:00.000Z",
+    "by": "Neha Kulkarni",
+    "action": "NCR created",
+    "note": "Manufacturing Defect reported with Medium severity"
+   },
+   {
+    "at": "2026-11-14T11:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Investigation started",
+    "note": "Assigned to Arjun Nair"
+   },
+   {
+    "at": "2026-11-16T15:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "RCA completed",
+    "note": "Root cause: Test jig tolerance too wide"
+   },
+   {
+    "at": "2026-11-17T16:00:00.000Z",
+    "by": "Arjun Nair",
+    "action": "Recommendation generated",
+    "note": "Repair (85% confidence)"
+   }
+  ]
+ }
+]

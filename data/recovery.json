@@ -1,0 +1,744 @@
+{
+ "inspections": [
+  {
+   "id": "INS-001",
+   "ncrId": "NCR-2026-0001",
+   "product": "Control Panel CP-300",
+   "serial": "CP300-24-0437",
+   "inspectedBy": "Vikram Singh",
+   "date": "2026-11-09",
+   "recoveryScore": 91,
+   "grade": "A",
+   "status": "Reviewed",
+   "notes": "High-value rotor assembly reusable.",
+   "conditions": [
+    {
+     "part": "Capacitor bank",
+     "condition": "Good"
+    },
+    {
+     "part": "Heat sink",
+     "condition": "Poor"
+    },
+    {
+     "part": "Rotor assembly",
+     "condition": "Fair"
+    },
+    {
+     "part": "Control module",
+     "condition": "Good"
+    }
+   ]
+  },
+  {
+   "id": "INS-002",
+   "ncrId": "NCR-2026-0005",
+   "product": "Bearing Assembly BA-620",
+   "serial": "BA620-24-0829",
+   "inspectedBy": "Vikram Singh",
+   "date": "2026-10-31",
+   "recoveryScore": 54,
+   "grade": "C",
+   "status": "Reviewed",
+   "notes": "High-value rotor assembly reusable.",
+   "conditions": [
+    {
+     "part": "Cooling fan",
+     "condition": "Fair"
+    },
+    {
+     "part": "Bearing set",
+     "condition": "Good"
+    },
+    {
+     "part": "Stator winding",
+     "condition": "Fair"
+    },
+    {
+     "part": "Gear set",
+     "condition": "Fair"
+    }
+   ]
+  },
+  {
+   "id": "INS-003",
+   "ncrId": "NCR-2026-0010",
+   "product": "Hydraulic Pump HP-45",
+   "serial": "HP45-25-0616",
+   "inspectedBy": "Vikram Singh",
+   "date": "2026-11-02",
+   "recoveryScore": 67,
+   "grade": "B",
+   "status": "Pending Review",
+   "notes": "Corrosion limits recovery to housing and fasteners.",
+   "conditions": [
+    {
+     "part": "Seal kit",
+     "condition": "Fair"
+    },
+    {
+     "part": "Connector block",
+     "condition": "Poor"
+    },
+    {
+     "part": "Stator winding",
+     "condition": "Good"
+    },
+    {
+     "part": "Heat sink",
+     "condition": "Good"
+    }
+   ]
+  },
+  {
+   "id": "INS-004",
+   "ncrId": "NCR-2026-0019",
+   "product": "Proximity Sensor PS-18",
+   "serial": "PS18-25-0633",
+   "inspectedBy": "Vikram Singh",
+   "date": "2026-11-10",
+   "recoveryScore": 63,
+   "grade": "B",
+   "status": "Reviewed",
+   "notes": "Core structure intact; electronics damaged.",
+   "conditions": [
+    {
+     "part": "Heat sink",
+     "condition": "Good"
+    },
+    {
+     "part": "Gear set",
+     "condition": "Good"
+    },
+    {
+     "part": "Connector block",
+     "condition": "Good"
+    },
+    {
+     "part": "PCB main board",
+     "condition": "Good"
+    }
+   ]
+  },
+  {
+   "id": "INS-005",
+   "ncrId": "NCR-2026-0023",
+   "product": "Control Panel CP-300",
+   "serial": "CP300-26-0859",
+   "inspectedBy": "Vikram Singh",
+   "date": "2026-11-22",
+   "recoveryScore": 59,
+   "grade": "C",
+   "status": "Reviewed",
+   "notes": "High-value rotor assembly reusable.",
+   "conditions": [
+    {
+     "part": "Control module",
+     "condition": "Fair"
+    },
+    {
+     "part": "Housing casting",
+     "condition": "Fair"
+    },
+    {
+     "part": "Stator winding",
+     "condition": "Good"
+    },
+    {
+     "part": "Seal kit",
+     "condition": "Good"
+    }
+   ]
+  },
+  {
+   "id": "INS-006",
+   "ncrId": "NCR-2026-0030",
+   "product": "Solar Inverter SI-10K",
+   "serial": "SI10K-26-0340",
+   "inspectedBy": "Vikram Singh",
+   "date": "2026-11-15",
+   "recoveryScore": 87,
+   "grade": "A",
+   "status": "Pending Review",
+   "notes": "Core structure intact; electronics damaged.",
+   "conditions": [
+    {
+     "part": "Seal kit",
+     "condition": "Poor"
+    },
+    {
+     "part": "Housing casting",
+     "condition": "Good"
+    },
+    {
+     "part": "Stator winding",
+     "condition": "Good"
+    },
+    {
+     "part": "PCB main board",
+     "condition": "Good"
+    }
+   ]
+  },
+  {
+   "id": "INS-007",
+   "ncrId": "NCR-2026-0032",
+   "product": "PLC Controller PX-9",
+   "serial": "PX9-25-0696",
+   "inspectedBy": "Vikram Singh",
+   "date": "2026-11-15",
+   "recoveryScore": 82,
+   "grade": "A",
+   "status": "Reviewed",
+   "notes": "Core structure intact; electronics damaged.",
+   "conditions": [
+    {
+     "part": "Seal kit",
+     "condition": "Good"
+    },
+    {
+     "part": "Heat sink",
+     "condition": "Fair"
+    },
+    {
+     "part": "PCB main board",
+     "condition": "Good"
+    },
+    {
+     "part": "Cooling fan",
+     "condition": "Fair"
+    }
+   ]
+  },
+  {
+   "id": "INS-008",
+   "ncrId": "NCR-2026-0042",
+   "product": "Control Panel CP-300",
+   "serial": "CP300-24-0437",
+   "inspectedBy": "Vikram Singh",
+   "date": "2026-11-03",
+   "recoveryScore": 81,
+   "grade": "A",
+   "status": "Reviewed",
+   "notes": "Core structure intact; electronics damaged.",
+   "conditions": [
+    {
+     "part": "Heat sink",
+     "condition": "Good"
+    },
+    {
+     "part": "Cooling fan",
+     "condition": "Poor"
+    },
+    {
+     "part": "Connector block",
+     "condition": "Poor"
+    },
+    {
+     "part": "Seal kit",
+     "condition": "Fair"
+    }
+   ]
+  }
+ ],
+ "plans": [
+  {
+   "id": "DIS-001",
+   "ncrId": "NCR-2026-0001",
+   "product": "Control Panel CP-300",
+   "owner": "Vikram Singh",
+   "status": "Completed",
+   "planned": "2026-11-17",
+   "steps": [
+    "Isolate power and drain fluids",
+    "Remove housing and fasteners",
+    "Extract boards and wiring",
+    "Separate rotor/stator",
+    "Sort by material type",
+    "Tag reusable components"
+   ],
+   "estHours": 9
+  },
+  {
+   "id": "DIS-002",
+   "ncrId": "NCR-2026-0005",
+   "product": "Bearing Assembly BA-620",
+   "owner": "Vikram Singh",
+   "status": "Completed",
+   "planned": "2026-11-16",
+   "steps": [
+    "Isolate power and drain fluids",
+    "Remove housing and fasteners",
+    "Extract boards and wiring",
+    "Separate rotor/stator",
+    "Sort by material type",
+    "Tag reusable components"
+   ],
+   "estHours": 10
+  },
+  {
+   "id": "DIS-003",
+   "ncrId": "NCR-2026-0010",
+   "product": "Hydraulic Pump HP-45",
+   "owner": "Vikram Singh",
+   "status": "Planned",
+   "planned": "2026-12-07",
+   "steps": [
+    "Isolate power and drain fluids",
+    "Remove housing and fasteners",
+    "Extract boards and wiring",
+    "Separate rotor/stator",
+    "Sort by material type",
+    "Tag reusable components"
+   ],
+   "estHours": 11
+  },
+  {
+   "id": "DIS-004",
+   "ncrId": "NCR-2026-0019",
+   "product": "Proximity Sensor PS-18",
+   "owner": "Vikram Singh",
+   "status": "Planned",
+   "planned": "2026-11-26",
+   "steps": [
+    "Isolate power and drain fluids",
+    "Remove housing and fasteners",
+    "Extract boards and wiring",
+    "Separate rotor/stator",
+    "Sort by material type",
+    "Tag reusable components"
+   ],
+   "estHours": 3
+  },
+  {
+   "id": "DIS-005",
+   "ncrId": "NCR-2026-0023",
+   "product": "Control Panel CP-300",
+   "owner": "Vikram Singh",
+   "status": "Completed",
+   "planned": "2026-11-27",
+   "steps": [
+    "Isolate power and drain fluids",
+    "Remove housing and fasteners",
+    "Extract boards and wiring",
+    "Separate rotor/stator",
+    "Sort by material type",
+    "Tag reusable components"
+   ],
+   "estHours": 8
+  },
+  {
+   "id": "DIS-006",
+   "ncrId": "NCR-2026-0030",
+   "product": "Solar Inverter SI-10K",
+   "owner": "Vikram Singh",
+   "status": "Planned",
+   "planned": "2026-12-06",
+   "steps": [
+    "Isolate power and drain fluids",
+    "Remove housing and fasteners",
+    "Extract boards and wiring",
+    "Separate rotor/stator",
+    "Sort by material type",
+    "Tag reusable components"
+   ],
+   "estHours": 3
+  },
+  {
+   "id": "DIS-007",
+   "ncrId": "NCR-2026-0032",
+   "product": "PLC Controller PX-9",
+   "owner": "Vikram Singh",
+   "status": "Planned",
+   "planned": "2026-12-09",
+   "steps": [
+    "Isolate power and drain fluids",
+    "Remove housing and fasteners",
+    "Extract boards and wiring",
+    "Separate rotor/stator",
+    "Sort by material type",
+    "Tag reusable components"
+   ],
+   "estHours": 7
+  },
+  {
+   "id": "DIS-008",
+   "ncrId": "NCR-2026-0042",
+   "product": "Control Panel CP-300",
+   "owner": "Vikram Singh",
+   "status": "Completed",
+   "planned": "2026-12-08",
+   "steps": [
+    "Isolate power and drain fluids",
+    "Remove housing and fasteners",
+    "Extract boards and wiring",
+    "Separate rotor/stator",
+    "Sort by material type",
+    "Tag reusable components"
+   ],
+   "estHours": 10
+  }
+ ],
+ "components": [
+  {
+   "id": "CMP-001",
+   "name": "Stator winding",
+   "fromProduct": "Control Panel CP-300",
+   "ncrId": "NCR-2026-0001",
+   "condition": "Poor",
+   "qty": 1,
+   "value": 4733,
+   "reusable": null,
+   "validation": "Validated"
+  },
+  {
+   "id": "CMP-002",
+   "name": "Seal kit",
+   "fromProduct": "Control Panel CP-300",
+   "ncrId": "NCR-2026-0001",
+   "condition": "Poor",
+   "qty": 3,
+   "value": 4427,
+   "reusable": null,
+   "validation": "Pending"
+  },
+  {
+   "id": "CMP-003",
+   "name": "Housing casting",
+   "fromProduct": "Bearing Assembly BA-620",
+   "ncrId": "NCR-2026-0005",
+   "condition": "Poor",
+   "qty": 4,
+   "value": 1008,
+   "reusable": false,
+   "validation": "Rejected"
+  },
+  {
+   "id": "CMP-004",
+   "name": "Bearing set",
+   "fromProduct": "Bearing Assembly BA-620",
+   "ncrId": "NCR-2026-0005",
+   "condition": "Poor",
+   "qty": 2,
+   "value": 436,
+   "reusable": true,
+   "validation": "Rejected"
+  },
+  {
+   "id": "CMP-005",
+   "name": "Control module",
+   "fromProduct": "Hydraulic Pump HP-45",
+   "ncrId": "NCR-2026-0010",
+   "condition": "Poor",
+   "qty": 3,
+   "value": 9208,
+   "reusable": null,
+   "validation": "Pending"
+  },
+  {
+   "id": "CMP-006",
+   "name": "Bearing set",
+   "fromProduct": "Hydraulic Pump HP-45",
+   "ncrId": "NCR-2026-0010",
+   "condition": "Good",
+   "qty": 3,
+   "value": 7225,
+   "reusable": true,
+   "validation": "Pending"
+  },
+  {
+   "id": "CMP-007",
+   "name": "Control module",
+   "fromProduct": "Proximity Sensor PS-18",
+   "ncrId": "NCR-2026-0019",
+   "condition": "Fair",
+   "qty": 1,
+   "value": 160,
+   "reusable": true,
+   "validation": "Pending"
+  },
+  {
+   "id": "CMP-008",
+   "name": "PCB main board",
+   "fromProduct": "Proximity Sensor PS-18",
+   "ncrId": "NCR-2026-0019",
+   "condition": "Fair",
+   "qty": 2,
+   "value": 187,
+   "reusable": false,
+   "validation": "Pending"
+  },
+  {
+   "id": "CMP-009",
+   "name": "Bearing set",
+   "fromProduct": "Control Panel CP-300",
+   "ncrId": "NCR-2026-0023",
+   "condition": "Fair",
+   "qty": 4,
+   "value": 17335,
+   "reusable": true,
+   "validation": "Pending"
+  },
+  {
+   "id": "CMP-010",
+   "name": "Gear set",
+   "fromProduct": "Control Panel CP-300",
+   "ncrId": "NCR-2026-0023",
+   "condition": "Poor",
+   "qty": 2,
+   "value": 11459,
+   "reusable": false,
+   "validation": "Pending"
+  },
+  {
+   "id": "CMP-011",
+   "name": "Connector block",
+   "fromProduct": "Solar Inverter SI-10K",
+   "ncrId": "NCR-2026-0030",
+   "condition": "Fair",
+   "qty": 4,
+   "value": 1433,
+   "reusable": true,
+   "validation": "Rejected"
+  },
+  {
+   "id": "CMP-012",
+   "name": "Housing casting",
+   "fromProduct": "Solar Inverter SI-10K",
+   "ncrId": "NCR-2026-0030",
+   "condition": "Good",
+   "qty": 2,
+   "value": 3211,
+   "reusable": true,
+   "validation": "Pending"
+  },
+  {
+   "id": "CMP-013",
+   "name": "Heat sink",
+   "fromProduct": "PLC Controller PX-9",
+   "ncrId": "NCR-2026-0032",
+   "condition": "Good",
+   "qty": 1,
+   "value": 3263,
+   "reusable": null,
+   "validation": "Pending"
+  },
+  {
+   "id": "CMP-014",
+   "name": "Control module",
+   "fromProduct": "PLC Controller PX-9",
+   "ncrId": "NCR-2026-0032",
+   "condition": "Fair",
+   "qty": 2,
+   "value": 2088,
+   "reusable": true,
+   "validation": "Rejected"
+  },
+  {
+   "id": "CMP-015",
+   "name": "Seal kit",
+   "fromProduct": "Control Panel CP-300",
+   "ncrId": "NCR-2026-0042",
+   "condition": "Poor",
+   "qty": 2,
+   "value": 8976,
+   "reusable": false,
+   "validation": "Pending"
+  },
+  {
+   "id": "CMP-016",
+   "name": "Cooling fan",
+   "fromProduct": "Control Panel CP-300",
+   "ncrId": "NCR-2026-0042",
+   "condition": "Fair",
+   "qty": 1,
+   "value": 14244,
+   "reusable": true,
+   "validation": "Rejected"
+  }
+ ],
+ "remanufacturing": [
+  {
+   "id": "RMF-001",
+   "component": "Bearing set",
+   "fromProduct": "Bearing Assembly BA-620",
+   "ncrId": "NCR-2026-0005",
+   "estCost": 174,
+   "savings": 261,
+   "status": "Approved",
+   "requestedAt": "2026-11-19"
+  },
+  {
+   "id": "RMF-002",
+   "component": "Bearing set",
+   "fromProduct": "Hydraulic Pump HP-45",
+   "ncrId": "NCR-2026-0010",
+   "estCost": 2890,
+   "savings": 4335,
+   "status": "Pending",
+   "requestedAt": "2026-11-24"
+  },
+  {
+   "id": "RMF-003",
+   "component": "Control module",
+   "fromProduct": "Proximity Sensor PS-18",
+   "ncrId": "NCR-2026-0019",
+   "estCost": 64,
+   "savings": 96,
+   "status": "Rejected",
+   "requestedAt": "2026-11-13"
+  },
+  {
+   "id": "RMF-004",
+   "component": "Bearing set",
+   "fromProduct": "Control Panel CP-300",
+   "ncrId": "NCR-2026-0023",
+   "estCost": 6934,
+   "savings": 10401,
+   "status": "Approved",
+   "requestedAt": "2026-11-12"
+  },
+  {
+   "id": "RMF-005",
+   "component": "Connector block",
+   "fromProduct": "Solar Inverter SI-10K",
+   "ncrId": "NCR-2026-0030",
+   "estCost": 573,
+   "savings": 859,
+   "status": "Rejected",
+   "requestedAt": "2026-12-03"
+  }
+ ],
+ "workOrders": [
+  {
+   "id": "WO-2601",
+   "type": "Packaging for reuse",
+   "ref": "NCR-2026-0019",
+   "description": "Remanufacture rotor assembly",
+   "assignee": "Vikram Singh",
+   "priority": "Low",
+   "status": "In Progress",
+   "due": "2026-12-03",
+   "createdAt": "2026-11-24"
+  },
+  {
+   "id": "WO-2602",
+   "type": "Packaging for reuse",
+   "ref": "NCR-2026-0023",
+   "description": "Dismantle unit and tag components",
+   "assignee": "Technician Team A",
+   "priority": "High",
+   "status": "Open",
+   "due": "2026-12-03",
+   "createdAt": "2026-12-01"
+  },
+  {
+   "id": "WO-2603",
+   "type": "Dismantling",
+   "ref": "NCR-2026-0010",
+   "description": "Prepare reusable lot for stores",
+   "assignee": "Technician Team B",
+   "priority": "Low",
+   "status": "Done",
+   "due": "2026-12-03",
+   "createdAt": "2026-11-06"
+  },
+  {
+   "id": "WO-2604",
+   "type": "Packaging for reuse",
+   "ref": "NCR-2026-0001",
+   "description": "Remanufacture rotor assembly",
+   "assignee": "Vikram Singh",
+   "priority": "Urgent",
+   "status": "In Progress",
+   "due": "2026-11-29",
+   "createdAt": "2026-11-19"
+  },
+  {
+   "id": "WO-2605",
+   "type": "Remanufacturing",
+   "ref": "NCR-2026-0042",
+   "description": "Test recovered boards",
+   "assignee": "Technician Team B",
+   "priority": "Low",
+   "status": "Open",
+   "due": "2026-12-13",
+   "createdAt": "2026-11-11"
+  },
+  {
+   "id": "WO-2606",
+   "type": "Remanufacturing",
+   "ref": "NCR-2026-0005",
+   "description": "Remanufacture rotor assembly",
+   "assignee": "Technician Team A",
+   "priority": "High",
+   "status": "In Progress",
+   "due": "2026-12-03",
+   "createdAt": "2026-11-18"
+  },
+  {
+   "id": "WO-2607",
+   "type": "Dismantling",
+   "ref": "NCR-2026-0010",
+   "description": "Test recovered boards",
+   "assignee": "Vikram Singh",
+   "priority": "Normal",
+   "status": "In Progress",
+   "due": "2026-12-19",
+   "createdAt": "2026-11-23"
+  },
+  {
+   "id": "WO-2608",
+   "type": "Dismantling",
+   "ref": "NCR-2026-0010",
+   "description": "Remanufacture rotor assembly",
+   "assignee": "Technician Team B",
+   "priority": "Low",
+   "status": "In Progress",
+   "due": "2026-12-05",
+   "createdAt": "2026-11-14"
+  }
+ ],
+ "scrap": [
+  {
+   "id": "SCR-001",
+   "ncrId": "NCR-2026-0037",
+   "product": "Bearing Assembly BA-620",
+   "serial": "BA620-24-0829",
+   "reason": "Recovery assessment complete; no viable repair path.",
+   "value": 8035,
+   "status": "Pending",
+   "requestedAt": "2026-11-30"
+  },
+  {
+   "id": "SCR-002",
+   "ncrId": "NCR-2026-0042",
+   "product": "Control Panel CP-300",
+   "serial": "CP300-24-0437",
+   "reason": "Recovery assessment complete; no viable repair path.",
+   "value": 59040,
+   "status": "Pending",
+   "requestedAt": "2026-11-23"
+  },
+  {
+   "id": "SCR-003",
+   "ncrId": "NCR-2026-0001",
+   "product": "Control Panel CP-300",
+   "serial": "CP300-24-0437",
+   "reason": "Corrosion damage beyond recovery threshold.",
+   "value": 59040,
+   "status": "Rejected",
+   "requestedAt": "2026-11-05"
+  },
+  {
+   "id": "SCR-004",
+   "ncrId": "NCR-2026-0005",
+   "product": "Bearing Assembly BA-620",
+   "serial": "BA620-24-0829",
+   "reason": "Corrosion damage beyond recovery threshold.",
+   "value": 8035,
+   "status": "Rejected",
+   "requestedAt": "2026-10-07"
+  }
+ ]
+}

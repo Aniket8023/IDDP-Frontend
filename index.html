@@ -1,476 +1,96 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>IDDP | Intelligent Disposition Decision Platform</title>
-
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IDDP · Intelligent Disposition Decision Platform</title>
+<meta name="description" content="Decide rework, repair or scrap with confidence.">
+<link rel="icon" href="assets/images/logo.svg">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/landing.css">
 </head>
+<body class="landing">
+<header class="land-nav">
+  <a class="brand" href="index.html"><span class="brand-mark">ID</span><span class="brand-text"><strong>IDDP</strong><small>Disposition Platform</small></span></a>
+  <nav class="links" aria-label="Primary">
+    <a href="#how">How it works</a><a href="#roles">Workspaces</a>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle theme"></button>
+    <span id="navAuth" class="nav-user"></span>
+  </nav>
+</header>
 
-<body>
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><span class="grid-bg"></span>
+    <div class="hero-in">
+      <div class="hero-copy">
+        <span class="hero-pill"><i></i> Intelligent Disposition Decision Platform</span>
+        <h1>Decide <em>rework, repair or scrap</em> with confidence.</h1>
+        <p class="lead">From the first defect report to the final decision: investigate root causes, get a clear recommendation, approve it and recover value, all in one place.</p>
+        <div id="welcome"></div>
+        <div class="hero-cta" id="heroCta"></div>
+        <ul class="hero-points"><li id="hp1"></li><li id="hp2"></li><li id="hp3"></li></ul>
+      </div>
 
-    <!-- NAVIGATION BAR -->
-    <header class="navbar">
-
-        <div class="logo">
-            <div class="logo-icon">I</div>
-            <div class="logo-text">
-                <h2>IDDP<span>.</span></h2>
-                <p>INTELLIGENT DISPOSITION</p>
-            </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="glass main-card">
+          <div class="mc-head"><span class="badge b-violet plain">Recommended</span><small>NCR-2026-0007</small></div>
+          <div class="mc-body">
+            <div id="ring"></div>
+            <div class="mc-text"><h3>Repair</h3><p>Repair cost is low and similar past cases were repaired successfully.</p></div>
+          </div>
+          <div class="mc-bars">
+            <div><span>Repair</span><i><b style="--w:78%"></b></i></div>
+            <div><span>Rework</span><i><b style="--w:44%" class="b2"></b></i></div>
+            <div><span>Scrap</span><i><b style="--w:18%" class="b3"></b></i></div>
+          </div>
         </div>
-
-        <button class="menu-toggle" id="menuToggle"
-                aria-label="Toggle navigation">
-            ☰
-        </button>
-
-        <nav class="nav-links" id="navLinks">
-            <a href="#home">Home</a>
-            <a href="#about">About Platform</a>
-            <a href="#process">How It Works</a>
-            <a href="#stakeholders">Stakeholders</a>
-        </nav>
-
-        <div class="nav-actions">
-            <button class="btn-login" data-next="login">
-                Sign In
-            </button>
-
-            <button class="btn-primary" data-next="register">
-                Request Access ↗
-            </button>
-        </div>
-
-    </header>
-
-
-    <!-- HERO SECTION -->
-    <main>
-
-        <section class="hero" id="home">
-
-            <div class="hero-content">
-
-                <div class="eyebrow">
-                    <span class="live-dot"></span>
-                    SMARTER MANUFACTURING DECISIONS
-                </div>
-
-                <h1>
-                    Every Product<br>
-                    Deserves a <span>Second Life.</span>
-                </h1>
-
-                <p class="hero-description">
-                    An intelligent disposition platform that transforms
-                    product failures into recovery opportunities through
-                    quality intelligence, historical insights and
-                    data-driven decisions.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <button class="btn-primary large"
-                            data-scroll="stakeholders">
-                        Explore Platform →
-                    </button>
-
-                    <button class="btn-outline large"
-                            data-scroll="about">
-                        Discover IDDP
-                    </button>
-
-                </div>
-
-                <div class="hero-meta">
-                    <div>
-                        <strong>360°</strong>
-                        <span>Product Visibility</span>
-                    </div>
-
-                    <div>
-                        <strong>Smart</strong>
-                        <span>Disposition Decisions</span>
-                    </div>
-
-                    <div>
-                        <strong>Zero</strong>
-                        <span>Blind Decisions</span>
-                    </div>
-                </div>
-
-            </div>
-
-
-            <!-- HERO VISUAL -->
-            <div class="hero-visual">
-
-                <div class="visual-top">
-                    <span>DISPOSITION OVERVIEW</span>
-                    <span class="status-live">● LIVE VIEW</span>
-                </div>
-
-                <div class="product-visual">
-
-                    <div class="product-orbit orbit-one"></div>
-                    <div class="product-orbit orbit-two"></div>
-
-                    <div class="product-center">
-                        <div class="product-symbol">⚙</div>
-                        <span>PRODUCT</span>
-                        <strong>360°</strong>
-                    </div>
-
-                    <div class="orbit-label label-one">
-                        <span>01</span>
-                        QUALITY
-                    </div>
-
-                    <div class="orbit-label label-two">
-                        <span>02</span>
-                        REPAIR
-                    </div>
-
-                    <div class="orbit-label label-three">
-                        <span>03</span>
-                        RECOVERY
-                    </div>
-
-                    <div class="orbit-label label-four">
-                        <span>04</span>
-                        TRACEABILITY
-                    </div>
-
-                </div>
-
-                <div class="decision-card">
-
-                    <div>
-                        <span class="decision-label">
-                            INTELLIGENT RECOMMENDATION
-                        </span>
-
-                        <h3>Product Recovery</h3>
-
-                        <p>
-                            Historical cases and quality records
-                            support a recovery decision.
-                        </p>
-                    </div>
-
-                    <div class="decision-indicator">
-                        ↗
-                    </div>
-
-                </div>
-
-                <div class="visual-footer">
-                    <span>QUALITY INTELLIGENCE</span>
-                    <span>VALUE RECOVERY</span>
-                    <span>TRACEABILITY</span>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- INTRO STRIP -->
-        <section class="intro-strip">
-
-            <div>
-                <span class="strip-number">01 / THE CHALLENGE</span>
-                <h2>Don't just manage failures.<br>
-                    Make better decisions.</h2>
-            </div>
-
-            <p>
-                From non-conformance identification to final product
-                disposition, IDDP brings manufacturing, quality,
-                repair and recovery intelligence together in one
-                connected ecosystem.
-            </p>
-
-        </section>
-
-
-        <!-- ABOUT SECTION -->
-        <section class="section about-section" id="about">
-
-            <div class="section-heading">
-                <span class="eyebrow">ABOUT THE PLATFORM</span>
-
-                <h2>
-                    One platform.<br>
-                    <span>Multiple possibilities.</span>
-                </h2>
-
-                <p>
-                    Evaluate every failed product and identify the
-                    most suitable path for its future.
-                </p>
-            </div>
-
-            <div class="disposition-grid">
-
-                <article class="disposition-card">
-                    <div class="card-symbol">↻</div>
-                    <h3>Repair</h3>
-                    <p>Restore the product to its required operating condition.</p>
-                </article>
-
-                <article class="disposition-card">
-                    <div class="card-symbol">⚙</div>
-                    <h3>Rework</h3>
-                    <p>Correct identified defects to meet specifications.</p>
-                </article>
-
-                <article class="disposition-card">
-                    <div class="card-symbol">◇</div>
-                    <h3>Reuse</h3>
-                    <p>Recover usable products and components for another lifecycle.</p>
-                </article>
-
-                <article class="disposition-card">
-                    <div class="card-symbol">⟳</div>
-                    <h3>Remanufacture</h3>
-                    <p>Rebuild products to meet defined quality standards.</p>
-                </article>
-
-                <article class="disposition-card">
-                    <div class="card-symbol">⌁</div>
-                    <h3>Recovery</h3>
-                    <p>Maximize the value of recoverable components and materials.</p>
-                </article>
-
-                <article class="disposition-card scrap-card">
-                    <div class="card-symbol">♻</div>
-                    <h3>Scrap</h3>
-                    <p>Ensure responsible disposal when recovery is not viable.</p>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- PROCESS SECTION -->
-        <section class="section process-section" id="process">
-
-            <div class="section-heading">
-                <span class="eyebrow">THE IDDP WORKFLOW</span>
-
-                <h2>
-                    From product failure<br>
-                    to <span>intelligent action.</span>
-                </h2>
-
-                <p>
-                    A structured process that connects every stakeholder
-                    and every decision.
-                </p>
-            </div>
-
-            <div class="process-grid">
-
-                <div class="process-item">
-                    <span>01</span>
-                    <div class="process-icon">!</div>
-                    <h3>Identify</h3>
-                    <p>Record product failures and create NCRs.</p>
-                </div>
-
-                <div class="process-item">
-                    <span>02</span>
-                    <div class="process-icon">⌕</div>
-                    <h3>Investigate</h3>
-                    <p>Analyze defects, product history and root causes.</p>
-                </div>
-
-                <div class="process-item">
-                    <span>03</span>
-                    <div class="process-icon">✧</div>
-                    <h3>Recommend</h3>
-                    <p>Generate rule-based disposition recommendations.</p>
-                </div>
-
-                <div class="process-item">
-                    <span>04</span>
-                    <div class="process-icon">✓</div>
-                    <h3>Approve</h3>
-                    <p>Review and authorize the appropriate decision.</p>
-                </div>
-
-                <div class="process-item">
-                    <span>05</span>
-                    <div class="process-icon">↗</div>
-                    <h3>Execute</h3>
-                    <p>Track repair, recovery, reuse or scrap actions.</p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- STAKEHOLDER SECTION -->
-        <section class="section stakeholder-section"
-                 id="stakeholders">
-
-            <div class="stakeholder-heading">
-
-                <div>
-                    <span class="eyebrow">STAKEHOLDER ACCESS</span>
-
-                    <h2>
-                        One ecosystem.<br>
-                        <span>Every role connected.</span>
-                    </h2>
-
-                    <p>
-                        Choose your stakeholder role to access
-                        your designated workspace.
-                    </p>
-                </div>
-
-                <div class="access-note">
-                    <span>SECURE ACCESS</span>
-                    <p>Role-based permissions and controlled access.</p>
-                </div>
-
-            </div>
-
-
-            <div class="stakeholder-grid">
-
-                <article class="stakeholder-card">
-                    <div class="stakeholder-icon">▦</div>
-                    <span class="role-code">ROLE / 01</span>
-                    <h3>Admin / Plant Head</h3>
-                    <p>Manage stakeholders, approvals, policies and plant-wide insights.</p>
-                    <button data-next="login" data-role="Admin / Plant Head">
-                        Access Workspace ↗
-                    </button>
-                </article>
-
-                <article class="stakeholder-card">
-                    <div class="stakeholder-icon">⌘</div>
-                    <span class="role-code">ROLE / 02</span>
-                    <h3>Operator</h3>
-                    <p>Create NCRs, monitor assigned cases and track product status.</p>
-                    <button data-next="login" data-role="Operator">
-                        Access Workspace ↗
-                    </button>
-                </article>
-
-                <article class="stakeholder-card">
-                    <div class="stakeholder-icon">⌕</div>
-                    <span class="role-code">ROLE / 03</span>
-                    <h3>Quality Engineer</h3>
-                    <p>Investigate defects, perform RCA and evaluate recommendations.</p>
-                    <button data-next="login" data-role="Quality Engineer">
-                        Access Workspace ↗
-                    </button>
-                </article>
-
-                <article class="stakeholder-card">
-                    <div class="stakeholder-icon">⚙</div>
-                    <span class="role-code">ROLE / 04</span>
-                    <h3>Recovery Engineer</h3>
-                    <p>Evaluate recovery potential, components and dismantling plans.</p>
-                    <button data-next="login" data-role="Recovery Engineer">
-                        Access Workspace ↗
-                    </button>
-                </article>
-
-                <article class="stakeholder-card">
-                    <div class="stakeholder-icon">♻</div>
-                    <span class="role-code">ROLE / 05</span>
-                    <h3>Sustainability Engineer</h3>
-                    <p>Monitor reusable materials, recovery metrics and ESG performance.</p>
-                    <button data-next="login" data-role="Sustainability Engineer">
-                        Access Workspace ↗
-                    </button>
-                </article>
-
-                <article class="stakeholder-card">
-                    <div class="stakeholder-icon">⌁</div>
-                    <span class="role-code">ROLE / 06</span>
-                    <h3>Service Engineer</h3>
-                    <p>Manage returned products, service records and warranty information.</p>
-                    <button data-next="login" data-role="Service Engineer">
-                        Access Workspace ↗
-                    </button>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- BENEFITS SECTION -->
-        <section class="benefits-section">
-
-            <div>
-                <span class="eyebrow">WHY IDDP</span>
-                <h2>Better decisions.<br>
-                    <span>Better manufacturing.</span>
-                </h2>
-            </div>
-
-            <div class="benefits-list">
-                <p>✓ Centralized product and quality information</p>
-                <p>✓ Faster, consistent disposition decisions</p>
-                <p>✓ Improved product recovery and reuse</p>
-                <p>✓ Reduced waste and operational costs</p>
-                <p>✓ Complete traceability and audit history</p>
-            </div>
-
-        </section>
-
-
-        <!-- FINAL CTA -->
-        <section class="final-cta">
-
-            <span class="eyebrow">THE FUTURE OF SMARTER DISPOSITION</span>
-
-            <h2>
-                Turn product challenges<br>
-                into <span>recovery opportunities.</span>
-            </h2>
-
-            <button class="btn-primary large"
-                    data-next="register">
-                Join the IDDP Platform ↗
-            </button>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-    <footer class="footer">
-
-        <div class="footer-brand">
-            <h2>IDDP<span>.</span></h2>
-            <p>Intelligent Disposition Decision Platform</p>
-        </div>
-
-        <p>
-            Smarter decisions. Sustainable manufacturing.
-        </p>
-
-        <p>© <span id="currentYear"></span> IDDP. All rights reserved.</p>
-
-    </footer>
-
-    <script src="js/app.js"></script>
-
+        <div class="glass chip c1"><span class="ci" id="ci1"></span><span>Root cause found<small>5-Why documented</small></span></div>
+        <div class="glass chip c2"><span class="ci" id="ci2" style="--c:#6366f1"></span><span>Approved by Plant Head<small>Audit logged</small></span></div>
+        <div class="glass chip c3"><span class="ci" id="ci3" style="--c:#f59e0b"></span><span>Value recovered<small>Components reused</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <div class="section-title reveal"><span class="eyebrow-pill">How it works</span><h2>From defect to decision, step by step</h2><p>Every case follows the same traceable path, so decisions are faster and more consistent.</p></div>
+    <div class="flow" id="steps"></div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section why" style="padding-top:0">
+    <div class="grid g-3" id="featGrid"></div>
+  </section>
+
+  <!-- ROLES -->
+  <section class="section" id="roles" style="padding-top:0">
+    <div class="section-title reveal"><span class="eyebrow-pill">Workspaces</span><h2>A workspace for every role</h2><p id="rolesSub">Pick your role. Each workspace shows only what you need.</p></div>
+    <div class="grid" id="roleGrid"></div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-band reveal"><span class="orb o1" style="opacity:.25"></span><h2 id="ctaTitle">Ready to make better decisions?</h2><p id="ctaText">Sign in with a demo account and follow a case from report to resolution.</p><div id="ctaBtn"></div></div>
+</main>
+
+<footer class="land-foot">
+  <div class="foot-in"><a class="brand" href="index.html"><span class="brand-mark">ID</span><span class="brand-text"><strong>IDDP</strong></span></a>
+    <nav><a href="#how">How it works</a><a href="#roles">Workspaces</a><a href="pages/auth/login.html">Sign in</a><a href="pages/auth/register.html">Register</a></nav></div>
+  <div class="foot-copy">© <span id="yr"></span> IDDP · Demo environment · data stays in your browser</div>
+</footer>
+
+<script src="assets/js/core/util.js"></script>
+<script src="assets/js/core/icons.js"></script>
+<script src="assets/js/core/store.js"></script>
+<script src="assets/js/core/validators.js"></script>
+<script src="assets/js/core/auth.js"></script>
+<script src="assets/js/core/ui.js"></script>
+<script src="assets/js/core/charts.js"></script>
+<script src="assets/js/pages/landing.js"></script>
 </body>
 </html>

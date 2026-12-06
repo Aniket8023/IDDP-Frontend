@@ -1,0 +1,31 @@
+IDDP.page({ ws: "admin", nav: "reports", title: "Reports & Audit Logs" }, async ({ user, el }) => {
+  const I = IDDP, U = I.ui, { esc, icon } = I, F = U.field;
+  let tab = "summary";
+  const draw = () => {
+    el.innerHTML = `${U.pageHead({ eyebrow: "Governance", title: "Reports &amp; audit logs", subtitle: "Operational summary and the full, tamper-evident activity log.", actions: `<button class="btn btn-secondary no-print" onclick="print()">${icon("printer")} Print / Save PDF</button>` })}
+    <div class="card"><div class="tabs no-print"><button class="tab ${tab === "summary" ? "on" : ""}" data-t="summary">${icon("chart")} Summary report</button><button class="tab ${tab === "audit" ? "on" : ""}" data-t="audit">${icon("archive")} Audit log</button><button class="tab ${tab === "users" ? "on" : ""}" data-t="users">${icon("users")} User activity</button></div><div id="body"></div></div>`;
+    I.$$("[data-t]", el).forEach((b) => (b.onclick = () => { tab = b.dataset.t; draw(); }));
+    ({ summary, audit, users })[tab](I.$("#body", el));
+  };
+  const summary = (host) => {
+    const ncrs = I.store.all("ncrs"), cases = I.store.all("cases"), closed = ncrs.filter((n) => n.execution && n.execution.outcome), st = I.wf.stats(ncrs);
+    const rows = [["Total NCRs raised", st.total], ["Open NCRs", st.open], ["Closed NCRs", st.closed], ["Critical open", st.critical], ["Awaiting approval", st.pendingApproval], ["Dispositions: Rework", ncrs.filter((n) => n.status === "Rework").length], ["Dispositions: Repair", ncrs.filter((n) => n.status === "Repair").length], ["Dispositions: Scrap", ncrs.filter((n) => n.disposition && (n.disposition.finalDecision || n.disposition.decision) === "Scrap").length], ["Knowledge base cases", cases.length], ["Total disposition cost", I.money(I.sum(closed, (n) => +n.execution.outcome.actualCost))], ["Total value recovered", I.money(I.sum(closed, (n) => +n.execution.outcome.recoveryValue))], ["Plant Head overrides", ncrs.filter((n) => n.disposition && n.disposition.overridden).length]];
+    host.innerHTML = `<div class="flex between items-center wrap mb-4"><p class="muted mb-0">Generated ${I.fmtDate(I.now(), true)} by ${esc(user.fullName)}</p><button class="btn btn-secondary btn-sm no-print" id="csv">${icon("download")} Export CSV</button></div><div class="grid g-3 stagger">${rows.map(([k, v]) => `<div class="card" style="background:var(--surface-2)"><small class="muted">${esc(k)}</small><div class="kpi-value" style="font-size:1.6rem">${v}</div></div>`).join("")}</div><div class="grid g-2 mt-4"><div>${I.charts.bar(I.wf.monthly(ncrs, "createdAt", 8).map((m) => m.label), [{ name: "NCRs", data: I.wf.monthly(ncrs, "createdAt", 8).map((m) => m.n), color: "var(--accent)" }], { height: 220 })}</div><div>${I.charts.donut(Object.entries(st.byStage).map(([label, value]) => ({ label, value })), { center: st.total, sub: "by stage" })}</div></div>`;
+    I.$("#csv", host).onclick = () => { I.download("iddp-summary-report.csv", I.csv([["Metric", "Value"], ...rows]), "text/csv"); U.toast("Summary exported."); };
+  };
+  const audit = (host) => {
+    const all = I.store.all("audit"), acts = [...new Set(all.map((a) => a.action))].sort(), roles = [...new Set(all.map((a) => a.role))].sort();
+    host.innerHTML = `<div class="toolbar no-print">${F({ name: "q", label: "Search", placeholder: "user, record, detail" })}${F({ name: "action", label: "Action", type: "select", options: acts, placeholderOption: "All" })}${F({ name: "role", label: "Role", type: "select", options: roles, placeholderOption: "All" })}${F({ name: "from", label: "From", type: "date" })}${F({ name: "to", label: "To", type: "date" })}</div><div class="flex between items-center mt-4"><strong id="cnt"></strong><button class="btn btn-secondary btn-sm no-print" id="csv">${icon("download")} Export CSV</button></div><div id="tbl" class="mt-2"></div>`;
+    const g = (n) => I.$(`[name=${n}]`, host).value; let cur = all;
+    const t = U.table(I.$("#tbl", host), { rows: all, pageSize: 12, empty: { title: "No log entries", icon: "archive" }, columns: [{ key: "at", label: "Timestamp", render: (a) => I.fmtDate(a.at, true) }, { key: "actor", label: "User", render: (a) => `<strong>${esc(a.actor)}</strong><br><small class="muted">${esc(a.role)}</small>` }, { key: "action", label: "Action", render: (a) => `<span class="badge b-accent plain">${esc(a.action)}</span>` }, { key: "entityId", label: "Record", render: (a) => `<span class="mono">${esc(a.entityId)}</span>` }, { key: "detail", label: "Detail", render: (a) => `<span class="muted">${esc(a.detail)}</span>` }] });
+    const ap = () => { cur = all.filter((a) => (!g("q") || [a.actor, a.action, a.entityId, a.detail].join(" ").toLowerCase().includes(g("q").toLowerCase())) && (!g("action") || a.action === g("action")) && (!g("role") || a.role === g("role")) && (!g("from") || a.at.slice(0, 10) >= g("from")) && (!g("to") || a.at.slice(0, 10) <= g("to"))); t.set(cur); I.$("#cnt", host).textContent = `${cur.length} of ${all.length} events`; }; ap();
+    I.$$("input,select", I.$(".toolbar", host)).forEach((c) => c.addEventListener(c.tagName === "INPUT" && c.type !== "date" ? "input" : "change", I.debounce(ap, 200)));
+    I.$("#csv", host).onclick = () => { I.download("iddp-audit-log.csv", I.csv([["Timestamp", "User", "Role", "Action", "Record", "Detail"], ...cur.map((a) => [a.at, a.actor, a.role, a.action, a.entityId, a.detail])]), "text/csv"); U.toast(`${cur.length} log entries exported.`); };
+  };
+  const users = (host) => {
+    const au = I.store.all("audit"), us = I.store.all("users").filter((u) => u.status === "Approved").map((u) => ({ ...u, events: au.filter((a) => a.actorId === u.id).length, last: (au.find((a) => a.actorId === u.id) || {}).at }));
+    host.innerHTML = `<div id="tbl"></div>`;
+    U.table(I.$("#tbl", host), { rows: us, pageSize: 10, columns: [{ key: "fullName", label: "User", render: (u) => `<strong>${esc(u.fullName)}</strong><br><small class="muted">${esc(u.role)}</small>` }, { key: "plant", label: "Plant" }, { key: "events", label: "Logged events", render: (u) => `<strong>${u.events}</strong>` }, { key: "last", label: "Last activity", render: (u) => (u.last ? I.ago(u.last) : "-") }, { key: "lastLogin", label: "Last login", render: (u) => (u.lastLogin ? I.ago(u.lastLogin) : "Never") }] });
+  };
+  draw();
+});

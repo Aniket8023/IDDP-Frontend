@@ -1,0 +1,2467 @@
+[
+ {
+  "id": "PRD-001",
+  "name": "Induction Motor 5kW",
+  "model": "IM-5K",
+  "serial": "IM5K-25-0620",
+  "batch": "B26-IM-08",
+  "family": "Induction",
+  "mfgDate": "2026-03-15",
+  "plant": "Pune Plant",
+  "line": "Line A - Motors",
+  "vendor": "Bharat Electricals",
+  "unitCost": 42000,
+  "avgRepairCost": 10515,
+  "warrantyMonths": 36,
+  "warrantyEnd": "2029-03-14",
+  "warrantyStatus": "In warranty",
+  "customer": "Mahindra Agri",
+  "repairHistory": [
+   {
+    "date": "2026-10-14",
+    "description": "Firmware reflash",
+    "cost": 7757
+   },
+   {
+    "date": "2026-08-02",
+    "description": "Fan replaced",
+    "cost": 6321
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2026-03-15",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 89.1
+   },
+   {
+    "date": "2026-03-15",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 89.7
+   },
+   {
+    "date": "2026-03-15",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 95.1
+   },
+   {
+    "date": "2026-03-15",
+    "test": "Final inspection",
+    "result": "Pass with remark",
+    "value": 99.6
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-06-28",
+    "type": "Preventive maintenance",
+    "notes": "Routine service completed"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 2.7,
+  "bom": [
+   {
+    "part": "Connector",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Housing",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Heat sink",
+    "supplier": "Kaveri Castings"
+   }
+  ]
+ },
+ {
+  "id": "PRD-002",
+  "name": "Induction Motor 5kW",
+  "model": "IM-5K",
+  "serial": "IM5K-26-0187",
+  "batch": "B25-IM-01",
+  "family": "Induction",
+  "mfgDate": "2026-06-04",
+  "plant": "Gurugram Plant",
+  "line": "Line A - Motors",
+  "vendor": "Bharat Electricals",
+  "unitCost": 42000,
+  "avgRepairCost": 13394,
+  "warrantyMonths": 36,
+  "warrantyEnd": "2029-06-03",
+  "warrantyStatus": "In warranty",
+  "customer": "Reliance Industries",
+  "repairHistory": [
+   {
+    "date": "2026-09-21",
+    "description": "Seal kit replaced",
+    "cost": 9222
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2026-06-04",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 96.5
+   },
+   {
+    "date": "2026-06-04",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 97.1
+   },
+   {
+    "date": "2026-06-04",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 88.4
+   },
+   {
+    "date": "2026-06-04",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 92.8
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-08-28",
+    "type": "Preventive maintenance",
+    "notes": "Routine service completed"
+   },
+   {
+    "date": "2026-12-04",
+    "type": "Field visit",
+    "notes": "Customer reported noise"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 1.9,
+  "bom": [
+   {
+    "part": "Stator",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "PCB",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Heat sink",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Bearing",
+    "supplier": "Precision Components Ltd"
+   }
+  ]
+ },
+ {
+  "id": "PRD-003",
+  "name": "Induction Motor 5kW",
+  "model": "IM-5K",
+  "serial": "IM5K-24-0352",
+  "batch": "B25-IM-02",
+  "family": "Induction",
+  "mfgDate": "2025-06-26",
+  "plant": "Pune Plant",
+  "line": "Line A - Motors",
+  "vendor": "Bharat Electricals",
+  "unitCost": 42000,
+  "avgRepairCost": 22933,
+  "warrantyMonths": 36,
+  "warrantyEnd": "2028-06-25",
+  "warrantyStatus": "In warranty",
+  "customer": "Mahindra Agri",
+  "repairHistory": [
+   {
+    "date": "2026-10-11",
+    "description": "Bearing replaced",
+    "cost": 2132
+   },
+   {
+    "date": "2025-10-19",
+    "description": "Seal kit replaced",
+    "cost": 3023
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2025-06-26",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 93.4
+   },
+   {
+    "date": "2025-06-26",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 99.8
+   },
+   {
+    "date": "2025-06-26",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 93.0
+   },
+   {
+    "date": "2025-06-26",
+    "test": "Final inspection",
+    "result": "Pass with remark",
+    "value": 89.4
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2025-07-16",
+    "type": "Field visit",
+    "notes": "Routine service completed"
+   },
+   {
+    "date": "2026-07-19",
+    "type": "Remote diagnostics",
+    "notes": "Routine service completed"
+   },
+   {
+    "date": "2026-08-19",
+    "type": "Field visit",
+    "notes": "Replaced consumables"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 2.1,
+  "bom": [
+   {
+    "part": "Rotor",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Housing",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Heat sink",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "PCB",
+    "supplier": "Bharat Electricals"
+   }
+  ]
+ },
+ {
+  "id": "PRD-004",
+  "name": "Servo Drive SD-200",
+  "model": "SD-200",
+  "serial": "SD200-24-0715",
+  "batch": "B26-SD-04",
+  "family": "Servo",
+  "mfgDate": "2026-01-07",
+  "plant": "Pune Plant",
+  "line": "Line B - Drives",
+  "vendor": "Orion Semiconductors",
+  "unitCost": 58000,
+  "avgRepairCost": 11270,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2028-01-12",
+  "warrantyStatus": "In warranty",
+  "customer": "L&T Infra",
+  "repairHistory": [
+   {
+    "date": "2026-05-25",
+    "description": "Re-calibration",
+    "cost": 7051
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2026-01-07",
+    "test": "Dimensional check",
+    "result": "Pass with remark",
+    "value": 98.0
+   },
+   {
+    "date": "2026-01-07",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 98.4
+   },
+   {
+    "date": "2026-01-07",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 95.5
+   },
+   {
+    "date": "2026-01-07",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 98.9
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-08-29",
+    "type": "Field visit",
+    "notes": "Customer reported noise"
+   }
+  ],
+  "warrantyClaims": [
+   {
+    "id": "WC-8905",
+    "date": "2026-09-17",
+    "description": "Premature failure",
+    "amount": 18022,
+    "status": "Approved"
+   }
+  ],
+  "failureRate": 1.3,
+  "bom": [
+   {
+    "part": "Seal kit",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Heat sink",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Connector",
+    "supplier": "Orion Semiconductors"
+   }
+  ]
+ },
+ {
+  "id": "PRD-005",
+  "name": "Servo Drive SD-200",
+  "model": "SD-200",
+  "serial": "SD200-24-0333",
+  "batch": "B26-SD-02",
+  "family": "Servo",
+  "mfgDate": "2026-08-04",
+  "plant": "Hosur Plant",
+  "line": "Line B - Drives",
+  "vendor": "Orion Semiconductors",
+  "unitCost": 58000,
+  "avgRepairCost": 18354,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2028-08-08",
+  "warrantyStatus": "In warranty",
+  "customer": "Siemens Energy",
+  "repairHistory": [
+   {
+    "date": "2026-09-21",
+    "description": "Fan replaced",
+    "cost": 11219
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2026-08-04",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 91.4
+   },
+   {
+    "date": "2026-08-04",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 97.0
+   },
+   {
+    "date": "2026-08-04",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 91.2
+   },
+   {
+    "date": "2026-08-04",
+    "test": "Final inspection",
+    "result": "Pass with remark",
+    "value": 91.0
+   }
+  ],
+  "serviceHistory": [],
+  "warrantyClaims": [],
+  "failureRate": 4.1,
+  "bom": [
+   {
+    "part": "Stator",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Housing",
+    "supplier": "Kaveri Castings"
+   },
+   {
+    "part": "Bearing",
+    "supplier": "Kaveri Castings"
+   },
+   {
+    "part": "PCB",
+    "supplier": "Kaveri Castings"
+   }
+  ]
+ },
+ {
+  "id": "PRD-006",
+  "name": "Servo Drive SD-200",
+  "model": "SD-200",
+  "serial": "SD200-26-0135",
+  "batch": "B26-SD-03",
+  "family": "Servo",
+  "mfgDate": "2026-02-07",
+  "plant": "Chennai Plant",
+  "line": "Line B - Drives",
+  "vendor": "Orion Semiconductors",
+  "unitCost": 58000,
+  "avgRepairCost": 27463,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2028-02-12",
+  "warrantyStatus": "In warranty",
+  "customer": "L&T Infra",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2026-02-07",
+    "test": "Dimensional check",
+    "result": "Pass with remark",
+    "value": 98.9
+   },
+   {
+    "date": "2026-02-07",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 99.6
+   },
+   {
+    "date": "2026-02-07",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 95.2
+   },
+   {
+    "date": "2026-02-07",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 93.8
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-06-24",
+    "type": "Field visit",
+    "notes": "Routine service completed"
+   },
+   {
+    "date": "2026-10-27",
+    "type": "Spare replaced",
+    "notes": "Performance within spec"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 1.7,
+  "bom": [
+   {
+    "part": "Connector",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Stator",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "Seal kit",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Precision Components Ltd"
+   }
+  ]
+ },
+ {
+  "id": "PRD-007",
+  "name": "PLC Controller PX-9",
+  "model": "PX-9",
+  "serial": "PX9-25-0696",
+  "batch": "B26-PX-07",
+  "family": "PLC",
+  "mfgDate": "2025-12-17",
+  "plant": "Chennai Plant",
+  "line": "Line D - Electronics",
+  "vendor": "Orion Semiconductors",
+  "unitCost": 36000,
+  "avgRepairCost": 19232,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2027-12-22",
+  "warrantyStatus": "In warranty",
+  "customer": "Tata Auto Components",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2025-12-17",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 89.0
+   },
+   {
+    "date": "2025-12-17",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 99.9
+   },
+   {
+    "date": "2025-12-17",
+    "test": "Burn-in test",
+    "result": "Pass with remark",
+    "value": 96.7
+   },
+   {
+    "date": "2025-12-17",
+    "test": "Final inspection",
+    "result": "Pass with remark",
+    "value": 99.2
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-04-23",
+    "type": "Spare replaced",
+    "notes": "Routine service completed"
+   },
+   {
+    "date": "2026-03-14",
+    "type": "Preventive maintenance",
+    "notes": "Performance within spec"
+   },
+   {
+    "date": "2026-01-31",
+    "type": "Preventive maintenance",
+    "notes": "Replaced consumables"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 2.3,
+  "bom": [
+   {
+    "part": "Capacitor bank",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Connector",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Heat sink",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Rotor",
+    "supplier": "Kaveri Castings"
+   }
+  ]
+ },
+ {
+  "id": "PRD-008",
+  "name": "PLC Controller PX-9",
+  "model": "PX-9",
+  "serial": "PX9-24-0871",
+  "batch": "B24-PX-09",
+  "family": "PLC",
+  "mfgDate": "2025-12-23",
+  "plant": "Gurugram Plant",
+  "line": "Line D - Electronics",
+  "vendor": "Orion Semiconductors",
+  "unitCost": 36000,
+  "avgRepairCost": 11575,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2027-12-28",
+  "warrantyStatus": "In warranty",
+  "customer": "Siemens Energy",
+  "repairHistory": [
+   {
+    "date": "2026-04-19",
+    "description": "Seal kit replaced",
+    "cost": 7218
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2025-12-23",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 92.9
+   },
+   {
+    "date": "2025-12-23",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 90.4
+   },
+   {
+    "date": "2025-12-23",
+    "test": "Burn-in test",
+    "result": "Pass with remark",
+    "value": 97.6
+   },
+   {
+    "date": "2025-12-23",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 98.6
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-08-14",
+    "type": "Remote diagnostics",
+    "notes": "Customer reported noise"
+   },
+   {
+    "date": "2026-09-26",
+    "type": "Field visit",
+    "notes": "Replaced consumables"
+   },
+   {
+    "date": "2026-06-08",
+    "type": "Preventive maintenance",
+    "notes": "Routine service completed"
+   }
+  ],
+  "warrantyClaims": [
+   {
+    "id": "WC-3771",
+    "date": "2026-11-19",
+    "description": "Overheating under load",
+    "amount": 12084,
+    "status": "Approved"
+   }
+  ],
+  "failureRate": 2.3,
+  "bom": [
+   {
+    "part": "Housing",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Connector",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Rotor",
+    "supplier": "Precision Components Ltd"
+   }
+  ]
+ },
+ {
+  "id": "PRD-009",
+  "name": "PLC Controller PX-9",
+  "model": "PX-9",
+  "serial": "PX9-26-0462",
+  "batch": "B26-PX-05",
+  "family": "PLC",
+  "mfgDate": "2025-11-19",
+  "plant": "Chennai Plant",
+  "line": "Line D - Electronics",
+  "vendor": "Orion Semiconductors",
+  "unitCost": 36000,
+  "avgRepairCost": 9135,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2027-11-24",
+  "warrantyStatus": "In warranty",
+  "customer": "Bosch India",
+  "repairHistory": [
+   {
+    "date": "2026-01-03",
+    "description": "Re-calibration",
+    "cost": 1563
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2025-11-19",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 92.9
+   },
+   {
+    "date": "2025-11-19",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 88.3
+   },
+   {
+    "date": "2025-11-19",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 90.8
+   },
+   {
+    "date": "2025-11-19",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 97.6
+   }
+  ],
+  "serviceHistory": [],
+  "warrantyClaims": [
+   {
+    "id": "WC-2786",
+    "date": "2026-09-14",
+    "description": "Unusual vibration",
+    "amount": 20852,
+    "status": "Settled"
+   }
+  ],
+  "failureRate": 1.4,
+  "bom": [
+   {
+    "part": "Rotor",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Connector",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Stator",
+    "supplier": "Orion Semiconductors"
+   }
+  ]
+ },
+ {
+  "id": "PRD-010",
+  "name": "Hydraulic Pump HP-45",
+  "model": "HP-45",
+  "serial": "HP45-26-0874",
+  "batch": "B26-HP-09",
+  "family": "Hydraulic",
+  "mfgDate": "2025-11-09",
+  "plant": "Chennai Plant",
+  "line": "Line C - Hydraulics",
+  "vendor": "Precision Components Ltd",
+  "unitCost": 64000,
+  "avgRepairCost": 13863,
+  "warrantyMonths": 18,
+  "warrantyEnd": "2027-05-18",
+  "warrantyStatus": "In warranty",
+  "customer": "Ashok Leyland",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2025-11-09",
+    "test": "Dimensional check",
+    "result": "Pass with remark",
+    "value": 98.2
+   },
+   {
+    "date": "2025-11-09",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 89.0
+   },
+   {
+    "date": "2025-11-09",
+    "test": "Burn-in test",
+    "result": "Pass with remark",
+    "value": 89.6
+   },
+   {
+    "date": "2025-11-09",
+    "test": "Final inspection",
+    "result": "Pass with remark",
+    "value": 90.4
+   }
+  ],
+  "serviceHistory": [],
+  "warrantyClaims": [
+   {
+    "id": "WC-9235",
+    "date": "2026-08-24",
+    "description": "Unusual vibration",
+    "amount": 21238,
+    "status": "Settled"
+   }
+  ],
+  "failureRate": 3.5,
+  "bom": [
+   {
+    "part": "Stator",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "PCB",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Fan",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Connector",
+    "supplier": "Sunrise Alloys"
+   }
+  ]
+ },
+ {
+  "id": "PRD-011",
+  "name": "Hydraulic Pump HP-45",
+  "model": "HP-45",
+  "serial": "HP45-25-0616",
+  "batch": "B26-HP-01",
+  "family": "Hydraulic",
+  "mfgDate": "2026-06-20",
+  "plant": "Gurugram Plant",
+  "line": "Line C - Hydraulics",
+  "vendor": "Precision Components Ltd",
+  "unitCost": 64000,
+  "avgRepairCost": 15040,
+  "warrantyMonths": 18,
+  "warrantyEnd": "2027-12-27",
+  "warrantyStatus": "In warranty",
+  "customer": "Siemens Energy",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2026-06-20",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 93.3
+   },
+   {
+    "date": "2026-06-20",
+    "test": "Electrical test",
+    "result": "Pass with remark",
+    "value": 97.2
+   },
+   {
+    "date": "2026-06-20",
+    "test": "Burn-in test",
+    "result": "Pass with remark",
+    "value": 99.0
+   },
+   {
+    "date": "2026-06-20",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 97.7
+   }
+  ],
+  "serviceHistory": [],
+  "warrantyClaims": [
+   {
+    "id": "WC-1575",
+    "date": "2026-11-11",
+    "description": "Unusual vibration",
+    "amount": 28370,
+    "status": "Approved"
+   }
+  ],
+  "failureRate": 3.8,
+  "bom": [
+   {
+    "part": "Fan",
+    "supplier": "Kaveri Castings"
+   },
+   {
+    "part": "Connector",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Heat sink",
+    "supplier": "TechnoSeal Pvt Ltd"
+   }
+  ]
+ },
+ {
+  "id": "PRD-012",
+  "name": "Hydraulic Pump HP-45",
+  "model": "HP-45",
+  "serial": "HP45-26-0675",
+  "batch": "B26-HP-05",
+  "family": "Hydraulic",
+  "mfgDate": "2026-02-05",
+  "plant": "Gurugram Plant",
+  "line": "Line C - Hydraulics",
+  "vendor": "Precision Components Ltd",
+  "unitCost": 64000,
+  "avgRepairCost": 12177,
+  "warrantyMonths": 18,
+  "warrantyEnd": "2027-08-14",
+  "warrantyStatus": "In warranty",
+  "customer": "Tata Auto Components",
+  "repairHistory": [
+   {
+    "date": "2026-09-08",
+    "description": "Re-calibration",
+    "cost": 8483
+   },
+   {
+    "date": "2026-07-23",
+    "description": "Connector re-seated",
+    "cost": 10293
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2026-02-05",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 91.7
+   },
+   {
+    "date": "2026-02-05",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 99.6
+   },
+   {
+    "date": "2026-02-05",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 94.9
+   },
+   {
+    "date": "2026-02-05",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 92.9
+   }
+  ],
+  "serviceHistory": [],
+  "warrantyClaims": [],
+  "failureRate": 2.4,
+  "bom": [
+   {
+    "part": "Seal kit",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Fan",
+    "supplier": "Kaveri Castings"
+   },
+   {
+    "part": "Stator",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "PCB",
+    "supplier": "Precision Components Ltd"
+   }
+  ]
+ },
+ {
+  "id": "PRD-013",
+  "name": "Planetary Gearbox GB-12",
+  "model": "GB-12",
+  "serial": "GB12-25-0919",
+  "batch": "B26-GB-08",
+  "family": "Planetary",
+  "mfgDate": "2025-07-13",
+  "plant": "Chennai Plant",
+  "line": "Line E - Assembly",
+  "vendor": "Sunrise Alloys",
+  "unitCost": 47000,
+  "avgRepairCost": 12412,
+  "warrantyMonths": 36,
+  "warrantyEnd": "2028-07-12",
+  "warrantyStatus": "In warranty",
+  "customer": "Reliance Industries",
+  "repairHistory": [
+   {
+    "date": "2026-07-17",
+    "description": "Firmware reflash",
+    "cost": 5882
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2025-07-13",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 92.1
+   },
+   {
+    "date": "2025-07-13",
+    "test": "Electrical test",
+    "result": "Pass with remark",
+    "value": 94.3
+   },
+   {
+    "date": "2025-07-13",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 90.3
+   },
+   {
+    "date": "2025-07-13",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 99.1
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2025-12-10",
+    "type": "Preventive maintenance",
+    "notes": "Routine service completed"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 1.5,
+  "bom": [
+   {
+    "part": "Housing",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "PCB",
+    "supplier": "Kaveri Castings"
+   },
+   {
+    "part": "Connector",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Rotor",
+    "supplier": "Precision Components Ltd"
+   }
+  ]
+ },
+ {
+  "id": "PRD-014",
+  "name": "Planetary Gearbox GB-12",
+  "model": "GB-12",
+  "serial": "GB12-25-0834",
+  "batch": "B26-GB-10",
+  "family": "Planetary",
+  "mfgDate": "2025-08-22",
+  "plant": "Pune Plant",
+  "line": "Line E - Assembly",
+  "vendor": "Sunrise Alloys",
+  "unitCost": 47000,
+  "avgRepairCost": 10789,
+  "warrantyMonths": 36,
+  "warrantyEnd": "2028-08-21",
+  "warrantyStatus": "In warranty",
+  "customer": "Mahindra Agri",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2025-08-22",
+    "test": "Dimensional check",
+    "result": "Pass with remark",
+    "value": 88.3
+   },
+   {
+    "date": "2025-08-22",
+    "test": "Electrical test",
+    "result": "Pass with remark",
+    "value": 97.9
+   },
+   {
+    "date": "2025-08-22",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 94.5
+   },
+   {
+    "date": "2025-08-22",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 94.4
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-08-07",
+    "type": "Remote diagnostics",
+    "notes": "Customer reported noise"
+   }
+  ],
+  "warrantyClaims": [
+   {
+    "id": "WC-6160",
+    "date": "2026-08-11",
+    "description": "Intermittent fault",
+    "amount": 9826,
+    "status": "Approved"
+   }
+  ],
+  "failureRate": 0.9,
+  "bom": [
+   {
+    "part": "Stator",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "Heat sink",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "Seal kit",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Rotor",
+    "supplier": "Kaveri Castings"
+   }
+  ]
+ },
+ {
+  "id": "PRD-015",
+  "name": "Planetary Gearbox GB-12",
+  "model": "GB-12",
+  "serial": "GB12-26-0801",
+  "batch": "B24-GB-07",
+  "family": "Planetary",
+  "mfgDate": "2026-08-29",
+  "plant": "Pune Plant",
+  "line": "Line E - Assembly",
+  "vendor": "Sunrise Alloys",
+  "unitCost": 47000,
+  "avgRepairCost": 21711,
+  "warrantyMonths": 36,
+  "warrantyEnd": "2029-08-28",
+  "warrantyStatus": "In warranty",
+  "customer": "Siemens Energy",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2026-08-29",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 90.4
+   },
+   {
+    "date": "2026-08-29",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 98.9
+   },
+   {
+    "date": "2026-08-29",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 89.4
+   },
+   {
+    "date": "2026-08-29",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 94.0
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-11-25",
+    "type": "Spare replaced",
+    "notes": "Routine service completed"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 2.4,
+  "bom": [
+   {
+    "part": "Capacitor bank",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Connector",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Bearing",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Stator",
+    "supplier": "Bharat Electricals"
+   }
+  ]
+ },
+ {
+  "id": "PRD-016",
+  "name": "Power Supply PSU-48",
+  "model": "PSU-48",
+  "serial": "PSU48-26-0197",
+  "batch": "B24-PS-05",
+  "family": "Power",
+  "mfgDate": "2025-08-28",
+  "plant": "Chennai Plant",
+  "line": "Line D - Electronics",
+  "vendor": "Bharat Electricals",
+  "unitCost": 12500,
+  "avgRepairCost": 4136,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2027-09-02",
+  "warrantyStatus": "In warranty",
+  "customer": "L&T Infra",
+  "repairHistory": [
+   {
+    "date": "2026-10-31",
+    "description": "Firmware reflash",
+    "cost": 2640
+   },
+   {
+    "date": "2026-04-09",
+    "description": "Bearing replaced",
+    "cost": 2220
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2025-08-28",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 92.7
+   },
+   {
+    "date": "2025-08-28",
+    "test": "Electrical test",
+    "result": "Pass with remark",
+    "value": 94.2
+   },
+   {
+    "date": "2025-08-28",
+    "test": "Burn-in test",
+    "result": "Pass with remark",
+    "value": 90.5
+   },
+   {
+    "date": "2025-08-28",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 88.2
+   }
+  ],
+  "serviceHistory": [],
+  "warrantyClaims": [],
+  "failureRate": 3.2,
+  "bom": [
+   {
+    "part": "Seal kit",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "PCB",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Bearing",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Rotor",
+    "supplier": "Precision Components Ltd"
+   }
+  ]
+ },
+ {
+  "id": "PRD-017",
+  "name": "Power Supply PSU-48",
+  "model": "PSU-48",
+  "serial": "PSU48-25-0683",
+  "batch": "B26-PS-11",
+  "family": "Power",
+  "mfgDate": "2025-09-17",
+  "plant": "Hosur Plant",
+  "line": "Line D - Electronics",
+  "vendor": "Bharat Electricals",
+  "unitCost": 12500,
+  "avgRepairCost": 3645,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2027-09-22",
+  "warrantyStatus": "In warranty",
+  "customer": "Tata Auto Components",
+  "repairHistory": [
+   {
+    "date": "2026-08-26",
+    "description": "Re-calibration",
+    "cost": 1815
+   },
+   {
+    "date": "2026-06-10",
+    "description": "Connector re-seated",
+    "cost": 1128
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2025-09-17",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 96.9
+   },
+   {
+    "date": "2025-09-17",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 97.8
+   },
+   {
+    "date": "2025-09-17",
+    "test": "Burn-in test",
+    "result": "Pass with remark",
+    "value": 89.6
+   },
+   {
+    "date": "2025-09-17",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 98.6
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2025-11-07",
+    "type": "Spare replaced",
+    "notes": "Customer reported noise"
+   },
+   {
+    "date": "2026-05-11",
+    "type": "Field visit",
+    "notes": "Customer reported noise"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 0.4,
+  "bom": [
+   {
+    "part": "Housing",
+    "supplier": "Kaveri Castings"
+   },
+   {
+    "part": "Rotor",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "PCB",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Bearing",
+    "supplier": "Bharat Electricals"
+   }
+  ]
+ },
+ {
+  "id": "PRD-018",
+  "name": "Power Supply PSU-48",
+  "model": "PSU-48",
+  "serial": "PSU48-24-0645",
+  "batch": "B25-PS-10",
+  "family": "Power",
+  "mfgDate": "2025-11-29",
+  "plant": "Hosur Plant",
+  "line": "Line D - Electronics",
+  "vendor": "Bharat Electricals",
+  "unitCost": 12500,
+  "avgRepairCost": 4301,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2027-12-04",
+  "warrantyStatus": "In warranty",
+  "customer": "Siemens Energy",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2025-11-29",
+    "test": "Dimensional check",
+    "result": "Pass with remark",
+    "value": 94.2
+   },
+   {
+    "date": "2025-11-29",
+    "test": "Electrical test",
+    "result": "Pass with remark",
+    "value": 95.7
+   },
+   {
+    "date": "2025-11-29",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 97.1
+   },
+   {
+    "date": "2025-11-29",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 89.4
+   }
+  ],
+  "serviceHistory": [],
+  "warrantyClaims": [],
+  "failureRate": 0.6,
+  "bom": [
+   {
+    "part": "PCB",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Seal kit",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Rotor",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Connector",
+    "supplier": "Sunrise Alloys"
+   }
+  ]
+ },
+ {
+  "id": "PRD-019",
+  "name": "Proximity Sensor PS-18",
+  "model": "PS-18",
+  "serial": "PS18-25-0633",
+  "batch": "B26-PS-09",
+  "family": "Proximity",
+  "mfgDate": "2026-01-24",
+  "plant": "Chennai Plant",
+  "line": "Line D - Electronics",
+  "vendor": "TechnoSeal Pvt Ltd",
+  "unitCost": 3200,
+  "avgRepairCost": 1060,
+  "warrantyMonths": 12,
+  "warrantyEnd": "2027-02-03",
+  "warrantyStatus": "In warranty",
+  "customer": "Reliance Industries",
+  "repairHistory": [
+   {
+    "date": "2026-10-11",
+    "description": "Fan replaced",
+    "cost": 383
+   },
+   {
+    "date": "2026-10-23",
+    "description": "Re-calibration",
+    "cost": 472
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2026-01-24",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 92.6
+   },
+   {
+    "date": "2026-01-24",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 92.6
+   },
+   {
+    "date": "2026-01-24",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 98.3
+   },
+   {
+    "date": "2026-01-24",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 93.2
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-05-03",
+    "type": "Remote diagnostics",
+    "notes": "Replaced consumables"
+   },
+   {
+    "date": "2026-06-28",
+    "type": "Remote diagnostics",
+    "notes": "Performance within spec"
+   },
+   {
+    "date": "2026-04-01",
+    "type": "Remote diagnostics",
+    "notes": "Performance within spec"
+   }
+  ],
+  "warrantyClaims": [
+   {
+    "id": "WC-1440",
+    "date": "2026-12-02",
+    "description": "Intermittent fault",
+    "amount": 1257,
+    "status": "Settled"
+   }
+  ],
+  "failureRate": 1.9,
+  "bom": [
+   {
+    "part": "Housing",
+    "supplier": "Kaveri Castings"
+   },
+   {
+    "part": "Seal kit",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Rotor",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Heat sink",
+    "supplier": "Bharat Electricals"
+   }
+  ]
+ },
+ {
+  "id": "PRD-020",
+  "name": "Proximity Sensor PS-18",
+  "model": "PS-18",
+  "serial": "PS18-25-0873",
+  "batch": "B26-PS-08",
+  "family": "Proximity",
+  "mfgDate": "2026-03-27",
+  "plant": "Gurugram Plant",
+  "line": "Line D - Electronics",
+  "vendor": "TechnoSeal Pvt Ltd",
+  "unitCost": 3200,
+  "avgRepairCost": 1006,
+  "warrantyMonths": 12,
+  "warrantyEnd": "2027-04-06",
+  "warrantyStatus": "In warranty",
+  "customer": "Reliance Industries",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2026-03-27",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 94.3
+   },
+   {
+    "date": "2026-03-27",
+    "test": "Electrical test",
+    "result": "Pass with remark",
+    "value": 89.7
+   },
+   {
+    "date": "2026-03-27",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 95.2
+   },
+   {
+    "date": "2026-03-27",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 88.6
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-08-10",
+    "type": "Preventive maintenance",
+    "notes": "Customer reported noise"
+   },
+   {
+    "date": "2026-04-28",
+    "type": "Preventive maintenance",
+    "notes": "Performance within spec"
+   },
+   {
+    "date": "2026-07-22",
+    "type": "Field visit",
+    "notes": "Routine service completed"
+   }
+  ],
+  "warrantyClaims": [
+   {
+    "id": "WC-8255",
+    "date": "2026-11-16",
+    "description": "Overheating under load",
+    "amount": 1048,
+    "status": "In review"
+   }
+  ],
+  "failureRate": 2.4,
+  "bom": [
+   {
+    "part": "Bearing",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "Heat sink",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Stator",
+    "supplier": "Sunrise Alloys"
+   }
+  ]
+ },
+ {
+  "id": "PRD-021",
+  "name": "Proximity Sensor PS-18",
+  "model": "PS-18",
+  "serial": "PS18-25-0381",
+  "batch": "B26-PS-10",
+  "family": "Proximity",
+  "mfgDate": "2025-09-26",
+  "plant": "Pune Plant",
+  "line": "Line D - Electronics",
+  "vendor": "TechnoSeal Pvt Ltd",
+  "unitCost": 3200,
+  "avgRepairCost": 587,
+  "warrantyMonths": 12,
+  "warrantyEnd": "2026-10-06",
+  "warrantyStatus": "Expired",
+  "customer": "L&T Infra",
+  "repairHistory": [
+   {
+    "date": "2026-01-23",
+    "description": "Fan replaced",
+    "cost": 545
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2025-09-26",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 95.6
+   },
+   {
+    "date": "2025-09-26",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 90.3
+   },
+   {
+    "date": "2025-09-26",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 94.0
+   },
+   {
+    "date": "2025-09-26",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 98.5
+   }
+  ],
+  "serviceHistory": [],
+  "warrantyClaims": [],
+  "failureRate": 2.0,
+  "bom": [
+   {
+    "part": "Capacitor bank",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Rotor",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Stator",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Connector",
+    "supplier": "Precision Components Ltd"
+   }
+  ]
+ },
+ {
+  "id": "PRD-022",
+  "name": "Solar Inverter SI-10K",
+  "model": "SI-10K",
+  "serial": "SI10K-26-0340",
+  "batch": "B26-SI-03",
+  "family": "Solar",
+  "mfgDate": "2025-07-22",
+  "plant": "Gurugram Plant",
+  "line": "Line B - Drives",
+  "vendor": "Orion Semiconductors",
+  "unitCost": 88000,
+  "avgRepairCost": 37127,
+  "warrantyMonths": 60,
+  "warrantyEnd": "2030-07-11",
+  "warrantyStatus": "In warranty",
+  "customer": "Siemens Energy",
+  "repairHistory": [
+   {
+    "date": "2026-05-24",
+    "description": "Seal kit replaced",
+    "cost": 11100
+   },
+   {
+    "date": "2026-08-16",
+    "description": "Connector re-seated",
+    "cost": 8964
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2025-07-22",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 98.1
+   },
+   {
+    "date": "2025-07-22",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 97.6
+   },
+   {
+    "date": "2025-07-22",
+    "test": "Burn-in test",
+    "result": "Pass with remark",
+    "value": 97.7
+   },
+   {
+    "date": "2025-07-22",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 93.3
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-05-19",
+    "type": "Field visit",
+    "notes": "Performance within spec"
+   },
+   {
+    "date": "2026-09-17",
+    "type": "Remote diagnostics",
+    "notes": "Performance within spec"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 0.8,
+  "bom": [
+   {
+    "part": "Housing",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Stator",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Fan",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "PCB",
+    "supplier": "Kaveri Castings"
+   }
+  ]
+ },
+ {
+  "id": "PRD-023",
+  "name": "Solar Inverter SI-10K",
+  "model": "SI-10K",
+  "serial": "SI10K-24-0417",
+  "batch": "B25-SI-01",
+  "family": "Solar",
+  "mfgDate": "2026-03-09",
+  "plant": "Gurugram Plant",
+  "line": "Line B - Drives",
+  "vendor": "Orion Semiconductors",
+  "unitCost": 88000,
+  "avgRepairCost": 47350,
+  "warrantyMonths": 60,
+  "warrantyEnd": "2031-02-26",
+  "warrantyStatus": "In warranty",
+  "customer": "Reliance Industries",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2026-03-09",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 96.3
+   },
+   {
+    "date": "2026-03-09",
+    "test": "Electrical test",
+    "result": "Pass with remark",
+    "value": 96.7
+   },
+   {
+    "date": "2026-03-09",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 91.4
+   },
+   {
+    "date": "2026-03-09",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 90.6
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-09-02",
+    "type": "Preventive maintenance",
+    "notes": "Performance within spec"
+   },
+   {
+    "date": "2026-06-06",
+    "type": "Spare replaced",
+    "notes": "Performance within spec"
+   }
+  ],
+  "warrantyClaims": [
+   {
+    "id": "WC-9686",
+    "date": "2026-08-23",
+    "description": "Unusual vibration",
+    "amount": 28964,
+    "status": "Approved"
+   }
+  ],
+  "failureRate": 3.8,
+  "bom": [
+   {
+    "part": "PCB",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Stator",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Housing",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Seal kit",
+    "supplier": "Kaveri Castings"
+   }
+  ]
+ },
+ {
+  "id": "PRD-024",
+  "name": "Solar Inverter SI-10K",
+  "model": "SI-10K",
+  "serial": "SI10K-24-0856",
+  "batch": "B26-SI-07",
+  "family": "Solar",
+  "mfgDate": "2026-04-13",
+  "plant": "Hosur Plant",
+  "line": "Line B - Drives",
+  "vendor": "Orion Semiconductors",
+  "unitCost": 88000,
+  "avgRepairCost": 18499,
+  "warrantyMonths": 60,
+  "warrantyEnd": "2031-04-02",
+  "warrantyStatus": "In warranty",
+  "customer": "Reliance Industries",
+  "repairHistory": [
+   {
+    "date": "2026-08-29",
+    "description": "Seal kit replaced",
+    "cost": 12082
+   },
+   {
+    "date": "2026-05-01",
+    "description": "Re-calibration",
+    "cost": 12434
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2026-04-13",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 89.1
+   },
+   {
+    "date": "2026-04-13",
+    "test": "Electrical test",
+    "result": "Pass with remark",
+    "value": 98.6
+   },
+   {
+    "date": "2026-04-13",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 97.7
+   },
+   {
+    "date": "2026-04-13",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 94.2
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-07-12",
+    "type": "Remote diagnostics",
+    "notes": "Routine service completed"
+   }
+  ],
+  "warrantyClaims": [
+   {
+    "id": "WC-2049",
+    "date": "2026-09-20",
+    "description": "Unusual vibration",
+    "amount": 43474,
+    "status": "Approved"
+   }
+  ],
+  "failureRate": 0.8,
+  "bom": [
+   {
+    "part": "Housing",
+    "supplier": "Kaveri Castings"
+   },
+   {
+    "part": "Stator",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Rotor",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Kaveri Castings"
+   }
+  ]
+ },
+ {
+  "id": "PRD-025",
+  "name": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-24-0829",
+  "batch": "B26-BA-07",
+  "family": "Bearing",
+  "mfgDate": "2025-09-10",
+  "plant": "Pune Plant",
+  "line": "Line E - Assembly",
+  "vendor": "Kaveri Castings",
+  "unitCost": 9800,
+  "avgRepairCost": 4672,
+  "warrantyMonths": 18,
+  "warrantyEnd": "2027-03-19",
+  "warrantyStatus": "In warranty",
+  "customer": "Bosch India",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2025-09-10",
+    "test": "Dimensional check",
+    "result": "Pass with remark",
+    "value": 97.2
+   },
+   {
+    "date": "2025-09-10",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 97.2
+   },
+   {
+    "date": "2025-09-10",
+    "test": "Burn-in test",
+    "result": "Pass with remark",
+    "value": 92.2
+   },
+   {
+    "date": "2025-09-10",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 96.1
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-03-30",
+    "type": "Preventive maintenance",
+    "notes": "Routine service completed"
+   },
+   {
+    "date": "2026-05-08",
+    "type": "Remote diagnostics",
+    "notes": "Routine service completed"
+   },
+   {
+    "date": "2025-10-18",
+    "type": "Spare replaced",
+    "notes": "Routine service completed"
+   }
+  ],
+  "warrantyClaims": [
+   {
+    "id": "WC-9869",
+    "date": "2026-09-13",
+    "description": "Premature failure",
+    "amount": 3546,
+    "status": "Settled"
+   }
+  ],
+  "failureRate": 3.9,
+  "bom": [
+   {
+    "part": "Bearing",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "PCB",
+    "supplier": "Kaveri Castings"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Housing",
+    "supplier": "Sunrise Alloys"
+   }
+  ]
+ },
+ {
+  "id": "PRD-026",
+  "name": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-26-0399",
+  "batch": "B25-BA-07",
+  "family": "Bearing",
+  "mfgDate": "2026-07-20",
+  "plant": "Gurugram Plant",
+  "line": "Line E - Assembly",
+  "vendor": "Kaveri Castings",
+  "unitCost": 9800,
+  "avgRepairCost": 2389,
+  "warrantyMonths": 18,
+  "warrantyEnd": "2028-01-26",
+  "warrantyStatus": "In warranty",
+  "customer": "Ashok Leyland",
+  "repairHistory": [
+   {
+    "date": "2026-08-10",
+    "description": "Bearing replaced",
+    "cost": 1223
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2026-07-20",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 91.6
+   },
+   {
+    "date": "2026-07-20",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 97.3
+   },
+   {
+    "date": "2026-07-20",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 98.9
+   },
+   {
+    "date": "2026-07-20",
+    "test": "Final inspection",
+    "result": "Pass with remark",
+    "value": 88.2
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-08-10",
+    "type": "Preventive maintenance",
+    "notes": "Performance within spec"
+   },
+   {
+    "date": "2026-11-21",
+    "type": "Field visit",
+    "notes": "Customer reported noise"
+   },
+   {
+    "date": "2026-10-20",
+    "type": "Field visit",
+    "notes": "Customer reported noise"
+   }
+  ],
+  "warrantyClaims": [
+   {
+    "id": "WC-9333",
+    "date": "2026-11-05",
+    "description": "Overheating under load",
+    "amount": 1886,
+    "status": "In review"
+   }
+  ],
+  "failureRate": 4.0,
+  "bom": [
+   {
+    "part": "Fan",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "Connector",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "Seal kit",
+    "supplier": "Sunrise Alloys"
+   }
+  ]
+ },
+ {
+  "id": "PRD-027",
+  "name": "Bearing Assembly BA-620",
+  "model": "BA-620",
+  "serial": "BA620-25-0983",
+  "batch": "B26-BA-02",
+  "family": "Bearing",
+  "mfgDate": "2025-11-28",
+  "plant": "Pune Plant",
+  "line": "Line E - Assembly",
+  "vendor": "Kaveri Castings",
+  "unitCost": 9800,
+  "avgRepairCost": 4933,
+  "warrantyMonths": 18,
+  "warrantyEnd": "2027-06-06",
+  "warrantyStatus": "In warranty",
+  "customer": "L&T Infra",
+  "repairHistory": [],
+  "qualityRecords": [
+   {
+    "date": "2025-11-28",
+    "test": "Dimensional check",
+    "result": "Pass with remark",
+    "value": 88.6
+   },
+   {
+    "date": "2025-11-28",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 97.6
+   },
+   {
+    "date": "2025-11-28",
+    "test": "Burn-in test",
+    "result": "Pass with remark",
+    "value": 99.7
+   },
+   {
+    "date": "2025-11-28",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 97.5
+   }
+  ],
+  "serviceHistory": [],
+  "warrantyClaims": [],
+  "failureRate": 2.1,
+  "bom": [
+   {
+    "part": "PCB",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Seal kit",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Bearing",
+    "supplier": "Bharat Electricals"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Sunrise Alloys"
+   }
+  ]
+ },
+ {
+  "id": "PRD-028",
+  "name": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-26-0859",
+  "batch": "B26-CP-03",
+  "family": "Control",
+  "mfgDate": "2025-07-25",
+  "plant": "Pune Plant",
+  "line": "Line E - Assembly",
+  "vendor": "Bharat Electricals",
+  "unitCost": 72000,
+  "avgRepairCost": 27435,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2027-07-30",
+  "warrantyStatus": "In warranty",
+  "customer": "Siemens Energy",
+  "repairHistory": [
+   {
+    "date": "2026-07-18",
+    "description": "Re-calibration",
+    "cost": 9808
+   },
+   {
+    "date": "2026-09-15",
+    "description": "Re-calibration",
+    "cost": 12864
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2025-07-25",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 90.5
+   },
+   {
+    "date": "2025-07-25",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 97.9
+   },
+   {
+    "date": "2025-07-25",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 92.2
+   },
+   {
+    "date": "2025-07-25",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 98.7
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-10-23",
+    "type": "Remote diagnostics",
+    "notes": "Routine service completed"
+   },
+   {
+    "date": "2025-10-26",
+    "type": "Field visit",
+    "notes": "Replaced consumables"
+   },
+   {
+    "date": "2026-08-28",
+    "type": "Preventive maintenance",
+    "notes": "Replaced consumables"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 2.3,
+  "bom": [
+   {
+    "part": "Heat sink",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Housing",
+    "supplier": "Orion Semiconductors"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "PCB",
+    "supplier": "TechnoSeal Pvt Ltd"
+   }
+  ]
+ },
+ {
+  "id": "PRD-029",
+  "name": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-25-0176",
+  "batch": "B26-CP-02",
+  "family": "Control",
+  "mfgDate": "2025-11-25",
+  "plant": "Chennai Plant",
+  "line": "Line E - Assembly",
+  "vendor": "Bharat Electricals",
+  "unitCost": 72000,
+  "avgRepairCost": 20696,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2027-11-30",
+  "warrantyStatus": "In warranty",
+  "customer": "Bosch India",
+  "repairHistory": [
+   {
+    "date": "2026-09-21",
+    "description": "Bearing replaced",
+    "cost": 11532
+   },
+   {
+    "date": "2025-12-20",
+    "description": "Seal kit replaced",
+    "cost": 12556
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2025-11-25",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 95.8
+   },
+   {
+    "date": "2025-11-25",
+    "test": "Electrical test",
+    "result": "Pass",
+    "value": 98.4
+   },
+   {
+    "date": "2025-11-25",
+    "test": "Burn-in test",
+    "result": "Pass with remark",
+    "value": 90.8
+   },
+   {
+    "date": "2025-11-25",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 93.5
+   }
+  ],
+  "serviceHistory": [],
+  "warrantyClaims": [],
+  "failureRate": 4.0,
+  "bom": [
+   {
+    "part": "Heat sink",
+    "supplier": "Kaveri Castings"
+   },
+   {
+    "part": "Housing",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Seal kit",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "Capacitor bank",
+    "supplier": "Bharat Electricals"
+   }
+  ]
+ },
+ {
+  "id": "PRD-030",
+  "name": "Control Panel CP-300",
+  "model": "CP-300",
+  "serial": "CP300-24-0437",
+  "batch": "B25-CP-12",
+  "family": "Control",
+  "mfgDate": "2026-07-22",
+  "plant": "Gurugram Plant",
+  "line": "Line E - Assembly",
+  "vendor": "Bharat Electricals",
+  "unitCost": 72000,
+  "avgRepairCost": 28750,
+  "warrantyMonths": 24,
+  "warrantyEnd": "2028-07-26",
+  "warrantyStatus": "In warranty",
+  "customer": "Tata Auto Components",
+  "repairHistory": [
+   {
+    "date": "2026-10-27",
+    "description": "Re-calibration",
+    "cost": 8968
+   }
+  ],
+  "qualityRecords": [
+   {
+    "date": "2026-07-22",
+    "test": "Dimensional check",
+    "result": "Pass",
+    "value": 93.4
+   },
+   {
+    "date": "2026-07-22",
+    "test": "Electrical test",
+    "result": "Pass with remark",
+    "value": 89.1
+   },
+   {
+    "date": "2026-07-22",
+    "test": "Burn-in test",
+    "result": "Pass",
+    "value": 95.5
+   },
+   {
+    "date": "2026-07-22",
+    "test": "Final inspection",
+    "result": "Pass",
+    "value": 96.1
+   }
+  ],
+  "serviceHistory": [
+   {
+    "date": "2026-11-11",
+    "type": "Field visit",
+    "notes": "Replaced consumables"
+   }
+  ],
+  "warrantyClaims": [],
+  "failureRate": 0.8,
+  "bom": [
+   {
+    "part": "Rotor",
+    "supplier": "TechnoSeal Pvt Ltd"
+   },
+   {
+    "part": "Bearing",
+    "supplier": "Precision Components Ltd"
+   },
+   {
+    "part": "Stator",
+    "supplier": "Sunrise Alloys"
+   },
+   {
+    "part": "PCB",
+    "supplier": "TechnoSeal Pvt Ltd"
+   }
+  ]
+ }
+]

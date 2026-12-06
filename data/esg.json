@@ -1,0 +1,173 @@
+{
+ "months": [
+  {
+   "month": "Jan 26",
+   "recoveredKg": 537,
+   "reusedKg": 324,
+   "scrapKg": 182,
+   "co2SavedKg": 777,
+   "energySavedKwh": 1976,
+   "componentsReused": 77,
+   "landfillDivertedKg": 440
+  },
+  {
+   "month": "Feb 26",
+   "recoveredKg": 731,
+   "reusedKg": 398,
+   "scrapKg": 289,
+   "co2SavedKg": 955,
+   "energySavedKwh": 2427,
+   "componentsReused": 46,
+   "landfillDivertedKg": 599
+  },
+  {
+   "month": "Mar 26",
+   "recoveredKg": 609,
+   "reusedKg": 337,
+   "scrapKg": 178,
+   "co2SavedKg": 808,
+   "energySavedKwh": 2055,
+   "componentsReused": 37,
+   "landfillDivertedKg": 499
+  },
+  {
+   "month": "Apr 26",
+   "recoveredKg": 705,
+   "reusedKg": 364,
+   "scrapKg": 262,
+   "co2SavedKg": 873,
+   "energySavedKwh": 2220,
+   "componentsReused": 65,
+   "landfillDivertedKg": 578
+  },
+  {
+   "month": "May 26",
+   "recoveredKg": 504,
+   "reusedKg": 235,
+   "scrapKg": 255,
+   "co2SavedKg": 564,
+   "energySavedKwh": 1433,
+   "componentsReused": 66,
+   "landfillDivertedKg": 413
+  },
+  {
+   "month": "Jun 26",
+   "recoveredKg": 662,
+   "reusedKg": 360,
+   "scrapKg": 221,
+   "co2SavedKg": 864,
+   "energySavedKwh": 2196,
+   "componentsReused": 62,
+   "landfillDivertedKg": 542
+  },
+  {
+   "month": "Jul 26",
+   "recoveredKg": 812,
+   "reusedKg": 555,
+   "scrapKg": 323,
+   "co2SavedKg": 1332,
+   "energySavedKwh": 3385,
+   "componentsReused": 53,
+   "landfillDivertedKg": 665
+  },
+  {
+   "month": "Aug 26",
+   "recoveredKg": 427,
+   "reusedKg": 198,
+   "scrapKg": 411,
+   "co2SavedKg": 475,
+   "energySavedKwh": 1207,
+   "componentsReused": 59,
+   "landfillDivertedKg": 350
+  },
+  {
+   "month": "Sep 26",
+   "recoveredKg": 813,
+   "reusedKg": 390,
+   "scrapKg": 289,
+   "co2SavedKg": 936,
+   "energySavedKwh": 2379,
+   "componentsReused": 25,
+   "landfillDivertedKg": 666
+  },
+  {
+   "month": "Oct 26",
+   "recoveredKg": 539,
+   "reusedKg": 246,
+   "scrapKg": 350,
+   "co2SavedKg": 590,
+   "energySavedKwh": 1500,
+   "componentsReused": 57,
+   "landfillDivertedKg": 441
+  },
+  {
+   "month": "Nov 26",
+   "recoveredKg": 757,
+   "reusedKg": 414,
+   "scrapKg": 252,
+   "co2SavedKg": 993,
+   "energySavedKwh": 2525,
+   "componentsReused": 35,
+   "landfillDivertedKg": 620
+  },
+  {
+   "month": "Dec 26",
+   "recoveredKg": 932,
+   "reusedKg": 422,
+   "scrapKg": 282,
+   "co2SavedKg": 1012,
+   "energySavedKwh": 2574,
+   "componentsReused": 50,
+   "landfillDivertedKg": 764
+  }
+ ],
+ "materials": [
+  {
+   "name": "Copper",
+   "kg": 1840
+  },
+  {
+   "name": "Aluminium",
+   "kg": 2620
+  },
+  {
+   "name": "Steel / Iron",
+   "kg": 4310
+  },
+  {
+   "name": "Electronics (PCB)",
+   "kg": 930
+  },
+  {
+   "name": "Plastics",
+   "kg": 760
+  },
+  {
+   "name": "Rubber / Seals",
+   "kg": 380
+  }
+ ],
+ "targets": {
+  "reuseRate": 65,
+  "co2SavedKg": 18000,
+  "landfillDiverted": 90
+ },
+ "plants": [
+  {
+   "name": "Pune Plant",
+   "reuseRate": 54
+  },
+  {
+   "name": "Chennai Plant",
+   "reuseRate": 63
+  },
+  {
+   "name": "Hosur Plant",
+   "reuseRate": 71
+  },
+  {
+   "name": "Gurugram Plant",
+   "reuseRate": 49
+  }
+ ]
+}

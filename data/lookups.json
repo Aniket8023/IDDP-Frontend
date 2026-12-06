@@ -1,0 +1,142 @@
+{
+ "departments": [
+  "Production",
+  "Quality Assurance",
+  "Service Center",
+  "Maintenance",
+  "Sustainability",
+  "Administration",
+  "Supply Chain"
+ ],
+ "designations": [
+  "Machine Operator",
+  "Quality Inspector",
+  "Senior Quality Engineer",
+  "Service Engineer",
+  "Recovery Specialist",
+  "ESG Analyst",
+  "Plant Head",
+  "Production Supervisor"
+ ],
+ "plants": [
+  "Pune Plant",
+  "Chennai Plant",
+  "Hosur Plant",
+  "Gurugram Plant"
+ ],
+ "ncrTypes": [
+  "Manufacturing Defect",
+  "Customer Return"
+ ],
+ "defectCategories": [
+  "Dimensional",
+  "Electrical",
+  "Surface / Cosmetic",
+  "Material",
+  "Assembly",
+  "Software / Firmware",
+  "Performance",
+  "Contamination"
+ ],
+ "failureTypes": [
+  "Overheating",
+  "Short circuit",
+  "Vibration / Noise",
+  "Leakage",
+  "Crack / Fracture",
+  "Excessive wear",
+  "Calibration drift",
+  "Communication failure",
+  "Corrosion",
+  "Misalignment"
+ ],
+ "severities": [
+  "Low",
+  "Medium",
+  "High",
+  "Critical"
+ ],
+ "statuses": [
+  "Initialized",
+  "Rework",
+  "Repair",
+  "Scrap",
+  "Closed"
+ ],
+ "dispositions": [
+  "Rework",
+  "Repair",
+  "Scrap"
+ ],
+ "rootCauseCategories": [
+  "Material",
+  "Method",
+  "Machine",
+  "Manpower",
+  "Measurement",
+  "Environment",
+  "Design",
+  "Supplier"
+ ],
+ "priorities": [
+  "Low",
+  "Normal",
+  "High",
+  "Urgent"
+ ],
+ "vendors": [
+  "Precision Components Ltd",
+  "Bharat Electricals",
+  "Sunrise Alloys",
+  "TechnoSeal Pvt Ltd",
+  "Orion Semiconductors",
+  "Kaveri Castings"
+ ],
+ "lines": [
+  "Line A - Motors",
+  "Line B - Drives",
+  "Line C - Hydraulics",
+  "Line D - Electronics",
+  "Line E - Assembly"
+ ],
+ "machines": [
+  "CNC-101",
+  "CNC-204",
+  "WND-07",
+  "SLD-12",
+  "PRS-33",
+  "ASM-05",
+  "TST-19"
+ ],
+ "customers": [
+  "Tata Auto Components",
+  "Mahindra Agri",
+  "L&T Infra",
+  "Bosch India",
+  "Siemens Energy",
+  "Reliance Industries",
+  "Ashok Leyland"
+ ],
+ "roles": [
+  "Operator",
+  "Quality Inspector",
+  "Service Center Engineer",
+  "Quality Engineer",
+  "Admin / Plant Head",
+  "Recovery Engineer",
+  "Sustainability Engineer"
+ ],
+ "executionStatuses": [
+  "Pending",
+  "In Progress",
+  "Completed",
+  "Delayed"
+ ],
+ "outcomes": [
+  "Resolved - defect eliminated",
+  "Resolved - partial recovery",
+  "Scrapped - components recovered",
+  "Returned to customer",
+  "Resolved - cost saved"
+ ]
+}

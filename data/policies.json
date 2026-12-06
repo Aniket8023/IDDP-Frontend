@@ -1,0 +1,101 @@
+[
+ {
+  "id": "POL-01",
+  "title": "Scrap approval threshold",
+  "category": "Disposition Rules",
+  "status": "Published",
+  "version": "2.1",
+  "owner": "Rajesh Menon",
+  "updatedAt": "2026-11-16T09:00:00.000Z",
+  "description": "Any scrap disposition for units above INR 50,000 requires Plant Head approval; below that, Quality Manager may approve.",
+  "rules": [
+   "Scrap > INR 50,000: Plant Head approval",
+   "Scrap <= INR 50,000: Quality Manager approval",
+   "All scrap events logged in audit"
+  ]
+ },
+ {
+  "id": "POL-02",
+  "title": "Recurring defect escalation",
+  "category": "Prevention",
+  "status": "Published",
+  "version": "1.4",
+  "owner": "Rajesh Menon",
+  "updatedAt": "2026-10-22T09:00:00.000Z",
+  "description": "Defects recurring four or more times on the same model within 12 months trigger a supplier or design review.",
+  "rules": [
+   "4+ recurrences => formal 8D",
+   "Supplier CAR within 5 working days"
+  ]
+ },
+ {
+  "id": "POL-03",
+  "title": "Warranty first repair policy",
+  "category": "Company Rules",
+  "status": "Published",
+  "version": "3.0",
+  "owner": "Rajesh Menon",
+  "updatedAt": "2026-09-27T09:00:00.000Z",
+  "description": "In-warranty units with electrical or firmware faults are repaired when repair cost is below 40% of unit cost.",
+  "rules": [
+   "Repair if cost < 40% unit cost",
+   "Out-of-warranty handled case by case"
+  ]
+ },
+ {
+  "id": "POL-04",
+  "title": "Root cause documentation standard",
+  "category": "Quality Guidelines",
+  "status": "Published",
+  "version": "1.2",
+  "owner": "Priya Sharma",
+  "updatedAt": "2026-09-07T09:00:00.000Z",
+  "description": "RCA must include at least five why levels and a classified root cause category before recommendation generation.",
+  "rules": [
+   "Min 5-Why depth",
+   "Root cause category mandatory"
+  ]
+ },
+ {
+  "id": "POL-05",
+  "title": "Component recovery & reuse",
+  "category": "Sustainability",
+  "status": "Published",
+  "version": "1.0",
+  "owner": "Ananya Iyer",
+  "updatedAt": "2026-11-06T09:00:00.000Z",
+  "description": "Scrapped units must be assessed for component recovery and reuse before disposal.",
+  "rules": [
+   "Recovery score assessed within 3 days",
+   "Reusable components validated before stock-in"
+  ]
+ },
+ {
+  "id": "POL-06",
+  "title": "Critical severity response time",
+  "category": "Operational Guidelines",
+  "status": "Published",
+  "version": "2.0",
+  "owner": "Rajesh Menon",
+  "updatedAt": "2026-11-21T09:00:00.000Z",
+  "description": "Critical NCRs must be assigned within 4 hours and investigated within 2 working days.",
+  "rules": [
+   "Assign < 4h",
+   "RCA < 2 working days"
+  ]
+ },
+ {
+  "id": "POL-07",
+  "title": "Data retention & audit",
+  "category": "Company Rules",
+  "status": "Draft",
+  "version": "0.9",
+  "owner": "Rajesh Menon",
+  "updatedAt": "2026-12-02T09:00:00.000Z",
+  "description": "Draft: retain NCR and audit records for 7 years with quarterly integrity review.",
+  "rules": [
+   "Retain 7 years",
+   "Quarterly review"
+  ]
+ }
+]
